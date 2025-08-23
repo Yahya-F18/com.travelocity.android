@@ -1,0 +1,190 @@
+package com.expedia.bookings.launch;
+
+import android.app.NotificationManager;
+import android.content.SharedPreferences;
+import androidx.work.AbstractC4905h0;
+import com.expedia.account.user.IUserStateManager;
+import com.expedia.analytics.legacy.carnival.PushNotificationsBySalesforceSource;
+import com.expedia.analytics.tracking.GrowthTracking;
+import com.expedia.analytics.tracking.PushNotificationsTracking;
+import com.expedia.bookings.affiliate.AffiliateUserState;
+import com.expedia.bookings.affiliate.affiliateRepo.AffiliateRepo;
+import com.expedia.bookings.analytics.UISPrimeUserTraceIdFetcher;
+import com.expedia.bookings.androidcommon.config.ProductFlavourFeatureConfig;
+import com.expedia.bookings.androidcommon.location.LocationProvider;
+import com.expedia.bookings.androidcommon.navigation.ProfileNavigationEventProducer;
+import com.expedia.bookings.androidcommon.navigation.TripsNavigationEventProducer;
+import com.expedia.bookings.androidcommon.permissions.PermissionsCheckSource;
+import com.expedia.bookings.androidcommon.snackbar.SnackbarSubject;
+import com.expedia.bookings.androidcommon.tab.TabLayoutEventProducer;
+import com.expedia.bookings.androidcommon.tracking.RedirectNegativeFeedbackTracking;
+import com.expedia.bookings.androidcommon.util.ScreenDimensionSource;
+import com.expedia.bookings.androidcommon.utils.stringFetcher.StringSource;
+import com.expedia.bookings.appupdate.AppUpdater;
+import com.expedia.bookings.deeplink.AffiliateShopDeeplinkHandler;
+import com.expedia.bookings.engagement.appUpgrade.AppUpgradeSessionStore;
+import com.expedia.bookings.itin.tripstore.utils.TripFolderOfflineDataSource;
+import com.expedia.bookings.itin.utils.UserReviewDialogHelper;
+import com.expedia.bookings.launch.displaylogic.DiscoverTabAnimationStateHolder;
+import com.expedia.bookings.launch.geosoftprompt.GeoSoftPromptFlags;
+import com.expedia.bookings.launch.launchcompose.HomeScreenTabListener;
+import com.expedia.bookings.launch.p080vm.LaunchTabViewModelFactory;
+import com.expedia.bookings.launch.page.HomeScreenTabbedPageProvider;
+import com.expedia.bookings.launch.performacentti.HomeKeyComponents;
+import com.expedia.bookings.loyalty.onboarding.onboardinglogger.OnboardingSplunkLogger;
+import com.expedia.bookings.loyalty.onboarding.onekeyonboarding.OneKeyOnboardingFlags;
+import com.expedia.bookings.platformfeatures.featureconfig.BaseFeatureConfigurationInterface;
+import com.expedia.bookings.platformfeatures.systemevent.SystemEventLogger;
+import com.expedia.bookings.platformfeatures.user.UserLoginStateChangeListener;
+import com.expedia.bookings.platformfeatures.user.UserState;
+import com.expedia.bookings.services.onekey.OneKeyLoyaltyC2CRepo;
+import com.expedia.bookings.services.repo.EGResultRepo;
+import com.expedia.bookings.services.repo.RefreshableEGResultRepo;
+import com.expedia.bookings.tnl.TnLEvaluator;
+import com.expedia.bookings.utils.BrandNameProvider;
+import com.expedia.bookings.utils.DateTimeSource;
+import com.expedia.bookings.work.PeriodicWorkRequestBuilderProvider;
+import com.expedia.communications.inbox.CommunicationCenterBucketingUtil;
+import com.expedia.communications.inbox.CommunicationCenterRepo;
+import com.expedia.communications.tracking.CommunicationCenterTracking;
+import com.expedia.communications.util.CommunicationCenterChannel;
+import com.expedia.offline.util.OfflineNetworkUtil;
+import kotlin.coroutines.CoroutineContext;
+import md0.qo3;
+import p412ln.TravelShopCollectionsQuery;
+import sg3.C68684c;
+import tj0.InterfaceC72640c0;
+import xt3.InterfaceC83974a;
+import yr3.InterfaceC86007c;
+
+/* loaded from: classes4.dex */
+public final class PhoneLaunchActivityViewModelImpl_Factory implements InterfaceC86007c<PhoneLaunchActivityViewModelImpl> {
+    private final InterfaceC83974a<AffiliateRepo> affiliateRepoProvider;
+    private final InterfaceC83974a<AffiliateShopDeeplinkHandler> affiliateShopDeepLinkHandlerProvider;
+    private final InterfaceC83974a<AffiliateUserState> affiliateUserStateProvider;
+    private final InterfaceC83974a<AppUpgradeSessionStore> appSessionStoreProvider;
+    private final InterfaceC83974a<AppUpdater> appUpdaterProvider;
+    private final InterfaceC83974a<BrandNameProvider> brandNameProvider;
+    private final InterfaceC83974a<CommunicationCenterBucketingUtil> communicationCenterBucketingUtilProvider;
+    private final InterfaceC83974a<CommunicationCenterChannel> communicationCenterChannelProvider;
+    private final InterfaceC83974a<CommunicationCenterRepo> communicationCenterRepoProvider;
+    private final InterfaceC83974a<CommunicationCenterTracking> communicationCenterTrackingProvider;
+    private final InterfaceC83974a<EGResultRepo<String, Boolean>> dashboardRepoProvider;
+    private final InterfaceC83974a<DateTimeSource> dateTimeSourceProvider;
+    private final InterfaceC83974a<CoroutineContext> defaultCoroutineContextProvider;
+    private final InterfaceC83974a<RefreshableEGResultRepo<qo3, TravelShopCollectionsQuery.Data>> destinationCollectionsRepoProvider;
+    private final InterfaceC83974a<DiscoverTabAnimationStateHolder> discoverTabAnimationStateHolderProvider;
+    private final InterfaceC83974a<BaseFeatureConfigurationInterface> featureConfigProvider;
+    private final InterfaceC83974a<GeoSoftPromptFlags> geoSoftPromptFlagsProvider;
+    private final InterfaceC83974a<GrowthTracking> growthTrackingProvider;
+    private final InterfaceC83974a<HomeKeyComponents> homeKeyComponentsProvider;
+    private final InterfaceC83974a<HomeScreenTabbedPageProvider> homeScreenTabbedPageProvider;
+    private final InterfaceC83974a<CoroutineContext> ioCoroutineContextProvider;
+    private final InterfaceC83974a<LaunchTabViewBuilder> launchTabViewBuilderProvider;
+    private final InterfaceC83974a<LaunchTabViewModelFactory> launchTabViewModelFactoryProvider;
+    private final InterfaceC83974a<LaunchTracking> launchTrackingProvider;
+    private final InterfaceC83974a<LocationProvider> locationProvider;
+    private final InterfaceC83974a<NotificationManager> notificationMngrProvider;
+    private final InterfaceC83974a<OnboardingSplunkLogger> onboardingSplunkLoggerProvider;
+    private final InterfaceC83974a<OneKeyLoyaltyC2CRepo> oneKeyC2CRepoProvider;
+    private final InterfaceC83974a<OneKeyOnboardingFlags> oneKeyOnboardingFlagsProvider;
+    private final InterfaceC83974a<PeriodicWorkRequestBuilderProvider> periodicWorkRequestBuilderProvider;
+    private final InterfaceC83974a<PermissionsCheckSource> permissionsCheckProvider;
+    private final InterfaceC83974a<ProductFlavourFeatureConfig> productFlavourFeatureConfigProvider;
+    private final InterfaceC83974a<ProfileNavigationEventProducer> profileNavigationEventProducerProvider;
+    private final InterfaceC83974a<PushNotificationsTracking> pushNotificationsTrackingProvider;
+    private final InterfaceC83974a<RedirectNegativeFeedbackTracking> redirectNegativeFeedbackTrackingProvider;
+    private final InterfaceC83974a<C68684c> refreshControllerProvider;
+    private final InterfaceC83974a<InterfaceC72640c0> rumTrackerProvider;
+    private final InterfaceC83974a<ScreenDimensionSource> screenDimensionSourceProvider;
+    private final InterfaceC83974a<PushNotificationsBySalesforceSource> sfmcPushSourceProvider;
+    private final InterfaceC83974a<SharedPreferences> sharedPreferencesProvider;
+    private final InterfaceC83974a<SnackbarSubject> snackbarEventProducerProvider;
+    private final InterfaceC83974a<StringSource> stringProvider;
+    private final InterfaceC83974a<SystemEventLogger> systemEventLoggerProvider;
+    private final InterfaceC83974a<TabLayoutEventProducer> tabLayoutEventProducerProvider;
+    private final InterfaceC83974a<HomeScreenTabListener> tabLayoutHomeProducerProvider;
+    private final InterfaceC83974a<TnLEvaluator> tnLEvaluatorProvider;
+    private final InterfaceC83974a<TnLEvaluator> tnlTestEvaluatorProvider;
+    private final InterfaceC83974a<TripFolderOfflineDataSource> tripFolderOfflineDataSourceProvider;
+    private final InterfaceC83974a<TripsNavigationEventProducer> tripsNavigationEventProducerProvider;
+    private final InterfaceC83974a<OfflineNetworkUtil> tripsOfflineUtilProvider;
+    private final InterfaceC83974a<UISPrimeUserTraceIdFetcher> uisPrimeFetcherProvider;
+    private final InterfaceC83974a<UserLoginStateChangeListener> userLoginStateChangeListenerProvider;
+    private final InterfaceC83974a<UserReviewDialogHelper> userReviewDialogHelperProvider;
+    private final InterfaceC83974a<IUserStateManager> userStateManagerProvider;
+    private final InterfaceC83974a<UserState> userStateProvider;
+    private final InterfaceC83974a<AbstractC4905h0> workManagerProvider;
+
+    public PhoneLaunchActivityViewModelImpl_Factory(InterfaceC83974a<LaunchTabViewBuilder> interfaceC83974a, InterfaceC83974a<UserReviewDialogHelper> interfaceC83974a2, InterfaceC83974a<RedirectNegativeFeedbackTracking> interfaceC83974a3, InterfaceC83974a<SharedPreferences> interfaceC83974a4, InterfaceC83974a<StringSource> interfaceC83974a5, InterfaceC83974a<DateTimeSource> interfaceC83974a6, InterfaceC83974a<TripsNavigationEventProducer> interfaceC83974a7, InterfaceC83974a<LaunchTabViewModelFactory> interfaceC83974a8, InterfaceC83974a<LaunchTracking> interfaceC83974a9, InterfaceC83974a<UISPrimeUserTraceIdFetcher> interfaceC83974a10, InterfaceC83974a<SnackbarSubject> interfaceC83974a11, InterfaceC83974a<HomeScreenTabListener> interfaceC83974a12, InterfaceC83974a<TabLayoutEventProducer> interfaceC83974a13, InterfaceC83974a<CommunicationCenterRepo> interfaceC83974a14, InterfaceC83974a<CommunicationCenterBucketingUtil> interfaceC83974a15, InterfaceC83974a<TripFolderOfflineDataSource> interfaceC83974a16, InterfaceC83974a<NotificationManager> interfaceC83974a17, InterfaceC83974a<UserState> interfaceC83974a18, InterfaceC83974a<SystemEventLogger> interfaceC83974a19, InterfaceC83974a<TnLEvaluator> interfaceC83974a20, InterfaceC83974a<BrandNameProvider> interfaceC83974a21, InterfaceC83974a<HomeScreenTabbedPageProvider> interfaceC83974a22, InterfaceC83974a<EGResultRepo<String, Boolean>> interfaceC83974a23, InterfaceC83974a<UserLoginStateChangeListener> interfaceC83974a24, InterfaceC83974a<IUserStateManager> interfaceC83974a25, InterfaceC83974a<ProfileNavigationEventProducer> interfaceC83974a26, InterfaceC83974a<AppUpdater> interfaceC83974a27, InterfaceC83974a<CommunicationCenterTracking> interfaceC83974a28, InterfaceC83974a<CoroutineContext> interfaceC83974a29, InterfaceC83974a<CoroutineContext> interfaceC83974a30, InterfaceC83974a<LocationProvider> interfaceC83974a31, InterfaceC83974a<OneKeyLoyaltyC2CRepo> interfaceC83974a32, InterfaceC83974a<GeoSoftPromptFlags> interfaceC83974a33, InterfaceC83974a<OneKeyOnboardingFlags> interfaceC83974a34, InterfaceC83974a<PermissionsCheckSource> interfaceC83974a35, InterfaceC83974a<PushNotificationsTracking> interfaceC83974a36, InterfaceC83974a<InterfaceC72640c0> interfaceC83974a37, InterfaceC83974a<TnLEvaluator> interfaceC83974a38, InterfaceC83974a<HomeKeyComponents> interfaceC83974a39, InterfaceC83974a<PushNotificationsBySalesforceSource> interfaceC83974a40, InterfaceC83974a<CommunicationCenterChannel> interfaceC83974a41, InterfaceC83974a<AffiliateUserState> interfaceC83974a42, InterfaceC83974a<AbstractC4905h0> interfaceC83974a43, InterfaceC83974a<PeriodicWorkRequestBuilderProvider> interfaceC83974a44, InterfaceC83974a<ScreenDimensionSource> interfaceC83974a45, InterfaceC83974a<GrowthTracking> interfaceC83974a46, InterfaceC83974a<DiscoverTabAnimationStateHolder> interfaceC83974a47, InterfaceC83974a<ProductFlavourFeatureConfig> interfaceC83974a48, InterfaceC83974a<C68684c> interfaceC83974a49, InterfaceC83974a<OnboardingSplunkLogger> interfaceC83974a50, InterfaceC83974a<RefreshableEGResultRepo<qo3, TravelShopCollectionsQuery.Data>> interfaceC83974a51, InterfaceC83974a<AffiliateShopDeeplinkHandler> interfaceC83974a52, InterfaceC83974a<OfflineNetworkUtil> interfaceC83974a53, InterfaceC83974a<AffiliateRepo> interfaceC83974a54, InterfaceC83974a<BaseFeatureConfigurationInterface> interfaceC83974a55, InterfaceC83974a<AppUpgradeSessionStore> interfaceC83974a56) {
+        this.launchTabViewBuilderProvider = interfaceC83974a;
+        this.userReviewDialogHelperProvider = interfaceC83974a2;
+        this.redirectNegativeFeedbackTrackingProvider = interfaceC83974a3;
+        this.sharedPreferencesProvider = interfaceC83974a4;
+        this.stringProvider = interfaceC83974a5;
+        this.dateTimeSourceProvider = interfaceC83974a6;
+        this.tripsNavigationEventProducerProvider = interfaceC83974a7;
+        this.launchTabViewModelFactoryProvider = interfaceC83974a8;
+        this.launchTrackingProvider = interfaceC83974a9;
+        this.uisPrimeFetcherProvider = interfaceC83974a10;
+        this.snackbarEventProducerProvider = interfaceC83974a11;
+        this.tabLayoutHomeProducerProvider = interfaceC83974a12;
+        this.tabLayoutEventProducerProvider = interfaceC83974a13;
+        this.communicationCenterRepoProvider = interfaceC83974a14;
+        this.communicationCenterBucketingUtilProvider = interfaceC83974a15;
+        this.tripFolderOfflineDataSourceProvider = interfaceC83974a16;
+        this.notificationMngrProvider = interfaceC83974a17;
+        this.userStateProvider = interfaceC83974a18;
+        this.systemEventLoggerProvider = interfaceC83974a19;
+        this.tnLEvaluatorProvider = interfaceC83974a20;
+        this.brandNameProvider = interfaceC83974a21;
+        this.homeScreenTabbedPageProvider = interfaceC83974a22;
+        this.dashboardRepoProvider = interfaceC83974a23;
+        this.userLoginStateChangeListenerProvider = interfaceC83974a24;
+        this.userStateManagerProvider = interfaceC83974a25;
+        this.profileNavigationEventProducerProvider = interfaceC83974a26;
+        this.appUpdaterProvider = interfaceC83974a27;
+        this.communicationCenterTrackingProvider = interfaceC83974a28;
+        this.defaultCoroutineContextProvider = interfaceC83974a29;
+        this.ioCoroutineContextProvider = interfaceC83974a30;
+        this.locationProvider = interfaceC83974a31;
+        this.oneKeyC2CRepoProvider = interfaceC83974a32;
+        this.geoSoftPromptFlagsProvider = interfaceC83974a33;
+        this.oneKeyOnboardingFlagsProvider = interfaceC83974a34;
+        this.permissionsCheckProvider = interfaceC83974a35;
+        this.pushNotificationsTrackingProvider = interfaceC83974a36;
+        this.rumTrackerProvider = interfaceC83974a37;
+        this.tnlTestEvaluatorProvider = interfaceC83974a38;
+        this.homeKeyComponentsProvider = interfaceC83974a39;
+        this.sfmcPushSourceProvider = interfaceC83974a40;
+        this.communicationCenterChannelProvider = interfaceC83974a41;
+        this.affiliateUserStateProvider = interfaceC83974a42;
+        this.workManagerProvider = interfaceC83974a43;
+        this.periodicWorkRequestBuilderProvider = interfaceC83974a44;
+        this.screenDimensionSourceProvider = interfaceC83974a45;
+        this.growthTrackingProvider = interfaceC83974a46;
+        this.discoverTabAnimationStateHolderProvider = interfaceC83974a47;
+        this.productFlavourFeatureConfigProvider = interfaceC83974a48;
+        this.refreshControllerProvider = interfaceC83974a49;
+        this.onboardingSplunkLoggerProvider = interfaceC83974a50;
+        this.destinationCollectionsRepoProvider = interfaceC83974a51;
+        this.affiliateShopDeepLinkHandlerProvider = interfaceC83974a52;
+        this.tripsOfflineUtilProvider = interfaceC83974a53;
+        this.affiliateRepoProvider = interfaceC83974a54;
+        this.featureConfigProvider = interfaceC83974a55;
+        this.appSessionStoreProvider = interfaceC83974a56;
+    }
+
+    public static PhoneLaunchActivityViewModelImpl_Factory create(InterfaceC83974a<LaunchTabViewBuilder> interfaceC83974a, InterfaceC83974a<UserReviewDialogHelper> interfaceC83974a2, InterfaceC83974a<RedirectNegativeFeedbackTracking> interfaceC83974a3, InterfaceC83974a<SharedPreferences> interfaceC83974a4, InterfaceC83974a<StringSource> interfaceC83974a5, InterfaceC83974a<DateTimeSource> interfaceC83974a6, InterfaceC83974a<TripsNavigationEventProducer> interfaceC83974a7, InterfaceC83974a<LaunchTabViewModelFactory> interfaceC83974a8, InterfaceC83974a<LaunchTracking> interfaceC83974a9, InterfaceC83974a<UISPrimeUserTraceIdFetcher> interfaceC83974a10, InterfaceC83974a<SnackbarSubject> interfaceC83974a11, InterfaceC83974a<HomeScreenTabListener> interfaceC83974a12, InterfaceC83974a<TabLayoutEventProducer> interfaceC83974a13, InterfaceC83974a<CommunicationCenterRepo> interfaceC83974a14, InterfaceC83974a<CommunicationCenterBucketingUtil> interfaceC83974a15, InterfaceC83974a<TripFolderOfflineDataSource> interfaceC83974a16, InterfaceC83974a<NotificationManager> interfaceC83974a17, InterfaceC83974a<UserState> interfaceC83974a18, InterfaceC83974a<SystemEventLogger> interfaceC83974a19, InterfaceC83974a<TnLEvaluator> interfaceC83974a20, InterfaceC83974a<BrandNameProvider> interfaceC83974a21, InterfaceC83974a<HomeScreenTabbedPageProvider> interfaceC83974a22, InterfaceC83974a<EGResultRepo<String, Boolean>> interfaceC83974a23, InterfaceC83974a<UserLoginStateChangeListener> interfaceC83974a24, InterfaceC83974a<IUserStateManager> interfaceC83974a25, InterfaceC83974a<ProfileNavigationEventProducer> interfaceC83974a26, InterfaceC83974a<AppUpdater> interfaceC83974a27, InterfaceC83974a<CommunicationCenterTracking> interfaceC83974a28, InterfaceC83974a<CoroutineContext> interfaceC83974a29, InterfaceC83974a<CoroutineContext> interfaceC83974a30, InterfaceC83974a<LocationProvider> interfaceC83974a31, InterfaceC83974a<OneKeyLoyaltyC2CRepo> interfaceC83974a32, InterfaceC83974a<GeoSoftPromptFlags> interfaceC83974a33, InterfaceC83974a<OneKeyOnboardingFlags> interfaceC83974a34, InterfaceC83974a<PermissionsCheckSource> interfaceC83974a35, InterfaceC83974a<PushNotificationsTracking> interfaceC83974a36, InterfaceC83974a<InterfaceC72640c0> interfaceC83974a37, InterfaceC83974a<TnLEvaluator> interfaceC83974a38, InterfaceC83974a<HomeKeyComponents> interfaceC83974a39, InterfaceC83974a<PushNotificationsBySalesforceSource> interfaceC83974a40, InterfaceC83974a<CommunicationCenterChannel> interfaceC83974a41, InterfaceC83974a<AffiliateUserState> interfaceC83974a42, InterfaceC83974a<AbstractC4905h0> interfaceC83974a43, InterfaceC83974a<PeriodicWorkRequestBuilderProvider> interfaceC83974a44, InterfaceC83974a<ScreenDimensionSource> interfaceC83974a45, InterfaceC83974a<GrowthTracking> interfaceC83974a46, InterfaceC83974a<DiscoverTabAnimationStateHolder> interfaceC83974a47, InterfaceC83974a<ProductFlavourFeatureConfig> interfaceC83974a48, InterfaceC83974a<C68684c> interfaceC83974a49, InterfaceC83974a<OnboardingSplunkLogger> interfaceC83974a50, InterfaceC83974a<RefreshableEGResultRepo<qo3, TravelShopCollectionsQuery.Data>> interfaceC83974a51, InterfaceC83974a<AffiliateShopDeeplinkHandler> interfaceC83974a52, InterfaceC83974a<OfflineNetworkUtil> interfaceC83974a53, InterfaceC83974a<AffiliateRepo> interfaceC83974a54, InterfaceC83974a<BaseFeatureConfigurationInterface> interfaceC83974a55, InterfaceC83974a<AppUpgradeSessionStore> interfaceC83974a56) {
+        return new PhoneLaunchActivityViewModelImpl_Factory(interfaceC83974a, interfaceC83974a2, interfaceC83974a3, interfaceC83974a4, interfaceC83974a5, interfaceC83974a6, interfaceC83974a7, interfaceC83974a8, interfaceC83974a9, interfaceC83974a10, interfaceC83974a11, interfaceC83974a12, interfaceC83974a13, interfaceC83974a14, interfaceC83974a15, interfaceC83974a16, interfaceC83974a17, interfaceC83974a18, interfaceC83974a19, interfaceC83974a20, interfaceC83974a21, interfaceC83974a22, interfaceC83974a23, interfaceC83974a24, interfaceC83974a25, interfaceC83974a26, interfaceC83974a27, interfaceC83974a28, interfaceC83974a29, interfaceC83974a30, interfaceC83974a31, interfaceC83974a32, interfaceC83974a33, interfaceC83974a34, interfaceC83974a35, interfaceC83974a36, interfaceC83974a37, interfaceC83974a38, interfaceC83974a39, interfaceC83974a40, interfaceC83974a41, interfaceC83974a42, interfaceC83974a43, interfaceC83974a44, interfaceC83974a45, interfaceC83974a46, interfaceC83974a47, interfaceC83974a48, interfaceC83974a49, interfaceC83974a50, interfaceC83974a51, interfaceC83974a52, interfaceC83974a53, interfaceC83974a54, interfaceC83974a55, interfaceC83974a56);
+    }
+
+    public static PhoneLaunchActivityViewModelImpl newInstance(LaunchTabViewBuilder launchTabViewBuilder, UserReviewDialogHelper userReviewDialogHelper, RedirectNegativeFeedbackTracking redirectNegativeFeedbackTracking, SharedPreferences sharedPreferences, StringSource stringSource, DateTimeSource dateTimeSource, TripsNavigationEventProducer tripsNavigationEventProducer, LaunchTabViewModelFactory launchTabViewModelFactory, LaunchTracking launchTracking, UISPrimeUserTraceIdFetcher uISPrimeUserTraceIdFetcher, SnackbarSubject snackbarSubject, HomeScreenTabListener homeScreenTabListener, TabLayoutEventProducer tabLayoutEventProducer, CommunicationCenterRepo communicationCenterRepo, CommunicationCenterBucketingUtil communicationCenterBucketingUtil, TripFolderOfflineDataSource tripFolderOfflineDataSource, NotificationManager notificationManager, UserState userState, SystemEventLogger systemEventLogger, TnLEvaluator tnLEvaluator, BrandNameProvider brandNameProvider, HomeScreenTabbedPageProvider homeScreenTabbedPageProvider, EGResultRepo<String, Boolean> eGResultRepo, UserLoginStateChangeListener userLoginStateChangeListener, IUserStateManager iUserStateManager, ProfileNavigationEventProducer profileNavigationEventProducer, AppUpdater appUpdater, CommunicationCenterTracking communicationCenterTracking, CoroutineContext coroutineContext, CoroutineContext coroutineContext2, LocationProvider locationProvider, OneKeyLoyaltyC2CRepo oneKeyLoyaltyC2CRepo, GeoSoftPromptFlags geoSoftPromptFlags, OneKeyOnboardingFlags oneKeyOnboardingFlags, PermissionsCheckSource permissionsCheckSource, PushNotificationsTracking pushNotificationsTracking, InterfaceC72640c0 interfaceC72640c0, TnLEvaluator tnLEvaluator2, HomeKeyComponents homeKeyComponents, PushNotificationsBySalesforceSource pushNotificationsBySalesforceSource, CommunicationCenterChannel communicationCenterChannel, AffiliateUserState affiliateUserState, AbstractC4905h0 abstractC4905h0, PeriodicWorkRequestBuilderProvider periodicWorkRequestBuilderProvider, ScreenDimensionSource screenDimensionSource, GrowthTracking growthTracking, DiscoverTabAnimationStateHolder discoverTabAnimationStateHolder, ProductFlavourFeatureConfig productFlavourFeatureConfig, C68684c c68684c, OnboardingSplunkLogger onboardingSplunkLogger, RefreshableEGResultRepo<qo3, TravelShopCollectionsQuery.Data> refreshableEGResultRepo, AffiliateShopDeeplinkHandler affiliateShopDeeplinkHandler, OfflineNetworkUtil offlineNetworkUtil, AffiliateRepo affiliateRepo, BaseFeatureConfigurationInterface baseFeatureConfigurationInterface, AppUpgradeSessionStore appUpgradeSessionStore) {
+        return new PhoneLaunchActivityViewModelImpl(launchTabViewBuilder, userReviewDialogHelper, redirectNegativeFeedbackTracking, sharedPreferences, stringSource, dateTimeSource, tripsNavigationEventProducer, launchTabViewModelFactory, launchTracking, uISPrimeUserTraceIdFetcher, snackbarSubject, homeScreenTabListener, tabLayoutEventProducer, communicationCenterRepo, communicationCenterBucketingUtil, tripFolderOfflineDataSource, notificationManager, userState, systemEventLogger, tnLEvaluator, brandNameProvider, homeScreenTabbedPageProvider, eGResultRepo, userLoginStateChangeListener, iUserStateManager, profileNavigationEventProducer, appUpdater, communicationCenterTracking, coroutineContext, coroutineContext2, locationProvider, oneKeyLoyaltyC2CRepo, geoSoftPromptFlags, oneKeyOnboardingFlags, permissionsCheckSource, pushNotificationsTracking, interfaceC72640c0, tnLEvaluator2, homeKeyComponents, pushNotificationsBySalesforceSource, communicationCenterChannel, affiliateUserState, abstractC4905h0, periodicWorkRequestBuilderProvider, screenDimensionSource, growthTracking, discoverTabAnimationStateHolder, productFlavourFeatureConfig, c68684c, onboardingSplunkLogger, refreshableEGResultRepo, affiliateShopDeeplinkHandler, offlineNetworkUtil, affiliateRepo, baseFeatureConfigurationInterface, appUpgradeSessionStore);
+    }
+
+    @Override // xt3.InterfaceC83974a
+    public PhoneLaunchActivityViewModelImpl get() {
+        return newInstance(this.launchTabViewBuilderProvider.get(), this.userReviewDialogHelperProvider.get(), this.redirectNegativeFeedbackTrackingProvider.get(), this.sharedPreferencesProvider.get(), this.stringProvider.get(), this.dateTimeSourceProvider.get(), this.tripsNavigationEventProducerProvider.get(), this.launchTabViewModelFactoryProvider.get(), this.launchTrackingProvider.get(), this.uisPrimeFetcherProvider.get(), this.snackbarEventProducerProvider.get(), this.tabLayoutHomeProducerProvider.get(), this.tabLayoutEventProducerProvider.get(), this.communicationCenterRepoProvider.get(), this.communicationCenterBucketingUtilProvider.get(), this.tripFolderOfflineDataSourceProvider.get(), this.notificationMngrProvider.get(), this.userStateProvider.get(), this.systemEventLoggerProvider.get(), this.tnLEvaluatorProvider.get(), this.brandNameProvider.get(), this.homeScreenTabbedPageProvider.get(), this.dashboardRepoProvider.get(), this.userLoginStateChangeListenerProvider.get(), this.userStateManagerProvider.get(), this.profileNavigationEventProducerProvider.get(), this.appUpdaterProvider.get(), this.communicationCenterTrackingProvider.get(), this.defaultCoroutineContextProvider.get(), this.ioCoroutineContextProvider.get(), this.locationProvider.get(), this.oneKeyC2CRepoProvider.get(), this.geoSoftPromptFlagsProvider.get(), this.oneKeyOnboardingFlagsProvider.get(), this.permissionsCheckProvider.get(), this.pushNotificationsTrackingProvider.get(), this.rumTrackerProvider.get(), this.tnlTestEvaluatorProvider.get(), this.homeKeyComponentsProvider.get(), this.sfmcPushSourceProvider.get(), this.communicationCenterChannelProvider.get(), this.affiliateUserStateProvider.get(), this.workManagerProvider.get(), this.periodicWorkRequestBuilderProvider.get(), this.screenDimensionSourceProvider.get(), this.growthTrackingProvider.get(), this.discoverTabAnimationStateHolderProvider.get(), this.productFlavourFeatureConfigProvider.get(), this.refreshControllerProvider.get(), this.onboardingSplunkLoggerProvider.get(), this.destinationCollectionsRepoProvider.get(), this.affiliateShopDeepLinkHandlerProvider.get(), this.tripsOfflineUtilProvider.get(), this.affiliateRepoProvider.get(), this.featureConfigProvider.get(), this.appSessionStoreProvider.get());
+    }
+}

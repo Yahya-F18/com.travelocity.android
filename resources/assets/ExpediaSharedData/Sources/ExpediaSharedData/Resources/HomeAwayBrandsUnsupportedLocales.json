@@ -1,0 +1,354 @@
+{
+  "en_us": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Download the Vrbo app and log into your account to find all of your bookings, conversations, and saved items."
+    },
+    "get_app": {
+      "title": "Get the Vrbo app",
+      "url": "https://t.vrbo.io/6LbHP1w536"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Get Help",
+      "url": "https://www.vrbo.com/l/hello-vrbo?utm_source=ha_mobile"
+    }
+  },
+  "nl_nl": {
+    "id": "2",
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Download de Vrbo-app en meld je aan bij je account om al je boekingen, gesprekken en opgeslagen items te bekijken."
+    },
+    "get_app": {
+      "title": "De Vrbo-app downloaden",
+      "url": "https://t.vrbo.io/T8iQZtJ3k1"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Hulp krijgen",
+      "url": "https://www.vrbo.com/nl-nl/over-ons"
+    }
+  },
+  "en_gb": {
+    "id": "2",
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Download the Vrbo app and log into your account to find all of your bookings, conversations and saved items."
+    },
+    "get_app": {
+      "title": "Get the Vrbo app",
+      "url": "https://t.vrbo.io/lDu6b5o6vab"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Get Help",
+      "url": "https://www.vrbo.com/en-gb/about"
+    }
+  },
+  "es_mx": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Descarga la app de Vrbo e inicia sesión con tu cuenta para ver tus reservaciones, conversaciones y todo lo que hayas guardado."
+    },
+    "get_app": {
+      "title": "Descargar app",
+      "url": "https://t.vrbo.io/sEOGCKC3k1"
+    },
+    "open_app": {
+      "title": "Abre la app de Vrbo",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Obtener ayuda",
+      "url": "https://www.vrbo.com/es-mx/l/hola-vrbo/"
+    }
+  },
+  "en_ca": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Download the Vrbo app and log into your account to find all of your bookings, conversations, and saved items."
+    },
+    "get_app": {
+      "title": "Get the Vrbo app",
+      "url": "https://t.vrbo.io/T8iQZtJ3k1"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Get help",
+      "url": "https://help.vrbo.com/?t=traveler"
+    }
+  },
+  "fr_ca": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Téléchargez l’appli Vrbo et ouvrez une session pour accéder à vos réservations, à vos conversations et à vos éléments enregistrés."
+    },
+    "get_app": {
+      "title": "Obtenir l’appli Vrbo",
+      "url": "https://t.vrbo.io/gF6jPAO3k1"
+    },
+    "open_app": {
+      "title": "Ouvrir l'application",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Obtenir de l’aide",
+      "url": "https://www.vrbo.com/fr-ca/aide/vacanciers"
+    }
+  },
+  "sv_se": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Hämta Vrbos app och logga in på ditt konto för att hitta alla dina bokningar, konversationer och sparade komponenter."
+    },
+    "get_app": {
+      "title": "Hämta Vrbos app",
+      "url": "https://t.vrbo.io/3cGrF5O083"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Få hjälp",
+      "url": "https://www.vrbo.com/sv-se/l/hej-vrbo?utm_source=ha_app"
+    }
+  },
+  "da_dk": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Download Vrbos app, og log på din konto for at finde dine reservationer, samtaler og gemte ferieboliger."
+    },
+    "get_app": {
+      "title": "Hent Vrbos app",
+      "url": "https://t.vrbo.io/2tmuh7Z083"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Få hjælp",
+      "url": "https://www.vrbo.com/da-dk/l/hej-vrbo?utm_source=ha_app"
+    }
+  },
+  "nb_no": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Last ned Vrbo-appen og logg på kontoen din for å finne alle dine bestillinger, samtaler og lagrede elementer."
+    },
+    "get_app": {
+      "title": "Skaff deg Vrbo-appen",
+      "url": "https://t.vrbo.io/UdhL8r3083"
+    },
+    "open_app": {
+      "title": "Skaff deg Vrbo-appen",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Få hjelp",
+      "url": "https://www.vrbo.com/no-no/l/hei-vrbo?utm_source=ha_app"
+    }
+  },
+  "pt_pt": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Transfira a aplicação da Vrbo e inicie sessão na sua conta para aceder a todas as suas reservas, conversas e informações guardadas."
+    },
+    "get_app": {
+      "title": "Instale a aplicação da Vrbo",
+      "url": "https://t.vrbo.io/URzX1zlEN3"
+    },
+    "open_app": {
+      "title": "Abrir a app da Vrbo",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Ajuda",
+      "url": "https://www.vrbo.com/pt-pt/l/ola-vrbo?utm_source=ha_app"
+    }
+  },
+  "es_es": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Descarga la app de Vrbo e inicia sesión en tu cuenta para acceder a tus reservas, tus mensajes y los elementos que hayas guardado."
+    },
+    "get_app": {
+      "title": "Descargar app de Vrbo",
+      "url": "https://t.vrbo.io/R180ClCiy2"
+    },
+    "open_app": {
+      "title": "Abrir la app de Vrbo",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Solicitar asistencia",
+      "url": "https://www.vrbo.com/es-es/l/hola-vrbo?utm_source=ha_app"
+    }
+  },
+  "it_it": {
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Usa l’app di Vrbo e accedi al tuo account con facilità per trovare tutte le tue prenotazioni, conversazioni e ricerche salvate."
+    },
+    "get_app": {
+      "title": "Scarica l’app di Vrbo",
+      "url": "https://t.vrbo.io/MScaznwEN3"
+    },
+    "open_app": {
+      "title": "Apri l’app di Vrbo",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Richiedi assistenza",
+      "url": "https://www.vrbo.com/it-it/l/ciao-vrbo?utm_source=ha_app"
+    }
+  },
+  "en_sg": {
+    "id": "60",
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Download the Vrbo app and log into your account to find all of your bookings, conversations, and saved items."
+    },
+    "get_app": {
+      "title": "Get the Vrbo app",
+      "url": "https://t.vrbo.io/RI4vWa7DN3"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Get Help",
+      "url": "https://www.vrbo.com/en-sg/l/hello-vrbo?utm_source=ha_app"
+    }
+  },
+  "ja_jp": {
+    "id": "61",
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Vrbo アプリをダウンロードしてアカウントにログインすると、予約やメッセージ、保存済みのアイテムをすべて確認できます。"
+    },
+    "get_app": {
+      "title": "Vrbo アプリをダウンロード",
+      "url": "https://t.vrbo.io/tqstXzfEN3"
+    },
+    "open_app": {
+      "title": "Vrbo アプリを開く",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "ヘルプページを開く",
+      "url": "https://www.vrbo.com/ja-jp/l/hello-vrbo?utm_source=ha_app"
+    }
+  },
+  "pt_br": {
+    "id": "62",
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Baixe o app da Vrbo e faça login na sua conta para encontrar todas as suas reservas, as suas conversas e os seus itens salvos."
+    },
+    "get_app": {
+      "title": "Baixar o app da Vrbo",
+      "url": "https://t.vrbo.io/kgvnkHqEN3"
+    },
+    "open_app": {
+      "title": "Abrir o app Vrbo",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Ajuda",
+      "url": "https://www.vrbo.com/pt-br/l/ola-vrbo?utm_source=ha_app"
+    }
+  },
+  "fi_fi": {
+    "id": "63",
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Lataa Vrbon sovellus ja kirjaudu sisään tilillesi löytääksesi kaikki varauksesi, keskustelusi ja tallentamasi majoituspaikat."
+    },
+    "get_app": {
+      "title": "Hanki Vrbon sovellus",
+      "url": "https://t.vrbo.io/BZFyP1lc54"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Lisätietoja",
+      "url": "https://www.vrbo.com/fi-fi/help"
+    }
+  },
+  "de_at": {
+    "id": "64",
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Hol dir die Vrbo-App und melde dich mit deinem Konto an – du findest in ihr all deine Buchungen, Unterhaltungen und gespeicherten Elemente."
+    },
+    "get_app": {
+      "title": "Vrbo-App herunterladen",
+      "url": "https://t.vrbo.io/vnej89ts54"
+    },
+    "open_app": {
+      "title": "Vrbo-App öffnen",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Hilfeseite öffnen",
+      "url": "https://www.vrbo.com/de-at/l/hallo-vrbo?utm_source=ha_app"
+    }
+  },
+  "en_pl": {
+    "id": "65",
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Download the Vrbo app and log into your account to find all of your bookings, conversations, and saved items."
+    },
+    "get_app": {
+      "title": "Get the Vrbo app",
+      "url": "https://t.vrbo.io/0hk2Ty8q54"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Get Help",
+      "url": "https://help.vrbo.com/?t=traveler"
+    }
+  },
+  "en_gr": {
+    "id": "66",
+    "type": "FINAL_POST_REBRANDING",
+    "content": {
+      "description": "Download the Vrbo app and log into your account to find all of your bookings, conversations, and saved items."
+    },
+    "get_app": {
+      "title": "Get the Vrbo app",
+      "url": "https://t.vrbo.io/8rmKJXQq54"
+    },
+    "open_app": {
+      "title": "Open the Vrbo app",
+      "url": "vrbo_app://"
+    },
+    "get_help": {
+      "title": "Get Help",
+      "url": "https://help.vrbo.com/?t=traveler"
+    }
+  }
+}
+

@@ -1,0 +1,48 @@
+package com.expedia.profile.databinding;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.annotation.NonNull;
+import androidx.compose.p019ui.platform.ComposeView;
+import com.expedia.profile.C17494R;
+import p264g8.InterfaceC29070a;
+
+/* loaded from: classes6.dex */
+public final class ComposeFragmentBinding implements InterfaceC29070a {
+
+    @NonNull
+    private final ComposeView rootView;
+
+    private ComposeFragmentBinding(@NonNull ComposeView composeView) {
+        this.rootView = composeView;
+    }
+
+    @NonNull
+    public static ComposeFragmentBinding bind(@NonNull View view) {
+        if (view != null) {
+            return new ComposeFragmentBinding((ComposeView) view);
+        }
+        throw new NullPointerException("rootView");
+    }
+
+    @NonNull
+    public static ComposeFragmentBinding inflate(@NonNull LayoutInflater layoutInflater) {
+        return inflate(layoutInflater, null, false);
+    }
+
+    @NonNull
+    public static ComposeFragmentBinding inflate(@NonNull LayoutInflater layoutInflater, ViewGroup viewGroup, boolean z14) {
+        View viewInflate = layoutInflater.inflate(C17494R.layout.compose_fragment, viewGroup, false);
+        if (z14) {
+            viewGroup.addView(viewInflate);
+        }
+        return bind(viewInflate);
+    }
+
+    @Override // p264g8.InterfaceC29070a
+    @NonNull
+    public ComposeView getRoot() {
+        return this.rootView;
+    }
+}

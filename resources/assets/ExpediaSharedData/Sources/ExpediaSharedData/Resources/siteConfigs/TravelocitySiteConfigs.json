@@ -1,0 +1,20 @@
+{
+    "data": {
+        "siteConfigurations": [
+            {
+                "eapid": 0, 
+                "domain": "www.travelocity.com", 
+                "siteId": 80001, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 80001
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.travelocity.ca", 
+                "siteId": 80004, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 80004
+            }
+        ]
+    }
+}

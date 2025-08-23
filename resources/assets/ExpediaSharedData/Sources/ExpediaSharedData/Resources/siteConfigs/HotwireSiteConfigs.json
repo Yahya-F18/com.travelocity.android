@@ -1,0 +1,13 @@
+{
+  "data": {
+    "siteConfigurations": [
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 1140,
+        "eapid": 0,
+        "tpid": 6000,
+        "domain": "www.expedia.com"
+      }
+    ]
+  }
+}

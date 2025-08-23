@@ -1,0 +1,48 @@
+{
+    "data": {
+        "siteConfigurations": [
+            {
+                "eapid": 0, 
+                "domain": "www.ebookers.ch", 
+                "siteId": 70472, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70472
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.ebookers.fi", 
+                "siteId": 70473, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70473
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.ebookers.com", 
+                "siteId": 70403, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70403
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.ebookers.de", 
+                "siteId": 70406, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70406
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.ebookers.ie", 
+                "siteId": 70463, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70463
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.ebookers.fr", 
+                "siteId": 70420, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70420
+            }
+        ]
+    }
+}

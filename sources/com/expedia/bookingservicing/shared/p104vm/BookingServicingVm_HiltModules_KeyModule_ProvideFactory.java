@@ -1,0 +1,28 @@
+package com.expedia.bookingservicing.shared.p104vm;
+
+import com.expedia.bookingservicing.shared.p104vm.BookingServicingVm_HiltModules;
+import yr3.InterfaceC86007c;
+
+/* loaded from: classes5.dex */
+public final class BookingServicingVm_HiltModules_KeyModule_ProvideFactory implements InterfaceC86007c<Boolean> {
+
+    public static final class InstanceHolder {
+        private static final BookingServicingVm_HiltModules_KeyModule_ProvideFactory INSTANCE = new BookingServicingVm_HiltModules_KeyModule_ProvideFactory();
+
+        private InstanceHolder() {
+        }
+    }
+
+    public static BookingServicingVm_HiltModules_KeyModule_ProvideFactory create() {
+        return InstanceHolder.INSTANCE;
+    }
+
+    public static boolean provide() {
+        return BookingServicingVm_HiltModules.KeyModule.provide();
+    }
+
+    @Override // xt3.InterfaceC83974a
+    public Boolean get() {
+        return Boolean.valueOf(provide());
+    }
+}

@@ -1,0 +1,47 @@
+{
+  "data": {
+    "productHighlights": {
+      "__typename": "ProductHighlightsSection",
+      "highlightsType": "FAMILY_HIGHLIGHTS",
+      "content": {
+        "header": {
+          "text": "Highlights",
+          "subText": "For your family trip",
+          "icon": {
+            "__typename": "Icon",
+            "id": "cleanliness",
+            "token": "cleanliness",
+            "size": "SMALL",
+            "title": null,
+            "description": "",
+            "spotLight": "POSITIVE",
+            "theme": "positive"
+          },
+          "__typename": "ShoppingProductHeader"
+        },
+        "items": [
+          {
+            "text": "Included in your stay: all meals and snacks, free waterpark access, children stay free and more",
+            "__typename": "EGDSPlainText"
+          },
+          {
+            "text": "Outdoor pool, sun loungers, poolside bar",
+            "__typename": "EGDSPlainText"
+          },
+          {
+            "text": "On private beach",
+            "__typename": "EGDSPlainText"
+          }
+        ],
+        "maxColumns": 3,
+        "impressionAnalytics": {
+          "event": "impression",
+          "referrerId": "HOT.HIS.FamilyHighlights.1",
+          "linkName": "Family Highlight module",
+          "__typename": "ClientSideImpressionEventAnalytics"
+        },
+        "__typename": "ShoppingProductContent"
+      }
+    }
+  }
+}

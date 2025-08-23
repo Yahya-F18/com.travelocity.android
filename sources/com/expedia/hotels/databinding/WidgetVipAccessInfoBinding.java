@@ -1,0 +1,60 @@
+package com.expedia.hotels.databinding;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.LinearLayout;
+import androidx.annotation.NonNull;
+import com.expedia.android.design.component.UDSToolbar;
+import com.expedia.hotels.C15181R;
+import com.expediagroup.p150ui.platform.mojo.protocol.model.LocalState;
+import p264g8.C29071b;
+import p264g8.InterfaceC29070a;
+
+/* loaded from: classes5.dex */
+public final class WidgetVipAccessInfoBinding implements InterfaceC29070a {
+
+    @NonNull
+    private final View rootView;
+
+    @NonNull
+    public final LinearLayout vipAccessInfoContainer;
+
+    @NonNull
+    public final UDSToolbar vipAccessInfoToolbar;
+
+    private WidgetVipAccessInfoBinding(@NonNull View view, @NonNull LinearLayout linearLayout, @NonNull UDSToolbar uDSToolbar) {
+        this.rootView = view;
+        this.vipAccessInfoContainer = linearLayout;
+        this.vipAccessInfoToolbar = uDSToolbar;
+    }
+
+    @NonNull
+    public static WidgetVipAccessInfoBinding bind(@NonNull View view) {
+        int i14 = C15181R.id.vip_access_info_container;
+        LinearLayout linearLayout = (LinearLayout) C29071b.m86554a(view, i14);
+        if (linearLayout != null) {
+            i14 = C15181R.id.vip_access_info_toolbar;
+            UDSToolbar uDSToolbar = (UDSToolbar) C29071b.m86554a(view, i14);
+            if (uDSToolbar != null) {
+                return new WidgetVipAccessInfoBinding(view, linearLayout, uDSToolbar);
+            }
+        }
+        throw new NullPointerException("Missing required view with ID: ".concat(view.getResources().getResourceName(i14)));
+    }
+
+    @NonNull
+    public static WidgetVipAccessInfoBinding inflate(@NonNull LayoutInflater layoutInflater, @NonNull ViewGroup viewGroup) {
+        if (viewGroup == null) {
+            throw new NullPointerException(LocalState.JSON_PROPERTY_PARENT);
+        }
+        layoutInflater.inflate(C15181R.layout.widget_vip_access_info, viewGroup);
+        return bind(viewGroup);
+    }
+
+    @Override // p264g8.InterfaceC29070a
+    @NonNull
+    public View getRoot() {
+        return this.rootView;
+    }
+}

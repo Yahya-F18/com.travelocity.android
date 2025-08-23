@@ -1,0 +1,20 @@
+{
+    "data": {
+        "siteConfigurations": [
+            {
+                "eapid": 0, 
+                "domain": "www.wotif.com", 
+                "siteId": 70125, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70125
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.wotif.co.nz", 
+                "siteId": 70129, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70129
+            }
+        ]
+    }
+}

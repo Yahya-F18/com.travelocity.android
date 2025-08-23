@@ -1,0 +1,30 @@
+package com.google.android.gms.internal.measurement;
+
+import java.util.Iterator;
+import java.util.NoSuchElementException;
+
+/* compiled from: com.google.android.gms:play-services-measurement@@22.2.0 */
+/* loaded from: classes10.dex */
+final class zzav implements Iterator<zzaq> {
+    private int zza = 0;
+    private final /* synthetic */ zzas zzb;
+
+    public zzav(zzas zzasVar) {
+        this.zzb = zzasVar;
+    }
+
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return this.zza < this.zzb.zza.length();
+    }
+
+    @Override // java.util.Iterator
+    public final /* synthetic */ zzaq next() {
+        if (this.zza >= this.zzb.zza.length()) {
+            throw new NoSuchElementException();
+        }
+        int i14 = this.zza;
+        this.zza = i14 + 1;
+        return new zzas(String.valueOf(i14));
+    }
+}

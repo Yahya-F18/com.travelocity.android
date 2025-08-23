@@ -1,0 +1,50 @@
+package com.google.android.gms.internal.maps;
+
+import com.expediagroup.p150ui.platform.mojo.protocol.model.LocalStatePropertyMutation;
+
+/* compiled from: com.google.android.gms:play-services-maps@@18.2.0 */
+/* loaded from: classes10.dex */
+final class zzbc extends zzaz {
+    static final zzaz zza = new zzbc(new Object[0], 0);
+    final transient Object[] zzb;
+    private final transient int zzc;
+
+    public zzbc(Object[] objArr, int i14) {
+        this.zzb = objArr;
+        this.zzc = i14;
+    }
+
+    @Override // java.util.List
+    public final Object get(int i14) {
+        zzas.zza(i14, this.zzc, LocalStatePropertyMutation.JSON_PROPERTY_INDEX);
+        Object obj = this.zzb[i14];
+        obj.getClass();
+        return obj;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.zzc;
+    }
+
+    @Override // com.google.android.gms.internal.maps.zzaz, com.google.android.gms.internal.maps.zzaw
+    public final int zza(Object[] objArr, int i14) {
+        System.arraycopy(this.zzb, 0, objArr, 0, this.zzc);
+        return this.zzc;
+    }
+
+    @Override // com.google.android.gms.internal.maps.zzaw
+    public final int zzb() {
+        return this.zzc;
+    }
+
+    @Override // com.google.android.gms.internal.maps.zzaw
+    public final int zzc() {
+        return 0;
+    }
+
+    @Override // com.google.android.gms.internal.maps.zzaw
+    public final Object[] zze() {
+        return this.zzb;
+    }
+}

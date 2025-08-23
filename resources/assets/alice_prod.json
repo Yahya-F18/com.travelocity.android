@@ -1,0 +1,66 @@
+{
+  "hotels": [
+    {
+      "amenities": [
+        {
+          "formattedNamed": "Free premium Wi-Fi",
+          "serviceId": 136319,
+          "plurality": "PLURAL"
+        },
+        {
+          "formattedNamed": "$25 Off daily parking",
+          "serviceId": 136320,
+          "plurality": "PLURAL"
+        },
+        {
+          "formattedNamed": "$30 Off daily breakfast",
+          "serviceId": 136321,
+          "plurality": "PLURAL"
+        }
+      ],
+      "expediaId": "18614145",
+      "aliceId": "2748",
+      "facilityId": 31423
+    },
+    {
+      "amenities": [
+        {
+          "formattedNamed": "15% Off food and beverage",
+          "serviceId": 136322,
+          "plurality": "PLURAL"
+        },
+        {
+          "formattedNamed": "2 Free drink coupons",
+          "serviceId": 136323,
+          "plurality": "PLURAL"
+        }
+      ],
+      "expediaId": "9119528",
+      "aliceId": "2461",
+      "facilityId": 31424
+    },
+    {
+      "amenities": [
+        {
+          "formattedNamed": "Bottle of red wine",
+          "serviceId": 136500,
+          "plurality": "SINGLE"
+        },
+        {
+          "formattedNamed": "Bottle of white wine",
+          "serviceId": 136501,
+          "plurality": "SINGLE"
+        },
+        {
+          "formattedNamed": "Fruit plate",
+          "serviceId": 136502,
+          "plurality": "SINGLE"
+        }
+      ],
+      "expediaId": "16007579",
+      "aliceId": "329",
+      "facilityId": 31455
+    }
+  ],
+  "environment": "PROD"
+}

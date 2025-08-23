@@ -1,0 +1,65 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=0"/>
+
+    <!-- Setup the Arkose API -->
+    <!--
+ Include the Arkose Labs API in the <head> of your page. In the example below, remember to
+ replace <company> with your company's personalized Client API URL name, and replace <YOUR PUBLIC KEY> with the public key supplied to you by Arkose Labs.
+           -->
+
+    <script data-callback="setupEnforcement"
+            src="https://expedia-api.arkoselabs.com/v2/<YOUR_PUBLIC_KEY>/api.js" async
+            defer></script>
+
+    <script type="text/javascript">
+            // Setup the Enforcement API
+            function setupEnforcement(arkoseEnforcement) {
+                var arkose = arkoseEnforcement.setConfig({
+                    selector: "#enforce",
+
+                    // We are using 'inline' as we want the session to be created as soon as the page loads
+                    mode: "inline",
+
+                    // These are the functions that can be called when the detection API is triggered
+                    onCompleted: function(response) {
+                        // When detection has been completed, send the response from the detection back to the native Android code.
+                        // The token from this data will then be used within the server-side verification API call to Arkose
+                        window.ARKOSE.onCompleted(response.token);
+                    },
+                    onReady: function() {
+                        window.ARKOSE.onReady();
+                    },
+                    onReset: function() {
+                        window.ARKOSE.onReset();
+                    },
+                    onHide: function() {
+                        window.ARKOSE.onHide();
+                    },
+                    onSuppress: function() {
+                        window.ARKOSE.onSuppress();
+                    },
+                    onShow: function() {
+                        window.ARKOSE.onShow();
+                    },
+                    onShown: function() {
+                        window.ARKOSE.onShown();
+                    },
+                    onFailed: function(response) {
+                        window.ARKOSE.onFailed(response);
+                    },
+                    onError: function(response) {
+                        window.ARKOSE.onError(response);
+                    },
+                    onResize: function(response) {
+                        window.ARKOSE.onResize(response);
+                    }
+                });
+            }
+        </script>
+</head>
+<body>
+<!-- This is the element into which the enforcement challenge will be loaded -->
+<div id="enforce" style="width: 100%"></div>
+</body>
+</html>

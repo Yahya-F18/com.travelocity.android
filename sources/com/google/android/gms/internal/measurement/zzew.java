@@ -1,0 +1,17 @@
+package com.google.android.gms.internal.measurement;
+
+/* compiled from: com.google.android.gms:play-services-measurement-sdk-api@@22.2.0 */
+/* loaded from: classes10.dex */
+final class zzew extends zzdu {
+    private final /* synthetic */ Runnable zza;
+
+    public zzew(zzet zzetVar, Runnable runnable) {
+        this.zza = runnable;
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzdr
+    /* renamed from: a_ */
+    public final void mo49776a_() {
+        this.zza.run();
+    }
+}

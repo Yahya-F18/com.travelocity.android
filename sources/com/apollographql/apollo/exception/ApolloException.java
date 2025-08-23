@@ -1,0 +1,22 @@
+package com.apollographql.apollo.exception;
+
+import com.expedia.bookings.growth.providers.GrowthMobileProviderImpl;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+/* compiled from: Exceptions.kt */
+@Metadata(m122959d1 = {"\u0000j\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0003\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b6\u0018\u00002\u00060\u0001j\u0002`\u0002B!\b\u0004\u0012\n\b\u0002\u0010\u0003\u001a\u0004\u0018\u00010\u0004\u0012\n\b\u0002\u0010\u0005\u001a\u0004\u0018\u00010\u0006¢\u0006\u0004\b\u0007\u0010\b\u0082\u0001\u0013\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b¨\u0006\u001c"}, m122960d2 = {"Lcom/apollographql/apollo/exception/ApolloException;", "Ljava/lang/RuntimeException;", "Lkotlin/RuntimeException;", GrowthMobileProviderImpl.MESSAGE, "", "cause", "", "<init>", "(Ljava/lang/String;Ljava/lang/Throwable;)V", "Lcom/apollographql/apollo/exception/ApolloCompositeException;", "Lcom/apollographql/apollo/exception/ApolloGraphQLException;", "Lcom/apollographql/apollo/exception/ApolloHttpException;", "Lcom/apollographql/apollo/exception/ApolloNetworkException;", "Lcom/apollographql/apollo/exception/ApolloParseException;", "Lcom/apollographql/apollo/exception/ApolloWebSocketClosedException;", "Lcom/apollographql/apollo/exception/ApolloWebSocketForceCloseException;", "Lcom/apollographql/apollo/exception/AutoPersistedQueriesNotSupported;", "Lcom/apollographql/apollo/exception/CacheMissException;", "Lcom/apollographql/apollo/exception/DefaultApolloException;", "Lcom/apollographql/apollo/exception/HttpCacheMissException;", "Lcom/apollographql/apollo/exception/JsonDataException;", "Lcom/apollographql/apollo/exception/JsonEncodingException;", "Lcom/apollographql/apollo/exception/MissingValueException;", "Lcom/apollographql/apollo/exception/NoDataException;", "Lcom/apollographql/apollo/exception/NullOrMissingField;", "Lcom/apollographql/apollo/exception/RouterError;", "Lcom/apollographql/apollo/exception/SubscriptionConnectionException;", "Lcom/apollographql/apollo/exception/SubscriptionOperationException;", "apollo-api"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* loaded from: classes12.dex */
+public abstract class ApolloException extends RuntimeException {
+    public /* synthetic */ ApolloException(String str, Throwable th4, DefaultConstructorMarker defaultConstructorMarker) {
+        this(str, th4);
+    }
+
+    public ApolloException(String str, Throwable th4) {
+        super(str, th4);
+    }
+
+    public /* synthetic */ ApolloException(String str, Throwable th4, int i14, DefaultConstructorMarker defaultConstructorMarker) {
+        this((i14 & 1) != 0 ? null : str, (i14 & 2) != 0 ? null : th4, null);
+    }
+}

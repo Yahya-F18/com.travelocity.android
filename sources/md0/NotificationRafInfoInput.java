@@ -1,0 +1,79 @@
+package md0;
+
+import com.expedia.hotels.constants.PackageUnrealDealsConstantsKt;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import ma.AbstractC46506w0;
+import org.jetbrains.annotations.NotNull;
+
+/* compiled from: NotificationRafInfoInput.kt */
+@Metadata(m122959d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0006\n\u0002\u0010\b\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\t\b\u0086\b\u0018\u00002\u00020\u0001B3\u0012\u0010\b\u0002\u0010\u0004\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00030\u0002\u0012\u0010\b\u0002\u0010\u0006\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00050\u0002\u0012\u0006\u0010\u0007\u001a\u00020\u0005¢\u0006\u0004\b\b\u0010\tJ\u0010\u0010\n\u001a\u00020\u0005HÖ\u0001¢\u0006\u0004\b\n\u0010\u000bJ\u0010\u0010\r\u001a\u00020\fHÖ\u0001¢\u0006\u0004\b\r\u0010\u000eJ\u001a\u0010\u0011\u001a\u00020\u00102\b\u0010\u000f\u001a\u0004\u0018\u00010\u0001HÖ\u0003¢\u0006\u0004\b\u0011\u0010\u0012R\u001f\u0010\u0004\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00030\u00028\u0006¢\u0006\f\n\u0004\b\u0013\u0010\u0014\u001a\u0004\b\u0013\u0010\u0015R\u001f\u0010\u0006\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00050\u00028\u0006¢\u0006\f\n\u0004\b\u0016\u0010\u0014\u001a\u0004\b\u0016\u0010\u0015R\u0017\u0010\u0007\u001a\u00020\u00058\u0006¢\u0006\f\n\u0004\b\u0017\u0010\u0018\u001a\u0004\b\u0017\u0010\u000b¨\u0006\u0019"}, m122960d2 = {"Lmd0/of2;", "", "Lma/w0;", "Lmd0/gk1;", "rafLoginScenario", "", "rafPlacementId", "refcode", "<init>", "(Lma/w0;Lma/w0;Ljava/lang/String;)V", "toString", "()Ljava/lang/String;", "", "hashCode", "()I", "other", "", "equals", "(Ljava/lang/Object;)Z", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "Lma/w0;", "()Lma/w0;", "b", PackageUnrealDealsConstantsKt.CARD_LINK_CHILD_PREFIX, "Ljava/lang/String;", "bex-api-schema_productionRelease"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* renamed from: md0.of2, reason: from toString */
+/* loaded from: classes17.dex */
+public final /* data */ class NotificationRafInfoInput {
+
+    /* renamed from: a, reason: from kotlin metadata and from toString */
+    @NotNull
+    public final AbstractC46506w0<gk1> rafLoginScenario;
+
+    /* renamed from: b, reason: from kotlin metadata and from toString */
+    @NotNull
+    public final AbstractC46506w0<String> rafPlacementId;
+
+    /* renamed from: c, reason: from kotlin metadata and from toString */
+    @NotNull
+    public final String refcode;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public NotificationRafInfoInput(@NotNull AbstractC46506w0<? extends gk1> rafLoginScenario, @NotNull AbstractC46506w0<String> rafPlacementId, @NotNull String refcode) {
+        Intrinsics.checkNotNullParameter(rafLoginScenario, "rafLoginScenario");
+        Intrinsics.checkNotNullParameter(rafPlacementId, "rafPlacementId");
+        Intrinsics.checkNotNullParameter(refcode, "refcode");
+        this.rafLoginScenario = rafLoginScenario;
+        this.rafPlacementId = rafPlacementId;
+        this.refcode = refcode;
+    }
+
+    @NotNull
+    /* renamed from: a */
+    public final AbstractC46506w0<gk1> m155012a() {
+        return this.rafLoginScenario;
+    }
+
+    @NotNull
+    /* renamed from: b */
+    public final AbstractC46506w0<String> m155013b() {
+        return this.rafPlacementId;
+    }
+
+    @NotNull
+    /* renamed from: c, reason: from getter */
+    public final String getRefcode() {
+        return this.refcode;
+    }
+
+    public boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof NotificationRafInfoInput)) {
+            return false;
+        }
+        NotificationRafInfoInput notificationRafInfoInput = (NotificationRafInfoInput) other;
+        return Intrinsics.m123810e(this.rafLoginScenario, notificationRafInfoInput.rafLoginScenario) && Intrinsics.m123810e(this.rafPlacementId, notificationRafInfoInput.rafPlacementId) && Intrinsics.m123810e(this.refcode, notificationRafInfoInput.refcode);
+    }
+
+    public int hashCode() {
+        return (((this.rafLoginScenario.hashCode() * 31) + this.rafPlacementId.hashCode()) * 31) + this.refcode.hashCode();
+    }
+
+    @NotNull
+    public String toString() {
+        return "NotificationRafInfoInput(rafLoginScenario=" + this.rafLoginScenario + ", rafPlacementId=" + this.rafPlacementId + ", refcode=" + this.refcode + ")";
+    }
+
+    public /* synthetic */ NotificationRafInfoInput(AbstractC46506w0 abstractC46506w0, AbstractC46506w0 abstractC46506w02, String str, int i14, DefaultConstructorMarker defaultConstructorMarker) {
+        this((i14 & 1) != 0 ? AbstractC46506w0.a.f186573b : abstractC46506w0, (i14 & 2) != 0 ? AbstractC46506w0.a.f186573b : abstractC46506w02, str);
+    }
+}

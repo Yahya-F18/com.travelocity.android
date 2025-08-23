@@ -1,0 +1,13 @@
+{
+    "data": {
+        "siteConfigurations": [
+            {
+                "eapid": 0, 
+                "domain": "www.cheaptickets.com", 
+                "siteId": 70301, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70301
+            }
+        ]
+    }
+}

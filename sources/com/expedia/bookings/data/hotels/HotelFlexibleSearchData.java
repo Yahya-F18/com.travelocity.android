@@ -1,0 +1,95 @@
+package com.expedia.bookings.data.hotels;
+
+import java.util.List;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+
+/* compiled from: HotelFlexibleSearchData.kt */
+@Metadata(m122959d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010 \n\u0002\b\u0011\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\b\u0018\u00002\u00020\u0001B)\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\b\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00030\u0007¢\u0006\u0004\b\b\u0010\tJ\u000b\u0010\u0011\u001a\u0004\u0018\u00010\u0003HÆ\u0003J\u0010\u0010\u0012\u001a\u0004\u0018\u00010\u0005HÆ\u0003¢\u0006\u0002\u0010\rJ\u000f\u0010\u0013\u001a\b\u0012\u0004\u0012\u00020\u00030\u0007HÆ\u0003J6\u0010\u0014\u001a\u00020\u00002\n\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u00032\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u000e\b\u0002\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00030\u0007HÆ\u0001¢\u0006\u0002\u0010\u0015J\u0013\u0010\u0016\u001a\u00020\u00052\b\u0010\u0017\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010\u0018\u001a\u00020\u0019HÖ\u0001J\t\u0010\u001a\u001a\u00020\u0003HÖ\u0001R\u0013\u0010\u0002\u001a\u0004\u0018\u00010\u0003¢\u0006\b\n\u0000\u001a\u0004\b\n\u0010\u000bR\u0015\u0010\u0004\u001a\u0004\u0018\u00010\u0005¢\u0006\n\n\u0002\u0010\u000e\u001a\u0004\b\f\u0010\rR\u0017\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00030\u0007¢\u0006\b\n\u0000\u001a\u0004\b\u000f\u0010\u0010¨\u0006\u001b"}, m122960d2 = {"Lcom/expedia/bookings/data/hotels/HotelFlexibleSearchData;", "", "selectedFlexibleValue", "", "mustIncludeWeekend", "", "searchRanges", "", "<init>", "(Ljava/lang/String;Ljava/lang/Boolean;Ljava/util/List;)V", "getSelectedFlexibleValue", "()Ljava/lang/String;", "getMustIncludeWeekend", "()Ljava/lang/Boolean;", "Ljava/lang/Boolean;", "getSearchRanges", "()Ljava/util/List;", "component1", "component2", "component3", "copy", "(Ljava/lang/String;Ljava/lang/Boolean;Ljava/util/List;)Lcom/expedia/bookings/data/hotels/HotelFlexibleSearchData;", "equals", "other", "hashCode", "", "toString", "ExpediaBookings_release"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* loaded from: classes4.dex */
+public final /* data */ class HotelFlexibleSearchData {
+    private final Boolean mustIncludeWeekend;
+
+    @NotNull
+    private final List<String> searchRanges;
+    private final String selectedFlexibleValue;
+
+    public HotelFlexibleSearchData(String str, Boolean bool, @NotNull List<String> searchRanges) {
+        Intrinsics.checkNotNullParameter(searchRanges, "searchRanges");
+        this.selectedFlexibleValue = str;
+        this.mustIncludeWeekend = bool;
+        this.searchRanges = searchRanges;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public static /* synthetic */ HotelFlexibleSearchData copy$default(HotelFlexibleSearchData hotelFlexibleSearchData, String str, Boolean bool, List list, int i14, Object obj) {
+        if ((i14 & 1) != 0) {
+            str = hotelFlexibleSearchData.selectedFlexibleValue;
+        }
+        if ((i14 & 2) != 0) {
+            bool = hotelFlexibleSearchData.mustIncludeWeekend;
+        }
+        if ((i14 & 4) != 0) {
+            list = hotelFlexibleSearchData.searchRanges;
+        }
+        return hotelFlexibleSearchData.copy(str, bool, list);
+    }
+
+    /* renamed from: component1, reason: from getter */
+    public final String getSelectedFlexibleValue() {
+        return this.selectedFlexibleValue;
+    }
+
+    /* renamed from: component2, reason: from getter */
+    public final Boolean getMustIncludeWeekend() {
+        return this.mustIncludeWeekend;
+    }
+
+    @NotNull
+    public final List<String> component3() {
+        return this.searchRanges;
+    }
+
+    @NotNull
+    public final HotelFlexibleSearchData copy(String selectedFlexibleValue, Boolean mustIncludeWeekend, @NotNull List<String> searchRanges) {
+        Intrinsics.checkNotNullParameter(searchRanges, "searchRanges");
+        return new HotelFlexibleSearchData(selectedFlexibleValue, mustIncludeWeekend, searchRanges);
+    }
+
+    public boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof HotelFlexibleSearchData)) {
+            return false;
+        }
+        HotelFlexibleSearchData hotelFlexibleSearchData = (HotelFlexibleSearchData) other;
+        return Intrinsics.m123810e(this.selectedFlexibleValue, hotelFlexibleSearchData.selectedFlexibleValue) && Intrinsics.m123810e(this.mustIncludeWeekend, hotelFlexibleSearchData.mustIncludeWeekend) && Intrinsics.m123810e(this.searchRanges, hotelFlexibleSearchData.searchRanges);
+    }
+
+    public final Boolean getMustIncludeWeekend() {
+        return this.mustIncludeWeekend;
+    }
+
+    @NotNull
+    public final List<String> getSearchRanges() {
+        return this.searchRanges;
+    }
+
+    public final String getSelectedFlexibleValue() {
+        return this.selectedFlexibleValue;
+    }
+
+    public int hashCode() {
+        String str = this.selectedFlexibleValue;
+        int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
+        Boolean bool = this.mustIncludeWeekend;
+        return ((iHashCode + (bool != null ? bool.hashCode() : 0)) * 31) + this.searchRanges.hashCode();
+    }
+
+    @NotNull
+    public String toString() {
+        return "HotelFlexibleSearchData(selectedFlexibleValue=" + this.selectedFlexibleValue + ", mustIncludeWeekend=" + this.mustIncludeWeekend + ", searchRanges=" + this.searchRanges + ")";
+    }
+}

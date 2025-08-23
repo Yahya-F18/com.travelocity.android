@@ -1,0 +1,161 @@
+{
+    "US": {
+        "siteId": 1140,
+        "supportPhoneNumber": {
+            "*": "1-866-649-6924",
+            "iPhone": "1-877-312-2037",
+            "iPad": "1-855-452-0195",
+            "Android": "1-877-222-6503",
+            "AndroidTablet": "1-877-222-6503"
+        },
+        "supportPhoneNumberSilver": {
+            "iPhone": "1-866-538-6228",
+            "iPad": "1-866-539-9230",
+            "Android": "1-877-240-3302",
+            "AndroidTablet": "1-866-573-4664"
+        },
+        "supportPhoneNumberGold": {
+            "iPhone": "1-800-327-4890",
+            "iPad": "1-800-916-4621",
+            "Android": "1-866-925-2524",
+            "AndroidTablet": "1-800-215-0967"
+        },
+        "supportPhoneNumberMiddleTier": {
+            "iPhone": "1-866-538-6228",
+            "iPad": "1-866-539-9230",
+            "Android": "1-877-240-3302",
+            "AndroidTablet": "1-866-573-4664"
+        },
+        "supportPhoneNumberTopTier": {
+            "iPhone": "1-800-327-4890",
+            "iPad": "1-800-916-4621",
+            "Android": "1-866-925-2524",
+            "AndroidTablet": "1-800-215-0967"
+        },
+        "packagesTeleSalesNumber": {
+            "*": "1-800-659-8794",
+            "iPhone": "1-800-659-8794",
+            "iPad": "1-800-659-8794",
+            "Android": "1-800-659-8794",
+            "AndroidTablet": "1-800-659-8794"
+        },
+        "TPID": 6000,
+        "flightsEnabled": false,
+        "carsEnabled": true,
+        "lxEnabled": false,
+        "packagesEnabled": false,
+        "swpEnabled:hotels": true,
+        "earnMessageEnabled:hotels": true,
+        "doNotSellMyPersonalInformationEnabled": true,
+        "carsWebViewEnabled": true,
+        "carsWebViewPageUrl": "Cars?",
+        "url": "expedia.com",
+        "memberDealCardImageUrl": "https://images.trvl-media.com/mobiata/mobile/apps/ExpediaBooking/TabletDestinations/images/las.jpg",
+        "lastMinuteDealsCardImageUrl": "https://images.trvl-media.com/mobiata/mobile/apps/ExpediaBooking/TabletDestinations/images/mauritius.jpg",
+        "countryCode": "USA",
+        "supportedLocales": [
+            {
+                "appLanguage": {
+                    "ios": "en"
+                },
+                "localeIdentifier": "en_US",
+                "languageCode": "en",
+                "languageIdentifier": 1033,
+                "appInfoURL": "https://www.expedia.com/app",
+                "createAccountMarketingText": "Please send me Expedia emails with travel deals, special offers and other information.",
+                "forgotPasswordURL": "https://www.expedia.com/user/forgotpassword",
+                "appSupportURLs": {
+                    "ios": "https://mobiata.zendesk.com/hc/en-us/categories/201854626-Expedia-iOS",
+                    "android": "https://mobiata.zendesk.com/hc/en-us/categories/201854806-Expedia-Android"
+                },
+                "bookingSupportURL": "https://www.expedia.com/contact/en-us/?langid=1033#/",
+                "airlineRulesURL": "https://www.expedia.com/p/info-main/h_fw_default?rhtx=HTX_FLTSRCH_RT&langid=1033#travs",
+                "websiteURL": "https://www.expedia.com/?rfrr=app.iphone",
+                "accountURL": "https://www.expedia.com/user/account",
+                "couponURL": "https://www.expedia.com/user/account/coupons",
+                "termsAndConditionsURL": "https://www.expedia.com/p/info-other/legal.htm",
+                "privacyPolicyURL": "https://www.expedia.com/p/info-other/privacy-policy.htm",
+                "doNotSellMyPersonalInformationURL": "https://www.expedia.com/dnsmpi",
+                "resultsSortFAQLegalLink": "https://www.expedia.com/service/?langid=1033&mobileContact=false#/article/19367",
+                "loyaltyTermsAndConditionsURL": "https://www.expedia.com/loyaltyrewards/pages/info-rewards/expediarewards/terms.htm",
+                "carsTabWebViewURL": "https://www.expedia.com/Cars?mcicid=App.Cars.WebView",
+                "coronavirusInfoUrl": "https://www.expedia.com/service/#/articles/398/61"
+            },
+            {
+                "appLanguage": {
+                    "ios": "es-419"
+                },
+                "localeIdentifier": "es_MX",
+                "languageCode": "es",
+                "languageIdentifier": 2058,
+                "appInfoURL": "https://www.expedia.com/app?langid=2058",
+                "createAccountMarketingText": "Deseo que me envíen correos electrónicos de Expedia.com con promociones, ofertas especiales e información.",
+                "forgotPasswordURL": "https://www.expedia.com/user/forgotpassword?langid=2058",
+                "appSupportURLs": {
+                    "ios": "https://mobiata.zendesk.com/hc/en-us/categories/201854626-Expedia-iOS",
+                    "android": "https://mobiata.zendesk.com/hc/en-us/categories/201854806-Expedia-Android"
+                },
+                "bookingSupportURL": "https://www.expedia.com/service?langid=2058",
+                "airlineRulesURL": "https://www.expedia.com/p/info-main/h_fw_default?rhtx=HTX_FLTSRCH_RT&langid=2058#travs",
+                "websiteURL": "https://www.expedia.com/?langid=2058",
+                "accountURL": "https://www.expedia.com/user/account?langid=2058",
+                "couponURL": "https://www.expedia.com/user/account/coupons?langid=2058",
+                "termsAndConditionsURL": "https://www.expedia.com/p/info-other/legal.htm?langid=2058",
+                "privacyPolicyURL": "https://www.expedia.com/p/info-other/privacy-policy.htm?langid=2058",
+                "doNotSellMyPersonalInformationURL": "https://www.expedia.com/dnsmpi",
+                "resultsSortFAQLegalLink": "https://www.expedia.com/service/?langid=2058&mobileContact=false#/article/19369",
+                "loyaltyTermsAndConditionsURL": "https://www.expedia.com/loyaltyrewards/pages/info-rewards/expediarewards/terms.htm?langid=2058",
+                "carsTabWebViewURL": "https://www.expedia.com/Cars?mcicid=App.Cars.WebView&langid=2058",
+                "coronavirusInfoUrl": "https://www.expedia.com/service/?langid=2058#/articles/448/61"
+            },
+            {
+                "appLanguage": {
+                    "ios": "zh-Hans"
+                },
+                "localeIdentifier": "zh_CN",
+                "languageCode": "zh-Hans",
+                "languageIdentifier": 2052,
+                "appInfoURL": "https://www.expedia.com/app?langid=2052",
+                "createAccountMarketingText": "请将包含旅游优惠、特价优惠及其他信息的 Expedia.com 电子邮件发送给我。",
+                "forgotPasswordURL": "https://www.expedia.com/user/forgotpassword?langid=2052",
+                "appSupportURLs": {
+                    "ios": "https://mobiata.zendesk.com/hc/en-us/categories/201854626-Expedia-iOS",
+                    "android": "https://mobiata.zendesk.com/hc/en-us/categories/201854806-Expedia-Android"
+                },
+                "bookingSupportURL": "https://www.expedia.com/service?langid=2052",
+                "airlineRulesURL": "https://www.expedia.com/p/info-main/h_fw_default?rhtx=HTX_FLTSRCH_RT&langid=2052#travs",
+                "websiteURL": "https://www.expedia.com/?langid=2052",
+                "accountURL": "https://www.expedia.com/user/account?langid=2052",
+                "couponURL": "https://www.expedia.com/user/account/coupons?langid=2052",
+                "termsAndConditionsURL": "https://www.expedia.com/p/info-other/legal.htm?langid=2052",
+                "privacyPolicyURL": "https://www.expedia.com/p/info-other/privacy-policy.htm?langid=2052",
+                "doNotSellMyPersonalInformationURL": "https://www.expedia.com/dnsmpi",
+                "resultsSortFAQLegalLink": "https://www.expedia.com/service/?langid=2052&mobileContact=false#/article/19368",
+                "loyaltyTermsAndConditionsURL": "https://www.expedia.com/loyaltyrewards/pages/info-rewards/expediarewards/terms.htm?langid=2052",
+                "carsTabWebViewURL": "https://www.expedia.com/Cars?mcicid=App.Cars.WebView&langid=2052",
+                "coronavirusInfoUrl": "https://www.expedia.com/service/?langid=2052#/articles/580/61"
+            }
+        ],
+        "branding": "Hotwire",
+        "deepLinkDateFormat": "MM/dd/yyyy",
+        "timeFormat": "h:mm aa",
+        "pointOfSaleId": 1140,
+        "automaticallyMappedLocales": [
+            "en_US",
+            "haw_US",
+            "chr_US",
+            "es_US",
+            "zh_US"
+        ],
+        "shouldDisplayAveragePrices": true,
+        "supportsVipAccess": true,
+        "shouldShowRewards": true,
+        "marketingOptIn": "SHOW_CHECKED",
+        "showPackageFreeUnrealDeal": true,
+        "businessRegion": "NA",
+        "hotMIPSavingsPercentage": "43",
+        "tripOverviewHotelXSellAmount": 367,
+        "tripOverviewHotelXSellCurrencyCode": "USD",
+        "partnerAccountId": "2c47c300-6bbd-412a-8d4f-2ba046bb1598"
+    }
+}

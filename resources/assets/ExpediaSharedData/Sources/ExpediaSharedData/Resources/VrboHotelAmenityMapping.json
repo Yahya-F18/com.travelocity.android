@@ -1,0 +1,23 @@
+{
+    "accessibleBathroom": [2420],
+    "accessibleRoom": [2423],
+    "babysitting": [6, 4695, 4696],
+    "breakfast": [361],
+    "businessCenter": [2065, 2538],
+    "fitnessCenter": [9, 4468, 2008, 5054],
+    "freeAirportShuttle": [10, 4004, 4005],
+    "freeBreakfast": [2001],
+    "freeInternet": [2127, 2156, 2390, 2392, 2403, 2405, 2407],
+    "freeParking": [3861, 3863, 4450, 4452, 4454],
+    "hotTub": [371, 2822, 3604, 3859],
+    "internetConnection": [333, 2046, 2100, 2101, 2125, 2126, 2157, 2391, 2393, 2404, 2406, 2408],
+    "kidsActivities": [38, 2186, 4697, 4698, 4699, 4700],
+    "kitchen": [312, 2158, 5093],
+    "parking": [2798, 2783, 3862, 3864, 4451, 4453, 1073742906],
+    "petsAllowed": [51, 1073742807],
+    "pool": [14, 24, 2014, 2138, 2820, 2821, 2859, 2860],
+    "restaurant": [19, 2537],
+    "rollInShower": [2421],
+    "roomService": [20, 2015, 2053],
+    "spa": [2017, 2123]
+}

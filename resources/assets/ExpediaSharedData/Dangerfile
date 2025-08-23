@@ -1,0 +1,88 @@
+Encoding.default_external = 'UTF-8'
+
+#Shared Constants Section
+RESOURCE_DIRECTORY = "Sources/ExpediaSharedData/Resources"
+
+#Multibrands Constants Section
+MULTIBRAND_TEAM_NAME = "@ExpediaInc/ewe-ios-multibrands"
+
+MULTIBRAND_SERVER_URLS_FILES = ["#{RESOURCE_DIRECTORY}/CarRentalsServerURLs.json",
+                                "#{RESOURCE_DIRECTORY}/CheapTicketsServerURLs.json",
+                              	"#{RESOURCE_DIRECTORY}/EbookersServerURLs.json",
+                              	"#{RESOURCE_DIRECTORY}/LastMinuteServerURLs.json",
+                              	"#{RESOURCE_DIRECTORY}/MrJetServerURLs.json",
+                              	"#{RESOURCE_DIRECTORY}/OrbitzServerURLs.json",
+                              	"#{RESOURCE_DIRECTORY}/TVLYServerURLs.json",
+                              	"#{RESOURCE_DIRECTORY}/WotifServerURLs.json"]
+
+MULTIBRAND_POS_CONFIG_FILES = ["#{RESOURCE_DIRECTORY}/CarRentalsPointOfSaleConfig.json",
+                               "#{RESOURCE_DIRECTORY}/CheapTicketsPointOfSaleConfig.json",
+                               "#{RESOURCE_DIRECTORY}/EbookersPointOfSaleConfig.json",
+                               "#{RESOURCE_DIRECTORY}/LastMinutePointOfSaleConfig.json",
+                               "#{RESOURCE_DIRECTORY}/MrJetPointOfSaleConfig.json",
+                               "#{RESOURCE_DIRECTORY}/OrbitzPointOfSaleConfig.json",
+                               "#{RESOURCE_DIRECTORY}/TravelocityPointOfSaleConfig.json",
+                               "#{RESOURCE_DIRECTORY}/WotifPointOfSaleConfig.json"]
+
+#Expedia Constants Section
+EXPEDIA_SERVER_URLS_FILE = "#{RESOURCE_DIRECTORY}/ExpediaServerURLs.json"
+EXPEDIA_POS_CONFIG_FILE = "#{RESOURCE_DIRECTORY}/ExpediaPointOfSaleConfig.json"
+
+#Regular Expressions
+REGEX_FOR_SERVER_URLS_JSON_KEY_VALUE_PAIR = "\".+\"\: \".+"
+
+REGEX_FOR_POS_CONFIG_JSON_KEY_VALUE_PAIR = "\".+: .+"
+
+#Reusable Function Section
+def multibrand_files_contains_key_changes(files, keys)
+    changes_required_in_files = files.select do |file|
+        (diff = git.diff_for_file(file)).nil? || keys.any? { |key| not (diff.patch).include?(key) }
+    end
+    return changes_required_in_files.empty?, changes_required_in_files
+end
+
+def modified_keys_from_json(file, regex_for_json)
+    modified_keys = []
+    lines = git.diff_for_file(file).patch.split("\n")
+    lines.select do |current_line|
+      if current_line.start_with?("+", "-") && current_line =~ Regexp.new(regex_for_json)
+        matched_key_expressions = current_line.match(regex_for_json)
+        modified_key = matched_key_expressions[0].split(": ")[0].strip.tr("\"", "")
+        modified_keys.push(modified_key)
+      end
+    end
+    return modified_keys.uniq
+end
+
+#Warning Message Section
+
+POS_CHANGE_MESSAGE = "Please do not add more configurations to POS configuration files. "\
+                    "We are in process of removing Mobile team managed configurations. "\
+                    "These configurations should come from an API or some other central configuration system."
+
+if git.modified_files.include?(EXPEDIA_POS_CONFIG_FILE)
+    warn POS_CHANGE_MESSAGE
+end
+
+MULTIBRAND_POS_CONFIG_FILES.each { |file|
+    if git.modified_files.include?(file)
+        warn POS_CHANGE_MESSAGE
+        break
+    end
+}
+
+if git.modified_files.include?(EXPEDIA_POS_CONFIG_FILE)
+    modified_keys = modified_keys_from_json(EXPEDIA_POS_CONFIG_FILE, REGEX_FOR_POS_CONFIG_JSON_KEY_VALUE_PAIR)
+    does_contain_required_changes, changes_required_in_files = multibrand_files_contains_key_changes(MULTIBRAND_POS_CONFIG_FILES, modified_keys)
+    if !does_contain_required_changes
+      warn "#{MULTIBRAND_TEAM_NAME} Changes made for keys `#{modified_keys}` in `#{EXPEDIA_POS_CONFIG_FILE}` may require similar changes for supported POS(s) in `#{changes_required_in_files}`"
+    end
+end
+
+if git.modified_files.include?(EXPEDIA_SERVER_URLS_FILE)
+  modified_keys = modified_keys_from_json(EXPEDIA_SERVER_URLS_FILE, REGEX_FOR_SERVER_URLS_JSON_KEY_VALUE_PAIR)
+  does_contain_required_changes, changes_required_in_files = multibrand_files_contains_key_changes(MULTIBRAND_SERVER_URLS_FILES, modified_keys)
+  if !does_contain_required_changes
+    warn "#{MULTIBRAND_TEAM_NAME} Changes made in `#{EXPEDIA_SERVER_URLS_FILE}` may require similar changes in `#{changes_required_in_files}`"
+  end
+end

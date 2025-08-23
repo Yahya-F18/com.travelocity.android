@@ -1,0 +1,212 @@
+package py1;
+
+import a03.InterfaceC0087n;
+import androidx.compose.p019ui.Modifier;
+import androidx.compose.runtime.C3049b;
+import androidx.compose.runtime.InterfaceC3048a;
+import bk0.ViewMetadata;
+import com.expedia.destination.navigation.ScreenKt;
+import du3.C23268a;
+import kotlin.C53512x1;
+import kotlin.InterfaceC53426d3;
+import kotlin.Metadata;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.functions.Function3;
+import kotlin.jvm.functions.Function4;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.SourceDebugExtension;
+import ly1.InterfaceC45644m0;
+import md0.ContextInput;
+import p709wm.DestinationRecommendationGuidanceQuery;
+import uz2.AbstractC76863d;
+import uz2.EnumC76865f;
+import vz2.AbstractC78634e;
+import wz2.EnumC81214a;
+import xv3.InterfaceC84103o0;
+
+/* compiled from: QueryComponents_DestinationGuidanceCarousel.kt */
+@Metadata(m122959d1 = {"\u0000D\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0003\n\u0002\u0010\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\u001a\u0091\u0001\u0010\u0017\u001a\u00020\u000e2\u0006\u0010\u0001\u001a\u00020\u00002\b\b\u0002\u0010\u0003\u001a\u00020\u00022\b\b\u0002\u0010\u0005\u001a\u00020\u00042\b\b\u0002\u0010\u0007\u001a\u00020\u00062\b\b\u0002\u0010\t\u001a\u00020\b2\b\b\u0002\u0010\u000b\u001a\u00020\n2\u0014\b\u0002\u0010\u000f\u001a\u000e\u0012\u0004\u0012\u00020\r\u0012\u0004\u0012\u00020\u000e0\f2\b\b\u0002\u0010\u0010\u001a\u00020\u00002\b\b\u0002\u0010\u0011\u001a\u00020\u00002\u0006\u0010\u0013\u001a\u00020\u00122\u0006\u0010\u0014\u001a\u00020\u00002\f\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u000e0\u0015H\u0007¢\u0006\u0004\b\u0017\u0010\u0018¨\u0006\u0019"}, m122960d2 = {"", ScreenKt.TRAVEL_GUIDE_ARGUMENT_NAME, "Lmd0/u40;", "context", "Lwz2/a;", "cacheStrategy", "Luz2/f;", "fetchStrategy", "Lvz2/e;", "batching", "", "enableAutoPersistedQueries", "Lkotlin/Function1;", "", "", "onError", "componentId", "viewModelCreationKey", "Lly1/m0;", "linkClickListener", "accessibilityButton", "Lkotlin/Function0;", "onClickBannerAction", "b", "(Ljava/lang/String;Lmd0/u40;Lwz2/a;Luz2/f;Lvz2/e;ZLkotlin/jvm/functions/Function3;Ljava/lang/String;Ljava/lang/String;Lly1/m0;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/a;III)V", "destination_productionRelease"}, m122961k = 2, m122962mv = {2, 0, 0}, m122964xi = 48)
+@SourceDebugExtension
+/* renamed from: py1.u */
+/* loaded from: classes18.dex */
+public final class C61672u {
+
+    /* compiled from: QueryComponents_DestinationGuidanceCarousel.kt */
+    @Metadata(m122959d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, m122960d2 = {"Lxv3/o0;", "", "<anonymous>", "(Lxv3/o0;)V"}, m122961k = 3, m122962mv = {2, 0, 0})
+    @DebugMetadata(m123674c = "com.eg.shareduicomponents.destination.guidance.QueryComponents_DestinationGuidanceCarouselKt$DestinationGuidanceCarousel$1$1", m123675f = "QueryComponents_DestinationGuidanceCarousel.kt", m123676l = {}, m123677m = "invokeSuspend")
+    /* renamed from: py1.u$a */
+    public static final class a extends SuspendLambda implements Function2<InterfaceC84103o0, Continuation<? super Unit>, Object> {
+
+        /* renamed from: d */
+        public int f245280d;
+
+        /* renamed from: e */
+        public final /* synthetic */ InterfaceC0087n<DestinationRecommendationGuidanceQuery.Data> f245281e;
+
+        /* renamed from: f */
+        public final /* synthetic */ DestinationRecommendationGuidanceQuery f245282f;
+
+        /* renamed from: g */
+        public final /* synthetic */ EnumC81214a f245283g;
+
+        /* renamed from: h */
+        public final /* synthetic */ EnumC76865f f245284h;
+
+        /* renamed from: i */
+        public final /* synthetic */ ViewMetadata f245285i;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public a(InterfaceC0087n<DestinationRecommendationGuidanceQuery.Data> interfaceC0087n, DestinationRecommendationGuidanceQuery destinationRecommendationGuidanceQuery, EnumC81214a enumC81214a, EnumC76865f enumC76865f, ViewMetadata viewMetadata, Continuation<? super a> continuation) {
+            super(2, continuation);
+            this.f245281e = interfaceC0087n;
+            this.f245282f = destinationRecommendationGuidanceQuery;
+            this.f245283g = enumC81214a;
+            this.f245284h = enumC76865f;
+            this.f245285i = viewMetadata;
+        }
+
+        @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+        public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+            return new a(this.f245281e, this.f245282f, this.f245283g, this.f245284h, this.f245285i, continuation);
+        }
+
+        @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+        public final Object invokeSuspend(Object obj) {
+            C23268a.m68194g();
+            if (this.f245280d != 0) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            ResultKt.m122984b(obj);
+            this.f245281e.mo242w(this.f245282f, this.f245283g, this.f245284h, false, this.f245285i);
+            return Unit.f159932a;
+        }
+
+        @Override // kotlin.jvm.functions.Function2
+        public final Object invoke(InterfaceC84103o0 interfaceC84103o0, Continuation<? super Unit> continuation) {
+            return ((a) create(interfaceC84103o0, continuation)).invokeSuspend(Unit.f159932a);
+        }
+    }
+
+    /* compiled from: QueryComponents_DestinationGuidanceCarousel.kt */
+    @Metadata(m122961k = 3, m122962mv = {2, 0, 0}, m122964xi = 48)
+    /* renamed from: py1.u$b */
+    public static final class b implements Function4<Modifier, InterfaceC53426d3<? extends AbstractC76863d<? extends DestinationRecommendationGuidanceQuery.Data>>, InterfaceC3048a, Integer, Unit> {
+
+        /* renamed from: d */
+        public final /* synthetic */ InterfaceC53426d3<AbstractC76863d<DestinationRecommendationGuidanceQuery.Data>> f245286d;
+
+        /* renamed from: e */
+        public final /* synthetic */ InterfaceC45644m0 f245287e;
+
+        /* renamed from: f */
+        public final /* synthetic */ String f245288f;
+
+        /* renamed from: g */
+        public final /* synthetic */ Function0<Unit> f245289g;
+
+        /* JADX WARN: Multi-variable type inference failed */
+        public b(InterfaceC53426d3<? extends AbstractC76863d<DestinationRecommendationGuidanceQuery.Data>> interfaceC53426d3, InterfaceC45644m0 interfaceC45644m0, String str, Function0<Unit> function0) {
+            this.f245286d = interfaceC53426d3;
+            this.f245287e = interfaceC45644m0;
+            this.f245288f = str;
+            this.f245289g = function0;
+        }
+
+        /* renamed from: a */
+        public final void m192410a(Modifier unused$var$, InterfaceC53426d3<? extends AbstractC76863d<DestinationRecommendationGuidanceQuery.Data>> unused$var$2, InterfaceC3048a interfaceC3048a, int i14) {
+            Intrinsics.checkNotNullParameter(unused$var$, "$unused$var$");
+            Intrinsics.checkNotNullParameter(unused$var$2, "$unused$var$");
+            if ((i14 & 129) == 128 && interfaceC3048a.mo12229d()) {
+                interfaceC3048a.mo12256p();
+                return;
+            }
+            if (C3049b.m12463J()) {
+                C3049b.m12472S(794165517, i14, -1, "com.eg.shareduicomponents.destination.guidance.DestinationGuidanceCarousel.<anonymous> (QueryComponents_DestinationGuidanceCarousel.kt:90)");
+            }
+            C61665n.m192392b(this.f245286d, this.f245287e, this.f245288f, this.f245289g, interfaceC3048a, 0);
+            if (C3049b.m12463J()) {
+                C3049b.m12471R();
+            }
+        }
+
+        @Override // kotlin.jvm.functions.Function4
+        public /* bridge */ /* synthetic */ Unit invoke(Modifier modifier, InterfaceC53426d3<? extends AbstractC76863d<? extends DestinationRecommendationGuidanceQuery.Data>> interfaceC53426d3, InterfaceC3048a interfaceC3048a, Integer num) {
+            m192410a(modifier, interfaceC53426d3, interfaceC3048a, num.intValue());
+            return Unit.f159932a;
+        }
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:102:0x013a  */
+    /* JADX WARN: Removed duplicated region for block: B:103:0x013d  */
+    /* JADX WARN: Removed duplicated region for block: B:115:0x015b  */
+    /* JADX WARN: Removed duplicated region for block: B:116:0x015e  */
+    /* JADX WARN: Removed duplicated region for block: B:126:0x0176  */
+    /* JADX WARN: Removed duplicated region for block: B:127:0x0179  */
+    /* JADX WARN: Removed duplicated region for block: B:137:0x0199  */
+    /* JADX WARN: Removed duplicated region for block: B:143:0x01b9  */
+    /* JADX WARN: Removed duplicated region for block: B:157:0x01e6  */
+    /* JADX WARN: Removed duplicated region for block: B:159:0x01ea  */
+    /* JADX WARN: Removed duplicated region for block: B:160:0x01f2  */
+    /* JADX WARN: Removed duplicated region for block: B:162:0x01f6  */
+    /* JADX WARN: Removed duplicated region for block: B:164:0x01fa  */
+    /* JADX WARN: Removed duplicated region for block: B:167:0x0200  */
+    /* JADX WARN: Removed duplicated region for block: B:168:0x0208  */
+    /* JADX WARN: Removed duplicated region for block: B:170:0x020c  */
+    /* JADX WARN: Removed duplicated region for block: B:172:0x020f  */
+    /* JADX WARN: Removed duplicated region for block: B:173:0x0216  */
+    /* JADX WARN: Removed duplicated region for block: B:175:0x021a  */
+    /* JADX WARN: Removed duplicated region for block: B:176:0x021d  */
+    /* JADX WARN: Removed duplicated region for block: B:178:0x0221  */
+    /* JADX WARN: Removed duplicated region for block: B:180:0x0226  */
+    /* JADX WARN: Removed duplicated region for block: B:183:0x0232  */
+    /* JADX WARN: Removed duplicated region for block: B:185:0x023e  */
+    /* JADX WARN: Removed duplicated region for block: B:188:0x0250  */
+    /* JADX WARN: Removed duplicated region for block: B:189:0x0252  */
+    /* JADX WARN: Removed duplicated region for block: B:196:0x0269  */
+    /* JADX WARN: Removed duplicated region for block: B:199:0x02c5  */
+    /* JADX WARN: Removed duplicated region for block: B:200:0x02c7  */
+    /* JADX WARN: Removed duplicated region for block: B:203:0x02cf  */
+    /* JADX WARN: Removed duplicated region for block: B:204:0x02d1  */
+    /* JADX WARN: Removed duplicated region for block: B:211:0x02ee  */
+    /* JADX WARN: Removed duplicated region for block: B:214:0x0312  */
+    /* JADX WARN: Removed duplicated region for block: B:215:0x0348  */
+    /* JADX WARN: Removed duplicated region for block: B:223:0x03b6  */
+    /* JADX WARN: Removed duplicated region for block: B:227:0x03cd  */
+    /* JADX WARN: Removed duplicated region for block: B:229:? A[RETURN, SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:37:0x007d  */
+    /* JADX WARN: Removed duplicated region for block: B:39:0x0082  */
+    /* JADX WARN: Removed duplicated region for block: B:48:0x0099  */
+    /* JADX WARN: Removed duplicated region for block: B:56:0x00b1  */
+    /* JADX WARN: Removed duplicated region for block: B:60:0x00ba  */
+    /* JADX WARN: Removed duplicated region for block: B:61:0x00bf  */
+    /* JADX WARN: Removed duplicated region for block: B:70:0x00d8  */
+    /* JADX WARN: Removed duplicated region for block: B:71:0x00dd  */
+    /* JADX WARN: Removed duplicated region for block: B:80:0x00f6  */
+    /* JADX WARN: Removed duplicated region for block: B:82:0x00fd  */
+    /* JADX WARN: Removed duplicated region for block: B:91:0x0118  */
+    /* JADX WARN: Removed duplicated region for block: B:93:0x011f  */
+    /* renamed from: b */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public static final void m192408b(@org.jetbrains.annotations.NotNull final java.lang.String r29, md0.ContextInput r30, wz2.EnumC81214a r31, uz2.EnumC76865f r32, vz2.AbstractC78634e r33, boolean r34, kotlin.jvm.functions.Function3<? super java.lang.Throwable, ? super androidx.compose.runtime.InterfaceC3048a, ? super java.lang.Integer, kotlin.Unit> r35, java.lang.String r36, java.lang.String r37, @org.jetbrains.annotations.NotNull final ly1.InterfaceC45644m0 r38, @org.jetbrains.annotations.NotNull final java.lang.String r39, @org.jetbrains.annotations.NotNull final kotlin.jvm.functions.Function0<kotlin.Unit> r40, androidx.compose.runtime.InterfaceC3048a r41, final int r42, final int r43, final int r44) {
+        /*
+            Method dump skipped, instructions count: 991
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: py1.C61672u.m192408b(java.lang.String, md0.u40, wz2.a, uz2.f, vz2.e, boolean, kotlin.jvm.functions.Function3, java.lang.String, java.lang.String, ly1.m0, java.lang.String, kotlin.jvm.functions.Function0, androidx.compose.runtime.a, int, int, int):void");
+    }
+
+    /* renamed from: c */
+    public static final Unit m192409c(String str, ContextInput contextInput, EnumC81214a enumC81214a, EnumC76865f enumC76865f, AbstractC78634e abstractC78634e, boolean z14, Function3 function3, String str2, String str3, InterfaceC45644m0 interfaceC45644m0, String str4, Function0 function0, int i14, int i15, int i16, InterfaceC3048a interfaceC3048a, int i17) {
+        m192408b(str, contextInput, enumC81214a, enumC76865f, abstractC78634e, z14, function3, str2, str3, interfaceC45644m0, str4, function0, interfaceC3048a, C53512x1.m167679a(i14 | 1), C53512x1.m167679a(i15), i16);
+        return Unit.f159932a;
+    }
+}

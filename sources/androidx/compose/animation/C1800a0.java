@@ -1,0 +1,19 @@
+package androidx.compose.animation;
+
+import com.expedia.hotels.constants.PackageUnrealDealsConstantsKt;
+import kotlin.Metadata;
+
+/* compiled from: FlingCalculator.kt */
+@Metadata(m122959d1 = {"\u0000\b\n\u0002\u0010\u0007\n\u0002\b\b\u001a\u001f\u0010\u0003\u001a\u00020\u00002\u0006\u0010\u0001\u001a\u00020\u00002\u0006\u0010\u0002\u001a\u00020\u0000H\u0002¢\u0006\u0004\b\u0003\u0010\u0004\"\u0014\u0010\u0007\u001a\u00020\u00008\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u0005\u0010\u0006¨\u0006\b"}, m122960d2 = {"", "friction", "density", PackageUnrealDealsConstantsKt.CARD_LINK_CHILD_PREFIX, "(FF)F", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "F", "DecelerationRate", "animation_release"}, m122961k = 2, m122962mv = {1, 8, 0}, m122964xi = 48)
+/* renamed from: androidx.compose.animation.a0 */
+/* loaded from: classes.dex */
+public final class C1800a0 {
+
+    /* renamed from: a */
+    public static final float f8663a = (float) (Math.log(0.78d) / Math.log(0.9d));
+
+    /* renamed from: c */
+    public static final float m6334c(float f14, float f15) {
+        return f15 * 386.0878f * 160.0f * f14;
+    }
+}

@@ -1,0 +1,38 @@
+package tv2;
+
+import com.expedia.hotels.constants.PackageUnrealDealsConstantsKt;
+import kotlin.Metadata;
+import org.jetbrains.annotations.NotNull;
+
+/* compiled from: TripsEGSignal.kt */
+@Metadata(m122959d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0005\b\u0007\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001B\u0011\u0012\b\u0010\u0003\u001a\u0004\u0018\u00010\u0002¢\u0006\u0004\b\u0004\u0010\u0005R\u001c\u0010\u0003\u001a\u0004\u0018\u00010\u00028\u0016X\u0096\u0004¢\u0006\f\n\u0004\b\u0006\u0010\u0007\u001a\u0004\b\u0006\u0010\bR\u001a\u0010\r\u001a\u00020\t8\u0016X\u0096\u0004¢\u0006\f\n\u0004\b\n\u0010\u000b\u001a\u0004\b\n\u0010\f¨\u0006\u000e"}, m122960d2 = {"Ltv2/d;", "Ltv2/l0;", "", "payload", "<init>", "(Ljava/lang/String;)V", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "Ljava/lang/String;", "()Ljava/lang/String;", "Ltv2/r0;", "b", "Ltv2/r0;", "()Ltv2/r0;", "topic", "trips_productionRelease"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* renamed from: tv2.d */
+/* loaded from: classes2.dex */
+public final class C74232d extends AbstractC74249l0<String> {
+
+    /* renamed from: a, reason: from kotlin metadata */
+    public final String payload;
+
+    /* renamed from: b, reason: from kotlin metadata */
+    @NotNull
+    public final EnumC74261r0 topic;
+
+    public C74232d(String str) {
+        super(null);
+        this.payload = str;
+        this.topic = EnumC74261r0.f300071N;
+    }
+
+    @Override // vj0.InterfaceC77834c
+    /* renamed from: a, reason: from getter */
+    public String getPayload() {
+        return this.payload;
+    }
+
+    @Override // vj0.InterfaceC77834c
+    @NotNull
+    /* renamed from: b, reason: from getter */
+    public EnumC74261r0 getTopic() {
+        return this.topic;
+    }
+}

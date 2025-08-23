@@ -1,0 +1,17 @@
+package kotlin;
+
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+/* compiled from: SlotTable.kt */
+@Metadata(m122959d1 = {"\u0000\u0016\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b2\u0018\u00002\u00020\u0001B\t\b\u0004¢\u0006\u0004\b\u0002\u0010\u0003\u0082\u0001\u0002\u0004\u0005¨\u0006\u0006"}, m122960d2 = {"Ln0/a3;", "", "<init>", "()V", "Ln0/d;", "Ln0/b2;", "runtime_release"}, m122961k = 1, m122962mv = {1, 8, 0}, m122964xi = 48)
+/* renamed from: n0.a3 */
+/* loaded from: classes.dex */
+public abstract class AbstractC53411a3 {
+    public /* synthetic */ AbstractC53411a3(DefaultConstructorMarker defaultConstructorMarker) {
+        this();
+    }
+
+    public AbstractC53411a3() {
+    }
+}

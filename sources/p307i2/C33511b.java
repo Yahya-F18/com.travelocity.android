@@ -1,0 +1,16 @@
+package p307i2;
+
+import com.expedia.hotels.constants.PackageUnrealDealsConstantsKt;
+import kotlin.Metadata;
+import p437n2.C53612b;
+
+/* compiled from: BaselineShift.kt */
+@Metadata(m122959d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0007\n\u0002\b\u0004\u001a*\u0010\u0005\u001a\u00020\u00002\u0006\u0010\u0001\u001a\u00020\u00002\u0006\u0010\u0002\u001a\u00020\u00002\u0006\u0010\u0004\u001a\u00020\u0003H\u0007ø\u0001\u0000¢\u0006\u0004\b\u0005\u0010\u0006\u0082\u0002\u0007\n\u0005\b¡\u001e0\u0001¨\u0006\u0007"}, m122960d2 = {"Li2/a;", "start", "stop", "", "fraction", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "(FFF)F", "ui-text_release"}, m122961k = 2, m122962mv = {1, 8, 0}, m122964xi = 48)
+/* renamed from: i2.b */
+/* loaded from: classes.dex */
+public final class C33511b {
+    /* renamed from: a */
+    public static final float m99421a(float f14, float f15, float f16) {
+        return C33510a.m99413d(C53612b.m168073b(f14, f15, f16));
+    }
+}

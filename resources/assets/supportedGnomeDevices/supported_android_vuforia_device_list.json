@@ -1,0 +1,480 @@
+{
+  "supportedAndroidVuforiaDevices": [
+    {
+      "deviceName": "Samsung Galaxy A5",
+      "deviceModelList": [
+        "SM-A520F",
+        "SM-A520S",
+        "SM-A520L",
+        "SM-A520K",
+        "SM-A520W"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy J5 Pro",
+      "deviceModelList": [
+        "SM-J530Y",
+        "SM-J530YM",
+        "SM-J530F",
+        "SM-J530FM",
+        "SM-J530G",
+        "SM-J530GM",
+        "SM-J530K",
+        "SM-J530L",
+        "SM-J530S"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy S6",
+      "deviceModelList": [
+        "SM-G920F",
+        "SM-G920S",
+        "SM-G920I",
+        "SM-G920K",
+        "SM-G920L",
+        "SM-G9200",
+        "SM-G920P",
+        "SM-G920V",
+        "SM-G9209",
+        "SM-G920W8",
+        "SM-G9208",
+        "SAMSUNG-SM-G920A",
+        "SM-G920T",
+        "SM-G920R4",
+        "SM-G920R7",
+        "SM-G920X"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy S6 Edge",
+      "deviceModelList": [
+        "SM-G925I",
+        "SM-G925S",
+        "SM-G9250",
+        "SM-G925K",
+        "SM-G925F",
+        "SM-G925L",
+        "SM-G925V",
+        "SM-G925W8",
+        "SM-G925T",
+        "SM-G925P",
+        "SAMSUNG-SM-G925A",
+        "SM-G925X"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy S6 Edge Plus",
+      "deviceModelList": [
+        "SM-G928V",
+        "SM-G928S",
+        "SM-G928F",
+        "SM-G928C",
+        "SM-G928G",
+        "SM-G928K",
+        "SM-G9287",
+        "SM-G928L",
+        "SM-G9287C",
+        "SM-G928T",
+        "SM-G9280",
+        "SM-G928I",
+        "SAMSUNG-SM-G928A",
+        "SM-G928P",
+        "SM-G928W8",
+        "SM-G928A",
+        "SM-G928R4",
+        "SM-G928X"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy A7",
+      "deviceModelList": [
+        "SM-A720F",
+        "SM-A720S",
+        "SM-A720X"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy J7 Pro",
+      "deviceModelList": [
+        "SM-J730G",
+        "SM-J730K",
+        "SM-J730F",
+        "SM-J730FM",
+        "SM-J730GM"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy S7",
+      "deviceModelList": [
+        "SM-G930F",
+        "SM-G930K",
+        "SM-G930L",
+        "SM-G930S",
+        "SM-G930W8",
+        "SAMSUNG-SM-G930A",
+        "SM-G930P",
+        "SM-G930V",
+        "SM-G9300",
+        "SM-G930T",
+        "SM-G930R4",
+        "SM-G9308",
+        "SM-G930U",
+        "SM-G930T1",
+        "SAMSUNG-SM-G930AZ",
+        "SM-G930VL",
+        "SM-G930R7",
+        "SM-G930R6"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy S7 Edge",
+      "deviceModelList": [
+        "SM-G935F",
+        "SM-G935S",
+        "SM-G935K",
+        "SM-G935X",
+        "SM-G935L",
+        "SM-G935W8",
+        "SM-G935U",
+        "SM-G935V",
+        "SM-G935T",
+        "SM-G935P",
+        "SM-G9350",
+        "SAMSUNG-SM-G935A",
+        "SM-G935R4",
+        "SC-02H",
+        "SCV33"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy A8 Plus",
+      "deviceModelList": [
+        "SM-A730F",
+        "SM-A730X"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy S8",
+      "deviceModelList": [
+        "SM-G950F",
+        "SM-G950N",
+        "SM-G950X",
+        "SM-G950XN",
+        "SM-G950U",
+        "SM-G9500",
+        "SM-G950U1",
+        "SM-G950W",
+        "SM-G9508",
+        "SM-G950K",
+        "SM-G950XC",
+        "SC-02J",
+        "SCV36"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy S8 Plus",
+      "deviceModelList": [
+        "SM-G955F",
+        "SM-G955N",
+        "SM-G955X",
+        "SM-G955XN",
+        "SM-G955U",
+        "SM-G9550",
+        "SM-G955U1",
+        "SM-G955W",
+        "SM-G955XC",
+        "SC-03J",
+        "SCV35"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy S9",
+      "deviceModelList": [
+        "SM-G960F",
+        "SM-G960N",
+        "SM-G960X",
+        "SM-G960XN",
+        "SM-G960U",
+        "SM-G9600",
+        "SM-G9608",
+        "SM-G960U1",
+        "SM-G960W"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy S9 Plus",
+      "deviceModelList": [
+        "SM-G965F",
+        "SM-G965N",
+        "SM-G965X",
+        "SM-G965XN",
+        "SM-G965U",
+        "SM-G9650",
+        "SM-G965XU",
+        "SM-G965S",
+        "SM-G965U1",
+        "SM-G965W"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy Note 5",
+      "deviceModelList": [
+        "SM-N920V",
+        "SM-N920S",
+        "SM-N9208",
+        "SM-N920K",
+        "SM-N920L",
+        "SM-N920C",
+        "SM-N920I",
+        "SM-N9200",
+        "SM-N920T",
+        "SM-N920P",
+        "SM-N920G",
+        "SAMSUNG-SM-N920A",
+        "SM-N920W8"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy Note 8",
+      "deviceModelList": [
+        "SM-N950F",
+        "SM-N950XN",
+        "SM-N950N",
+        "SM-N950U",
+        "SM-N9500",
+        "SM-N950W",
+        "SM-N9508",
+        "SC-01K",
+        "SCV37"
+      ]
+    },
+    {
+      "deviceName": "Samsung Galaxy Note 9",
+      "deviceModelList": [
+        "SM-N960F",
+        "SM-N960N",
+        "SM-N960XN",
+        "SM-N960X",
+        "SM-N960U",
+        "SM-N960U1",
+        "SM-N9600",
+        "SM-N960W",
+        "SM-N960XU"
+      ]
+    },
+    {
+      "deviceName": "ASUS ZenFone AR",
+      "deviceModelList": [
+        "ASUS_A002",
+        "ASUS_A002A"
+      ]
+    },
+    {
+      "deviceName": "Xiaomi Redmi 3S",
+      "deviceModelList": []
+    },
+    {
+      "deviceName": "Google Pixel",
+      "deviceModelList": ["Pixel"]
+    },
+    {
+      "deviceName": "Google Pixel XL",
+      "deviceModelList": ["Pixel XL"]
+    },
+    {
+      "deviceName": "Google Pixel 2",
+      "deviceModelList": ["Pixel 2"]
+    },
+    {
+      "deviceName": "Google Pixel 2 XL",
+      "deviceModelList": ["Pixel 2 XL"]
+    },
+    {
+      "deviceName": "Google Pixel 3",
+      "deviceModelList": ["Pixel 3"]
+    },
+    {
+      "deviceName": "Google Pixel 3 XL",
+      "deviceModelList": ["Pixel 3 XL"]
+    },
+    {
+      "deviceName": "OPPO ",
+      "deviceModelList": [
+        "R11",
+        "R11s",
+        "R11t"
+      ]
+    },
+    {
+      "deviceName": "Motorola Moto G4",
+      "deviceModelList": ["Moto G (4)"]
+    },
+    {
+      "deviceName": "Xiaomi Redmi Note 3",
+      "deviceModelList": []
+    },
+    {
+      "deviceName": "Huawei Mate 10",
+      "deviceModelList": [
+        "ALP-AL00",
+        "ALP-L29",
+        "ALP-TL00",
+        "ALP-L09"
+      ]
+    },
+    {
+      "deviceName": "Huawei Mate 10 Pro",
+      "deviceModelList": [
+        "BLA-AL00",
+        "BLA-L29",
+        "BLA-L09",
+        "BLA-TL00",
+        "BLA-A09"
+      ]
+    },
+    {
+      "deviceName": "Huawei P10",
+      "deviceModelList": [
+        "VTR-AL00",
+        "VTR-L09",
+        "VTR-L29",
+        "VTR-TL00"
+      ]
+    },
+    {
+      "deviceName": "Huawei P10 Lite",
+      "deviceModelList": [
+        "WAS-L03T",
+        "WAS-LX1",
+        "WAS-LX1A",
+        "WAS-LX2",
+        "WAS-LX2J",
+        "WAS-LX3"
+      ]
+    },
+    {
+      "deviceName": "Huawei P20 Lite",
+      "deviceModelList": [
+        "ANE-LX2J",
+        "HWV32",
+        "ANE-LX1",
+        "ANE-LX2",
+        "ANE-LX3"
+      ]
+    },
+    {
+      "deviceName": "Huawei P20",
+      "deviceModelList": [
+        "EML-AL00",
+        "EML-L09",
+        "EML-L29",
+        "EML-TL00"
+      ]
+    },
+    {
+      "deviceName": "Huawei P20 Pro",
+      "deviceModelList": [
+        "CLT-AL00",
+        "CLT-AL01",
+        "CLT-L04",
+        "CLT-L09",
+        "CLT-L29",
+        "CLT-TL00",
+        "CLT-TL01"
+      ]
+    },
+    {
+      "deviceName": "LG V30 Plus",
+      "deviceModelList": [
+        "LGM-V300K",
+        "LGM-V300L",
+        "L-01K",
+        "LGM-V300S",
+        "LG-H933",
+        "LG-US998",
+        "LG-AS998",
+        "LG-H930",
+        "LG-H931",
+        "VS996",
+        "LG-H932",
+        "LG-LS998",
+        "LGV35"
+      ]
+    },
+    {
+      "deviceName": "LG G6",
+      "deviceModelList": [
+        "LG-AS993",
+        "LG-H870",
+        "LG-H870AR",
+        "LG-H870DS",
+        "LG-H870I",
+        "LG-H870S",
+        "LG-H871",
+        "LG-H872",
+        "LG-H872PR",
+        "LG-H873",
+        "LG-LS993",
+        "LGM-G600K",
+        "LGM-G600L",
+        "LGM-G600S",
+        "LGUS997",
+        "VS988"
+      ]
+    },
+    {
+      "deviceName": "LG G7",
+      "deviceModelList": [
+        "LG-G710",
+        "LM-G710",
+        "LM-G710N",
+        "LM-G710VM",
+        "LM-G710V",
+        "LM-G710S",
+        "LM-G710K"
+      ]
+    },
+    {
+      "deviceName": "LG G7 Plus",
+      "deviceModelList": [
+        "LG-G710",
+        "LM-G710",
+        "LM-G710N",
+        "LM-G710VM",
+        "LM-G710V",
+        "LM-G710S",
+        "LM-G710K"
+      ]
+    },
+    {
+      "deviceName": "Sony Xperia Z5",
+      "deviceModelList": [
+        "501SO",
+        "E6603",
+        "E6653",
+        "SO-01H",
+        "SOV32",
+        "E6633",
+        "E6683"
+      ]
+    },
+    {
+      "deviceName": "Sony Xperia XZ",
+      "deviceModelList": [
+        "601SO",
+        "F8331",
+        "F8332",
+        "SO-01J",
+        "SOV34"
+      ]
+    },
+    {
+      "deviceName": "ONEPLUS 3 ",
+      "deviceModelList": ["A3000"]
+    },
+    {
+      "deviceName": "ONEPLUS 5 ",
+      "deviceModelList": ["A5000"]
+    }
+  ]
+}

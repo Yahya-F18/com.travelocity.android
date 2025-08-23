@@ -1,0 +1,90 @@
+package okio;
+
+import java.io.RandomAccessFile;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+
+/* compiled from: JvmFileHandle.kt */
+@Metadata(m122959d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0012\n\u0002\b\u0007\b\u0000\u0018\u00002\u00020\u0001B\u0015\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005¢\u0006\u0002\u0010\u0006J\b\u0010\u0007\u001a\u00020\bH\u0014J\b\u0010\t\u001a\u00020\bH\u0014J(\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\u0010\u001a\u00020\u000b2\u0006\u0010\u0011\u001a\u00020\u000bH\u0014J\u0010\u0010\u0012\u001a\u00020\b2\u0006\u0010\u0013\u001a\u00020\rH\u0014J\b\u0010\u0014\u001a\u00020\rH\u0014J(\u0010\u0015\u001a\u00020\b2\u0006\u0010\f\u001a\u00020\r2\u0006\u0010\u000e\u001a\u00020\u000f2\u0006\u0010\u0010\u001a\u00020\u000b2\u0006\u0010\u0011\u001a\u00020\u000bH\u0014R\u000e\u0010\u0004\u001a\u00020\u0005X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u0016"}, m122960d2 = {"Lokio/JvmFileHandle;", "Lokio/FileHandle;", "readWrite", "", "randomAccessFile", "Ljava/io/RandomAccessFile;", "(ZLjava/io/RandomAccessFile;)V", "protectedClose", "", "protectedFlush", "protectedRead", "", "fileOffset", "", "array", "", "arrayOffset", "byteCount", "protectedResize", "size", "protectedSize", "protectedWrite", "okio"}, m122961k = 1, m122962mv = {1, 9, 0}, m122964xi = 48)
+/* loaded from: classes11.dex */
+public final class JvmFileHandle extends FileHandle {
+
+    @NotNull
+    private final RandomAccessFile randomAccessFile;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public JvmFileHandle(boolean z14, @NotNull RandomAccessFile randomAccessFile) {
+        super(z14);
+        Intrinsics.checkNotNullParameter(randomAccessFile, "randomAccessFile");
+        this.randomAccessFile = randomAccessFile;
+    }
+
+    @Override // okio.FileHandle
+    public synchronized void protectedClose() {
+        this.randomAccessFile.close();
+    }
+
+    @Override // okio.FileHandle
+    public synchronized void protectedFlush() {
+        this.randomAccessFile.getFD().sync();
+    }
+
+    @Override // okio.FileHandle
+    public synchronized int protectedRead(long fileOffset, @NotNull byte[] array, int arrayOffset, int byteCount) {
+        Intrinsics.checkNotNullParameter(array, "array");
+        this.randomAccessFile.seek(fileOffset);
+        int i14 = 0;
+        while (true) {
+            if (i14 >= byteCount) {
+                break;
+            }
+            int i15 = this.randomAccessFile.read(array, arrayOffset, byteCount - i14);
+            if (i15 != -1) {
+                i14 += i15;
+            } else if (i14 == 0) {
+                return -1;
+            }
+        }
+        return i14;
+    }
+
+    @Override // okio.FileHandle
+    public synchronized void protectedResize(long size) throws Throwable {
+        JvmFileHandle jvmFileHandle;
+        try {
+            try {
+                long size2 = size();
+                long j14 = size - size2;
+                if (j14 > 0) {
+                    int i14 = (int) j14;
+                    jvmFileHandle = this;
+                    jvmFileHandle.protectedWrite(size2, new byte[i14], 0, i14);
+                } else {
+                    jvmFileHandle = this;
+                    jvmFileHandle.randomAccessFile.setLength(size);
+                }
+                return;
+            } catch (Throwable th4) {
+                th = th4;
+                throw th;
+            }
+        } catch (Throwable th5) {
+            th = th5;
+            throw th;
+        }
+        throw th;
+    }
+
+    @Override // okio.FileHandle
+    public synchronized long protectedSize() {
+        return this.randomAccessFile.length();
+    }
+
+    @Override // okio.FileHandle
+    public synchronized void protectedWrite(long fileOffset, @NotNull byte[] array, int arrayOffset, int byteCount) {
+        Intrinsics.checkNotNullParameter(array, "array");
+        this.randomAccessFile.seek(fileOffset);
+        this.randomAccessFile.write(array, arrayOffset, byteCount);
+    }
+}

@@ -1,0 +1,1 @@
+ALTER TABLE Searches ADD COLUMN Longitude REAL;

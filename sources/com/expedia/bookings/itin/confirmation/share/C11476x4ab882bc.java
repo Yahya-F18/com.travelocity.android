@@ -1,0 +1,27 @@
+package com.expedia.bookings.itin.confirmation.share;
+
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+
+/* compiled from: ItinConfirmationShareButtonView.kt */
+@Metadata(m122961k = 3, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* renamed from: com.expedia.bookings.itin.confirmation.share.ItinConfirmationShareButtonViewKt$ItinConfirmationShareButtonView$1$2$1$1 */
+/* loaded from: classes4.dex */
+public /* synthetic */ class C11476x4ab882bc extends FunctionReferenceImpl implements Function0<Unit> {
+    public C11476x4ab882bc(Object obj) {
+        super(0, obj, ItinConfirmationShareButtonViewModel.class, "dismissError", "dismissError()V", 0);
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public /* bridge */ /* synthetic */ Unit invoke() {
+        invoke2();
+        return Unit.f159932a;
+    }
+
+    /* renamed from: invoke, reason: avoid collision after fix types in other method */
+    public final void invoke2() {
+        ((ItinConfirmationShareButtonViewModel) this.receiver).dismissError();
+    }
+}

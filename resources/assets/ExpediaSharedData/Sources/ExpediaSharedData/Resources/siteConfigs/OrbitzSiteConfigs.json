@@ -1,0 +1,13 @@
+{
+    "data": {
+        "siteConfigurations": [
+            {
+                "eapid": 0, 
+                "domain": "www.orbitz.com", 
+                "siteId": 70201, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70201
+            }
+        ]
+    }
+}

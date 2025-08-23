@@ -1,0 +1,87 @@
+package ac;
+
+import com.expedia.bookings.launch.PhoneLaunchActivity;
+import com.expedia.hotels.constants.PackageUnrealDealsConstantsKt;
+import com.expediagroup.p150ui.platform.mojo.protocol.model.ImageElement;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import ma.InterfaceC46486m0;
+import md0.EnumC46996bm;
+import org.jetbrains.annotations.NotNull;
+
+/* compiled from: ImageFragments.kt */
+@Metadata(m122959d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000b\n\u0002\b\r\b\u0087\b\u0018\u00002\u00020\u0001B)\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u0012\b\u0010\u0005\u001a\u0004\u0018\u00010\u0004\u0012\u0006\u0010\u0006\u001a\u00020\u0002\u0012\u0006\u0010\u0007\u001a\u00020\u0002¢\u0006\u0004\b\b\u0010\tJ\u0010\u0010\n\u001a\u00020\u0002HÖ\u0001¢\u0006\u0004\b\n\u0010\u000bJ\u0010\u0010\r\u001a\u00020\fHÖ\u0001¢\u0006\u0004\b\r\u0010\u000eJ\u001a\u0010\u0012\u001a\u00020\u00112\b\u0010\u0010\u001a\u0004\u0018\u00010\u000fHÖ\u0003¢\u0006\u0004\b\u0012\u0010\u0013R\u0017\u0010\u0003\u001a\u00020\u00028\u0006¢\u0006\f\n\u0004\b\u0014\u0010\u0015\u001a\u0004\b\u0014\u0010\u000bR\u0019\u0010\u0005\u001a\u0004\u0018\u00010\u00048\u0006¢\u0006\f\n\u0004\b\u0016\u0010\u0017\u001a\u0004\b\u0018\u0010\u0019R\u0017\u0010\u0006\u001a\u00020\u00028\u0006¢\u0006\f\n\u0004\b\u001a\u0010\u0015\u001a\u0004\b\u001b\u0010\u000bR\u0017\u0010\u0007\u001a\u00020\u00028\u0006¢\u0006\f\n\u0004\b\u001c\u0010\u0015\u001a\u0004\b\u001d\u0010\u000b¨\u0006\u001e"}, m122960d2 = {"Lac/k6;", "Lma/m0;", "", "__typename", "Lmd0/bm;", ImageElement.JSON_PROPERTY_ASPECT_RATIO, "description", "url", "<init>", "(Ljava/lang/String;Lmd0/bm;Ljava/lang/String;Ljava/lang/String;)V", "toString", "()Ljava/lang/String;", "", "hashCode", "()I", "", "other", "", "equals", "(Ljava/lang/Object;)Z", "d", "Ljava/lang/String;", "e", "Lmd0/bm;", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "()Lmd0/bm;", PhoneLaunchActivity.TAG, "b", "g", PackageUnrealDealsConstantsKt.CARD_LINK_CHILD_PREFIX, "affiliate_productionRelease"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* renamed from: ac.k6, reason: from toString */
+/* loaded from: classes12.dex */
+public final /* data */ class ImageFragments implements InterfaceC46486m0 {
+
+    /* renamed from: d, reason: from kotlin metadata and from toString */
+    @NotNull
+    public final String __typename;
+
+    /* renamed from: e, reason: from kotlin metadata and from toString */
+    public final EnumC46996bm aspectRatio;
+
+    /* renamed from: f, reason: from kotlin metadata and from toString */
+    @NotNull
+    public final String description;
+
+    /* renamed from: g, reason: from kotlin metadata and from toString */
+    @NotNull
+    public final String url;
+
+    public ImageFragments(@NotNull String __typename, EnumC46996bm enumC46996bm, @NotNull String description, @NotNull String url) {
+        Intrinsics.checkNotNullParameter(__typename, "__typename");
+        Intrinsics.checkNotNullParameter(description, "description");
+        Intrinsics.checkNotNullParameter(url, "url");
+        this.__typename = __typename;
+        this.aspectRatio = enumC46996bm;
+        this.description = description;
+        this.url = url;
+    }
+
+    /* renamed from: a, reason: from getter */
+    public final EnumC46996bm getAspectRatio() {
+        return this.aspectRatio;
+    }
+
+    @NotNull
+    /* renamed from: b, reason: from getter */
+    public final String getDescription() {
+        return this.description;
+    }
+
+    @NotNull
+    /* renamed from: c, reason: from getter */
+    public final String getUrl() {
+        return this.url;
+    }
+
+    @NotNull
+    /* renamed from: d, reason: from getter */
+    public final String get__typename() {
+        return this.__typename;
+    }
+
+    public boolean equals(Object other) {
+        if (this == other) {
+            return true;
+        }
+        if (!(other instanceof ImageFragments)) {
+            return false;
+        }
+        ImageFragments imageFragments = (ImageFragments) other;
+        return Intrinsics.m123810e(this.__typename, imageFragments.__typename) && this.aspectRatio == imageFragments.aspectRatio && Intrinsics.m123810e(this.description, imageFragments.description) && Intrinsics.m123810e(this.url, imageFragments.url);
+    }
+
+    public int hashCode() {
+        int iHashCode = this.__typename.hashCode() * 31;
+        EnumC46996bm enumC46996bm = this.aspectRatio;
+        return ((((iHashCode + (enumC46996bm == null ? 0 : enumC46996bm.hashCode())) * 31) + this.description.hashCode()) * 31) + this.url.hashCode();
+    }
+
+    @NotNull
+    public String toString() {
+        return "ImageFragments(__typename=" + this.__typename + ", aspectRatio=" + this.aspectRatio + ", description=" + this.description + ", url=" + this.url + ")";
+    }
+}

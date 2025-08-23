@@ -1,0 +1,28 @@
+package pd3;
+
+import android.webkit.JavascriptInterface;
+import com.expedia.hotels.constants.PackageUnrealDealsConstantsKt;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+
+/* compiled from: YoutubeJavascript.kt */
+@Metadata(m122959d1 = {"\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0005\b\u0000\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0003\u001a\u00020\u0002¢\u0006\u0004\b\u0004\u0010\u0005J\u0017\u0010\t\u001a\u00020\b2\u0006\u0010\u0007\u001a\u00020\u0006H\u0007¢\u0006\u0004\b\t\u0010\nR\u0014\u0010\u0003\u001a\u00020\u00028\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u000b\u0010\f¨\u0006\r"}, m122960d2 = {"Lpd3/c;", "", "Lpd3/b;", "callback", "<init>", "(Lpd3/b;)V", "", "state", "", "onStateChange", "(I)V", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "Lpd3/b;", "core_travelocityRelease"}, m122961k = 1, m122962mv = {1, 9, 0}, m122964xi = 48)
+/* renamed from: pd3.c */
+/* loaded from: classes7.dex */
+public final class C59954c {
+
+    /* renamed from: a, reason: from kotlin metadata */
+    @NotNull
+    public final InterfaceC59953b callback;
+
+    public C59954c(@NotNull InterfaceC59953b callback) {
+        Intrinsics.checkNotNullParameter(callback, "callback");
+        this.callback = callback;
+    }
+
+    @JavascriptInterface
+    public final void onStateChange(int state) {
+        this.callback.mo45787a(state);
+    }
+}

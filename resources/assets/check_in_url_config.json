@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Melia",
+    "url": "https://www.melia.com/booking/checkin/C_Public_CheckIn.jsp?#verMapa",
+    "isConfirmationNumberRequired": true
+  },
+  {
+    "name": "Iberostar",
+    "url": "https://secure.iberostar.com/web-check-in/Checkin.aspx?idiocodi=1",
+    "isConfirmationNumberRequired": false
+  },
+  {
+    "name": "h10",
+    "url": "https://checkinonline.h10hotels.com/sap/bc/ui5_ui5/sap/zey_kiosko/index.html?lang=en&sap-ui-theme=H10@/sap/public/bc/themes/~client-100",
+    "isConfirmationNumberRequired": true
+  },
+  {
+    "name": "Bahia Principe",
+    "url": "https://www.bahia-principe.com/bp18/process/checkin/Index",
+    "isConfirmationNumberRequired": true
+  },
+  {
+    "name": "Palladium Group",
+    "url": "https://checkin.palladiumhotelgroup.com/inicio.action",
+    "isConfirmationNumberRequired": true
+  },
+  {
+    "name": "Club Quarters",
+    "url": "https://clubquartershotels.com/touchlessarrival",
+    "isConfirmationNumberRequired": false
+  },
+  {
+    "name": "NH ",
+    "url": "https://www.nh-hotels.com/servicing",
+    "isConfirmationNumberRequired": true
+  },
+  {
+    "name": "Venetian",
+    "url": "https://www.venetian.com/checkin",
+    "isConfirmationNumberRequired": false
+  },
+  {
+    "name": "Caesars",
+    "url": "https://checkin.caesars.com",
+    "isConfirmationNumberRequired": true
+  }
+]

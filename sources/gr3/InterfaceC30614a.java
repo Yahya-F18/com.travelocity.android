@@ -1,0 +1,105 @@
+package gr3;
+
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.io.IOException;
+import okio.Okio;
+import okio.Sink;
+import okio.Source;
+
+/* compiled from: FileSystem.java */
+/* renamed from: gr3.a */
+/* loaded from: classes11.dex */
+public interface InterfaceC30614a {
+
+    /* renamed from: a */
+    public static final InterfaceC30614a f114404a = new a();
+
+    /* compiled from: FileSystem.java */
+    /* renamed from: gr3.a$a */
+    public static class a implements InterfaceC30614a {
+        @Override // gr3.InterfaceC30614a
+        public Sink appendingSink(File file) throws FileNotFoundException {
+            try {
+                return Okio.appendingSink(file);
+            } catch (FileNotFoundException unused) {
+                file.getParentFile().mkdirs();
+                return Okio.appendingSink(file);
+            }
+        }
+
+        @Override // gr3.InterfaceC30614a
+        public void delete(File file) throws IOException {
+            if (file.delete() || !file.exists()) {
+                return;
+            }
+            throw new IOException("failed to delete " + file);
+        }
+
+        @Override // gr3.InterfaceC30614a
+        public void deleteContents(File file) throws IOException {
+            File[] fileArrListFiles = file.listFiles();
+            if (fileArrListFiles == null) {
+                throw new IOException("not a readable directory: " + file);
+            }
+            for (File file2 : fileArrListFiles) {
+                if (file2.isDirectory()) {
+                    deleteContents(file2);
+                }
+                if (!file2.delete()) {
+                    throw new IOException("failed to delete " + file2);
+                }
+            }
+        }
+
+        @Override // gr3.InterfaceC30614a
+        public boolean exists(File file) throws IOException {
+            return file.exists();
+        }
+
+        @Override // gr3.InterfaceC30614a
+        public void rename(File file, File file2) throws IOException {
+            delete(file2);
+            if (file.renameTo(file2)) {
+                return;
+            }
+            throw new IOException("failed to rename " + file + " to " + file2);
+        }
+
+        @Override // gr3.InterfaceC30614a
+        public Sink sink(File file) throws FileNotFoundException {
+            try {
+                return Okio.sink(file);
+            } catch (FileNotFoundException unused) {
+                file.getParentFile().mkdirs();
+                return Okio.sink(file);
+            }
+        }
+
+        @Override // gr3.InterfaceC30614a
+        public long size(File file) {
+            return file.length();
+        }
+
+        @Override // gr3.InterfaceC30614a
+        public Source source(File file) throws FileNotFoundException {
+            return Okio.source(file);
+        }
+    }
+
+    Sink appendingSink(File file) throws FileNotFoundException;
+
+    void delete(File file) throws IOException;
+
+    void deleteContents(File file) throws IOException;
+
+    boolean exists(File file) throws IOException;
+
+    void rename(File file, File file2) throws IOException;
+
+    Sink sink(File file) throws FileNotFoundException;
+
+    long size(File file);
+
+    Source source(File file) throws FileNotFoundException;
+}

@@ -1,0 +1,17 @@
+package androidx.work;
+
+/* renamed from: androidx.work.R */
+/* loaded from: classes12.dex */
+public final class C4886R {
+
+    /* renamed from: androidx.work.R$bool */
+    public static final class bool {
+        public static int enable_system_alarm_service_default = 2131034115;
+        public static int enable_system_foreground_service_default = 2131034116;
+        public static int enable_system_job_service_default = 2131034117;
+        public static int workmanager_test_configuration = 2131034121;
+    }
+
+    private C4886R() {
+    }
+}

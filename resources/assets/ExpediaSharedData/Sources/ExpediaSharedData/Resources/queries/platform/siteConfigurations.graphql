@@ -1,0 +1,9 @@
+query siteConfigurations($requestInput: SiteConfigurationsRequestInput!){
+  siteConfigurations(request: $requestInput) {
+    __typename,
+    siteId,
+    eapid,
+    tpid,
+    domain
+  }
+}

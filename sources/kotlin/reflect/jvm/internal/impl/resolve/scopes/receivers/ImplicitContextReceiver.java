@@ -1,0 +1,10 @@
+package kotlin.reflect.jvm.internal.impl.resolve.scopes.receivers;
+
+import kotlin.reflect.jvm.internal.impl.name.Name;
+
+/* compiled from: ImplicitReceiver.kt */
+/* loaded from: classes11.dex */
+public interface ImplicitContextReceiver extends ImplicitReceiver {
+    /* renamed from: a */
+    Name mo129004a();
+}

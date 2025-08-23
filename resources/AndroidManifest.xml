@@ -1,0 +1,1733 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="252337000"
+    android:versionName="2025.31.0"
+    android:compileSdkVersion="34"
+    android:compileSdkVersionCodename="14"
+    package="com.travelocity.android"
+    platformBuildVersionCode="34"
+    platformBuildVersionName="14">
+    <uses-sdk
+        android:minSdkVersion="29"
+        android:targetSdkVersion="34"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_SYNC_STATS"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.USE_CREDENTIALS"/>
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-feature
+        android:glEsVersion="0x20000"
+        android:required="true"/>
+    <meta-data
+        android:name="firebase_crashlytics_collection_enabled"
+        android:value="false"/>
+    <queries>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.instagram.android"/>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:scheme="mailto"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <package android:name="com.google.android.apps.maps"/>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+        </intent>
+        <package android:name="com.whatsapp"/>
+        <package android:name="com.facebook.orca"/>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <intent>
+            <action android:name="android.provider.Telephony.SMS_DELIVER"/>
+        </intent>
+        <package android:name="com.android.vending"/>
+        <package android:name="com.google.android.engage.verifyapp"/>
+        <intent>
+            <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER"/>
+        </intent>
+        <package android:name="com.facebook.lite"/>
+        <package android:name="com.samsung.android.mapsagent"/>
+    </queries>
+    <uses-feature android:name="android.hardware.camera.any"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <permission
+        android:name="com.travelocity.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.travelocity.android.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.samsung.android.mapsagent.permission.READ_APP_INFO"/>
+    <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA"/>
+    <application
+        android:theme="@style/Theme"
+        android:label="@string/launcher_name"
+        android:icon="@mipmap/ic_launcher"
+        android:name="com.expedia.bookings.activity.ExpediaBookingApp"
+        android:allowBackup="false"
+        android:hardwareAccelerated="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="false"
+        android:fullBackupContent="@xml/appsflyer_backup_rules"
+        android:usesCleartextTraffic="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:dataExtractionRules="@xml/appsflyer_data_extraction_rules">
+        <activity
+            android:theme="@style/DeeplinkRouterTheme"
+            android:name="com.expedia.bookings.activity.DeepLinkRouterActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="tvly.app.link"/>
+                <data
+                    android:scheme="https"
+                    android:host="tvly-alternate.app.link"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="t.tvly.co"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="tvly"/>
+                <data android:host="home"/>
+                <data android:host="trips"/>
+                <data android:host="showTrips"/>
+                <data android:host="hotelSearch"/>
+                <data android:host="hotels"/>
+                <data android:host="flightSearch"/>
+                <data android:host="carSearch"/>
+                <data android:host="activitySearch"/>
+                <data android:host="signIn"/>
+                <data android:host="supportEmail"/>
+                <data android:host="reviewFeedbackEmail"/>
+                <data android:host="packageSearch"/>
+                <data android:host="flightshare"/>
+                <data android:host="forceBucket"/>
+                <data android:host="forceEnableFeatureFlag"/>
+                <data android:host="forcebucket_abov"/>
+                <data android:host="copyduaid"/>
+                <data android:host="abov"/>
+                <data android:host="webview"/>
+                <data android:host="disruption"/>
+                <data android:host="manageTrip"/>
+                <data android:host="addSharedItinerary"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:path="/"/>
+                <data android:path=""/>
+                <data android:pathPrefix="/emailClick"/>
+                <data android:pathPrefix="/EmailClick"/>
+                <data android:pathPrefix="/emailclick"/>
+                <data android:pathPrefix="/Emailclick"/>
+                <data android:pathPrefix="/mobile/deeplink"/>
+                <data android:pathPrefix="/Mobile/deeplink"/>
+                <data android:pathPrefix="/mobile/Deeplink"/>
+                <data android:pathPrefix="/Mobile/Deeplink"/>
+                <data android:pathPrefix="/api/trips/shared"/>
+                <data android:pathPrefix="/Api/trips/shared"/>
+                <data android:pathPrefix="/api/Trips/shared"/>
+                <data android:pathPrefix="/Api/Trips/shared"/>
+                <data android:pathPrefix="/api/trips/Shared"/>
+                <data android:pathPrefix="/Api/trips/Shared"/>
+                <data android:pathPrefix="/api/Trips/Shared"/>
+                <data android:pathPrefix="/Api/Trips/Shared"/>
+                <data android:pathPrefix="/m/trips/shared"/>
+                <data android:pathPrefix="/M/trips/shared"/>
+                <data android:pathPrefix="/m/Trips/shared"/>
+                <data android:pathPrefix="/M/Trips/shared"/>
+                <data android:pathPrefix="/m/trips/Shared"/>
+                <data android:pathPrefix="/M/trips/Shared"/>
+                <data android:pathPrefix="/m/Trips/Shared"/>
+                <data android:pathPrefix="/M/Trips/Shared"/>
+                <data android:pathPrefix="/external/flights/add"/>
+                <data android:pathPrefix="/tripMap"/>
+                <data android:pathPrefix="/manageTrip"/>
+                <data android:pathPrefix="/things-to-do/"/>
+                <data android:pathPrefix="/activities"/>
+                <data android:path="/hoteis"/>
+                <data android:path="/Hoteis"/>
+                <data android:path="/hotel"/>
+                <data android:path="/Hotel"/>
+                <data android:path="/hotel-search"/>
+                <data android:path="/Hotel-search"/>
+                <data android:path="/hotel-Search"/>
+                <data android:path="/Hotel-Search"/>
+                <data android:path="/hotelSearch"/>
+                <data android:path="/HotelSearch"/>
+                <data android:path="/hoteles"/>
+                <data android:path="/Hoteles"/>
+                <data android:path="/hotell"/>
+                <data android:path="/Hotell"/>
+                <data android:path="/hoteller"/>
+                <data android:path="/Hoteller"/>
+                <data android:path="/hotellit"/>
+                <data android:path="/Hotellit"/>
+                <data android:path="/hotels"/>
+                <data android:path="/Hotels"/>
+                <data android:path="/hotels-hk"/>
+                <data android:path="/Hotels-hk"/>
+                <data android:path="/hotels-HK"/>
+                <data android:path="/Hotels-HK"/>
+                <data android:path="/hotelsearch"/>
+                <data android:path="/Hotelsearch"/>
+                <data android:path="/air"/>
+                <data android:path="/Air"/>
+                <data android:path="/billiga-flyg"/>
+                <data android:path="/Billiga-flyg"/>
+                <data android:path="/billiga-Flyg"/>
+                <data android:path="/Billiga-Flyg"/>
+                <data android:path="/flights"/>
+                <data android:path="/Flights"/>
+                <data android:path="/flights-hk"/>
+                <data android:path="/Flights-hk"/>
+                <data android:path="/flights-HK"/>
+                <data android:path="/Flights-HK"/>
+                <data android:path="/flights-search"/>
+                <data android:path="/Flights-search"/>
+                <data android:path="/flights-Search"/>
+                <data android:path="/Flights-Search"/>
+                <data android:path="/flightsSearch"/>
+                <data android:path="/FlightsSearch"/>
+                <data android:path="/flightssearch"/>
+                <data android:path="/Flightssearch"/>
+                <data android:path="/fluege"/>
+                <data android:path="/Fluege"/>
+                <data android:path="/flybilletter"/>
+                <data android:path="/Flybilletter"/>
+                <data android:path="/halvat-lennot"/>
+                <data android:path="/Halvat-lennot"/>
+                <data android:path="/halvat-Lennot"/>
+                <data android:path="/Halvat-Lennot"/>
+                <data android:path="/passagens-aereas"/>
+                <data android:path="/Passagens-aereas"/>
+                <data android:path="/passagens-Aereas"/>
+                <data android:path="/Passagens-Aereas"/>
+                <data android:path="/vliegtickets"/>
+                <data android:path="/Vliegtickets"/>
+                <data android:path="/vluchten"/>
+                <data android:path="/Vluchten"/>
+                <data android:path="/voli"/>
+                <data android:path="/Voli"/>
+                <data android:path="/vols"/>
+                <data android:path="/Vols"/>
+                <data android:path="/vuelos"/>
+                <data android:path="/Vuelos"/>
+                <data android:path="/vuelos-baratos"/>
+                <data android:path="/Vuelos-baratos"/>
+                <data android:path="/vuelos-Baratos"/>
+                <data android:path="/Vuelos-Baratos"/>
+                <data android:path="/alquiler-coches"/>
+                <data android:path="/Alquiler-coches"/>
+                <data android:path="/alquiler-Coches"/>
+                <data android:path="/Alquiler-Coches"/>
+                <data android:path="/aluguel-de-carros"/>
+                <data android:path="/Aluguel-de-carros"/>
+                <data android:path="/aluguel-De-carros"/>
+                <data android:path="/Aluguel-De-carros"/>
+                <data android:path="/aluguel-de-Carros"/>
+                <data android:path="/Aluguel-de-Carros"/>
+                <data android:path="/aluguel-De-Carros"/>
+                <data android:path="/Aluguel-De-Carros"/>
+                <data android:path="/autohuren"/>
+                <data android:path="/Autohuren"/>
+                <data android:path="/autonvuokraus"/>
+                <data android:path="/Autonvuokraus"/>
+                <data android:path="/autoverhuur"/>
+                <data android:path="/Autoverhuur"/>
+                <data android:path="/biludlejning"/>
+                <data android:path="/Biludlejning"/>
+                <data android:path="/car-hire"/>
+                <data android:path="/Car-hire"/>
+                <data android:path="/car-Hire"/>
+                <data android:path="/Car-Hire"/>
+                <data android:path="/car-rental"/>
+                <data android:path="/Car-rental"/>
+                <data android:path="/car-Rental"/>
+                <data android:path="/Car-Rental"/>
+                <data android:path="/car-search"/>
+                <data android:path="/Car-search"/>
+                <data android:path="/car-Search"/>
+                <data android:path="/Car-Search"/>
+                <data android:path="/carSearch"/>
+                <data android:path="/CarSearch"/>
+                <data android:path="/cars"/>
+                <data android:path="/Cars"/>
+                <data android:path="/carsearch"/>
+                <data android:path="/Carsearch"/>
+                <data android:path="/carSearch/details"/>
+                <data android:path="/CarSearch/details"/>
+                <data android:path="/carsearch/details"/>
+                <data android:path="/Carsearch/details"/>
+                <data android:path="/hyrbil"/>
+                <data android:path="/Hyrbil"/>
+                <data android:path="/leiebil"/>
+                <data android:path="/Leiebil"/>
+                <data android:path="/location-voiture"/>
+                <data android:path="/Location-voiture"/>
+                <data android:path="/location-Voiture"/>
+                <data android:path="/Location-Voiture"/>
+                <data android:path="/mietwagen"/>
+                <data android:path="/Mietwagen"/>
+                <data android:path="/noleggio-auto"/>
+                <data android:path="/Noleggio-auto"/>
+                <data android:path="/noleggio-Auto"/>
+                <data android:path="/Noleggio-Auto"/>
+                <data android:path="/rent-a-car"/>
+                <data android:path="/Rent-a-car"/>
+                <data android:path="/rent-A-car"/>
+                <data android:path="/Rent-A-car"/>
+                <data android:path="/rent-a-Car"/>
+                <data android:path="/Rent-a-Car"/>
+                <data android:path="/rent-A-Car"/>
+                <data android:path="/Rent-A-Car"/>
+                <data android:path="/renta-de-autos"/>
+                <data android:path="/Renta-de-autos"/>
+                <data android:path="/renta-De-autos"/>
+                <data android:path="/Renta-De-autos"/>
+                <data android:path="/renta-de-Autos"/>
+                <data android:path="/Renta-de-Autos"/>
+                <data android:path="/renta-De-Autos"/>
+                <data android:path="/Renta-De-Autos"/>
+                <data android:path="/renta-de-autos-economicos"/>
+                <data android:path="/Renta-de-autos-economicos"/>
+                <data android:path="/renta-De-autos-economicos"/>
+                <data android:path="/Renta-De-autos-economicos"/>
+                <data android:path="/renta-de-Autos-economicos"/>
+                <data android:path="/Renta-de-Autos-economicos"/>
+                <data android:path="/renta-De-Autos-economicos"/>
+                <data android:path="/Renta-De-Autos-economicos"/>
+                <data android:path="/renta-de-autos-Economicos"/>
+                <data android:path="/Renta-de-autos-Economicos"/>
+                <data android:path="/renta-De-autos-Economicos"/>
+                <data android:path="/Renta-De-autos-Economicos"/>
+                <data android:path="/renta-de-Autos-Economicos"/>
+                <data android:path="/Renta-de-Autos-Economicos"/>
+                <data android:path="/renta-De-Autos-Economicos"/>
+                <data android:path="/Renta-De-Autos-Economicos"/>
+                <data android:path="/trips"/>
+                <data android:pathPattern="/trips/.*"/>
+                <data android:path="/user/finditin"/>
+                <data android:path="/ReviewSubmission"/>
+                <data android:path="/user-content/ReviewSubmission"/>
+                <data android:host="shop.travelocity.com"/>
+                <data android:host="www.travelocity.com"/>
+                <data android:host="www.travelocity.ca"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:host="travelocity.tlnk.io"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <data android:scheme="https"/>
+                <data android:host="travelocity.bttn.io"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:pathPattern="/lp/..*/..*/..*/..*"/>
+                <data android:pathPattern=".*/lp/..*/..*/..*/..*"/>
+                <data android:pathPattern=".*\\.d.*\\.Travel-Guide-Hotels"/>
+                <data android:path="/Vacation-Packages"/>
+                <data android:path="/travel-packages"/>
+                <data android:pathPattern="/../Vacaciones"/>
+                <data android:pathPattern="/../voyages"/>
+                <data android:pathPattern="/.*\\.c..\\..*"/>
+                <data android:host="shop.travelocity.com"/>
+                <data android:host="www.travelocity.com"/>
+                <data android:host="www.travelocity.ca"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:pathPattern=".*\\.0-0-d.*-t.*\\..*"/>
+                <data android:host="www.travelocity.com"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:pathPattern=".*\\..*\\.Hotel-Information"/>
+                <data android:host="www.travelocity.com"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="br.ac.travelocity.com"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="click.eg.travelocity.com"/>
+                <data android:path="/"/>
+                <data android:scheme="https"/>
+            </intent-filter>
+        </activity>
+        <meta-data
+            android:name="com.google.ar.core"
+            android:value="optional"/>
+        <meta-data
+            android:name="com.google.ar.core.min_apk_version"
+            android:value="24"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.bookings.affiliate.AffiliateActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.affiliate.managecollection.CollectionListActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.affiliate.managecollection.CollectionDetailActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.bookings.affiliate.affiliateshop.AffiliateShopActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <meta-data
+            android:name="AA_DB_VERSION"
+            android:value="16"/>
+        <meta-data
+            android:name="AA_MODELS"
+            android:value="com.expedia.bookings.model.Search,com.expedia.bookings.model.DismissedItinButton,com.expedia.bookings.notification.Notification"/>
+        <meta-data
+            android:name="com.facebook.sdk.ApplicationId"
+            android:value="@string/facebook_app_id"/>
+        <meta-data
+            android:name="com.facebook.sdk.ClientToken"
+            android:value="@string/facebook_client_token"/>
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/mapsv2_key"/>
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version"/>
+        <activity
+            android:theme="@style/SplashTheme"
+            android:name="com.expedia.bookings.activity.RouterActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity-alias
+            android:name="com.expedia.bookings.activity.SearchActivity"
+            android:exported="true"
+            android:targetActivity="com.expedia.bookings.activity.RouterActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity
+            android:theme="@style/Theme.AppCompat"
+            android:name="com.expedia.bookings.privacy.gdpr.consent.activity.TcfActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.privacy.gdpr.settings.activity.GdprPrivacySettingsActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.loyalty.nondismissiblebanner.NonDismissibleBannerActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.loyalty.onboarding.oneidentityonboarding.OneIdentityAccountMergeActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.loyalty.onboarding.universalonboarding.UniversalOnboardingWelcomeScreenActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.loyalty.onboarding.universalonboarding.UniversalContextualOnboardingScreenActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.loyalty.onboarding.universalonboarding.UniversalOnboardingActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.loyalty.onboarding.presignin.PreSignInActivityV2"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.loyalty.FlightDelayBenefitActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme.Light"
+            android:name="com.expedia.bookings.launch.PhoneLaunchActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.bookings.tripplanning.TripPlanningFoldersActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/InviteFriendTheme"
+            android:name="com.expedia.bookings.launch.referral.invite.InviteFriendActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/InviteFriendTheme"
+            android:name="com.expedia.bookings.launch.referral.ShortJourneyActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/InviteFriendTheme"
+            android:name="com.expedia.bookings.launch.incentives.IncentivesActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <receiver
+            android:name="com.expedia.bookings.launch.referral.invite.receiver.ShareReferralCodeBroadCastReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.extra.CHOSEN_COMPONENT"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@style/InviteFriendTheme"
+            android:label="Friend Landing Page"
+            android:name="com.expedia.bookings.launch.referral.landing.LandingFriendActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:name="com.expedia.account.signin.MFADialogActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/ItinTheme"
+            android:name="com.expedia.bookings.itin.hotel.pricingRewards.HotelItinPricingRewardsActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/ItinTheme"
+            android:name="com.expedia.bookings.itin.hotel.pricingRewards.HotelItinPricingAdditionalInfoActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/ItinTheme"
+            android:name="com.expedia.bookings.itin.common.pricing.rewards.activity.FlightItinPricingRewardsActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UDSFullScreenDialog"
+            android:name="com.expedia.p125lx.searchresults.LXCampaignManagerDetailsActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/ItinTheme"
+            android:name="com.expedia.bookings.itin.car.pricingRewards.CarItinPricingRewardsActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/ItinTheme"
+            android:name="com.expedia.bookings.itin.car.pricingRewards.CarItinPricingAdditionalInfoActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Theme.AccountLib"
+            android:name="com.expedia.bookings.activity.AccountLibActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/TripsTheme"
+            android:name="com.expedia.bookings.activity.UniversalLoginActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/TripsTheme"
+            android:name="com.identity.presentation.LoginContainerActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Theme.Deals"
+            android:name="com.expedia.bookings.mia.activity.MerchandisingOffersActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Theme.TermsAndConditions"
+            android:label="@string/terms_and_conditions"
+            android:name="com.expedia.bookings.mia.activity.TermsAndConditionsActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Theme.Deals"
+            android:label="@string/customer_first_support_toolbar_title"
+            android:name="com.expedia.bookings.mia.activity.CustomerFirstActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:name="com.expedia.p147ui.LOBWebViewActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:name="com.expedia.p147ui.PackagesWebViewActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UDSFullScreenDialog"
+            android:name="com.expedia.bookings.androidcommon.filters.activity.FilterActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UDSFullScreenDialog"
+            android:name="com.expedia.hotels.search.sortAndFilter.HotelFilterActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/V2.Theme.Packages"
+            android:label="Flights"
+            android:name="com.expedia.shopping.flights.activity.FlightActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/V2.Theme.Packages"
+            android:label="Packages"
+            android:name="com.expedia.bookings.packages.activity.PackageActivityV2"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Material.WebView.Theme"
+            android:label="Cars"
+            android:name="com.expedia.bookings.car.activity.CarWebViewActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/V2.Theme.Packages"
+            android:label="@string/cars"
+            android:name="com.expedia.bookings.car.activity.CarSearchActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/V2.Theme.Packages"
+            android:label="@string/cars"
+            android:name="com.expedia.cars.shared.CarResultsActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Material.WebView.Theme"
+            android:name="com.expedia.bookings.activity.WebViewActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/ItinTheme"
+            android:name="com.expedia.bookings.activity.WebViewActivityWithToolbar"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:name="com.expedia.bookings.activity.OpenSourceLicenseWebViewActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:name="com.expedia.bookings.activity.AboutWebViewActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:name="com.expedia.creditcard.CreditCardWebViewActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.creditcard.presentation.application.webview.CreditCardApplicationWebViewActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="uiMode"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.creditcard.presentation.pillarpage.CreditCardPillarPageActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:name="com.expedia.bookings.captcha.CaptchaWebViewActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:name="com.expedia.bookings.activity.DeepLinkWebViewActivity"
+            android:screenOrientation="portrait"
+            android:parentActivityName="com.expedia.bookings.launch.PhoneLaunchActivity"
+            android:resizeableActivity="false">
+            <meta-data
+                android:name="android.support.PARENT_ACTIVITY"
+                android:value=".launch.PhoneLaunchActivity"/>
+        </activity>
+        <activity
+            android:theme="@style/Material.WebView.Theme"
+            android:name="com.expedia.bookings.activity.ChatBotWebViewActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/com_facebook_activity_theme"
+            android:label="@string/app_name"
+            android:name="com.facebook.FacebookActivity"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LoginTheme"
+            android:name="com.expedia.bookings.activity.RestrictedProfileActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.shoppingpath.ShoppingPathActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustNothing"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/TripsTheme"
+            android:name="com.expedia.bookings.androidcommon.mediagallery.MediaGalleryFullScreenActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|keyboardHidden"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/LaunchTheme"
+            android:label="Merchandising Page"
+            android:name="com.experiences.merchandising.p151ui.MerchandisingActivity"/>
+        <activity android:name="com.qualtrics.digital.QualtricsSurveyActivity"/>
+        <activity
+            android:theme="@style/Qualtrics.Theme.Transparent"
+            android:name="com.qualtrics.digital.QualtricsPopOverActivity"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.stories.StoriesActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.stories.TravelStoryFullScreenActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Theme.App.Transparent"
+            android:name="com.expedia.bookings.activity.TravelerChatActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.activity.ForceUpgradeActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.nextclick.NextClickExperienceActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.shaketoreport.view.ShakeToReportActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+        <service
+            android:name="com.expedia.bookings.notification.FCMListenerService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver
+            android:name="com.expedia.bookings.notification.NotificationReceiver"
+            android:exported="false"/>
+        <provider
+            android:name="com.activeandroid.content.ContentProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.travelocity.android"/>
+        <receiver
+            android:name="com.expedia.bookings.tracking.InstallReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.expedia.bookings.account.ExpediaAuthenticatationService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.accounts.AccountAuthenticator"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.accounts.AccountAuthenticator"
+                android:resource="@xml/expedia_authenticator"/>
+        </service>
+        <service
+            android:name="com.expedia.bookings.account.AccountSyncService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.content.SyncAdapter"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.content.SyncAdapter"
+                android:resource="@xml/account_sync_adapter"/>
+        </service>
+        <provider
+            android:name="com.expedia.bookings.account.AccountSyncContentProvider"
+            android:exported="false"
+            android:authorities="@string/authority_account_sync"/>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.travelocity.android.provider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths"/>
+        </provider>
+        <receiver
+            android:name="com.expedia.bookings.itin.utils.NewItinShareTargetBroadcastReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.extra.CHOSEN_COMPONENT"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.expedia.bookings.growth.content.GrowthShareTargetBroadcastReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.extra.CHOSEN_COMPONENT"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.travelocity.android.androidx-startup">
+            <meta-data
+                android:name="com.expedia.bookings.appstartup.QuantumInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.expedia.bookings.appstartup.FirebaseInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.expedia.bookings.androidcommon.process.ProcessImportanceProviderImpl"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.view.ProcessLifecycleInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="com.apollographql.apollo.cache.normalized.sql.ApolloInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="net.danlew.android.joda.JodaTimeInitializer"
+                android:value="androidx.startup"/>
+        </provider>
+        <receiver android:name="com.expedia.bookings.marketing.salesforce.notificationStrategies.PriceAlertsNotificationStrategy.NotificationActionTrackingReceiver"/>
+        <receiver android:name="com.expedia.bookings.trustwidget.EfrBroadcastReceiver"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookingservicing.BookingServicingActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <meta-data
+            android:name="com.facebook.sdk.AutoLogAppEventsEnabled"
+            android:value="false"/>
+        <activity
+            android:theme="@style/Theme.Hotels.Default"
+            android:label="Hotels"
+            android:name="com.expedia.hotels.main.HotelActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Theme.Hotels.GalleryGrid"
+            android:label="Hotels"
+            android:name="com.expedia.hotels.infosite.details.gallery.grid.HotelGalleryGridActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Theme.Hotels.Gallery"
+            android:label="Hotels"
+            android:name="com.expedia.hotels.infosite.details.gallery.HotelDetailGalleryActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.reviews.view.ReviewsActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UDSFullScreenDialog"
+            android:name="com.expedia.hotels.infosite.pricebreakdown.PriceBreakDownActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/UDSFullScreenDialog"
+            android:name="com.expedia.hotels.infosite.details.propertyInfoSectionAction.PropertyInfoSectionActionActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/Theme.Hotels.Default"
+            android:name="com.expedia.hotels.infosite.details.fullScreenGallery.FullScreenGalleryActivity"
+            android:exported="false"
+            android:resizeableActivity="true"/>
+        <activity
+            android:theme="@style/Theme.Checkout.Default"
+            android:label="Checkout"
+            android:name="com.p063eg.checkout.presentation.CheckoutActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Theme.Checkout.Default"
+            android:label="Confirmation"
+            android:name="com.p063eg.checkout.presentation.confirmation.ConfirmationScreenPreviewActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Base.DealDiscovery.Default"
+            android:label="Deal-Discovery"
+            android:name="com.expedia.dealdiscovery.presentation.DealDiscoveryActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.vac.VacActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.bookings.vac.TripCollaborationActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/TripsTheme"
+            android:name="com.expedia.bookings.itin.confirmation.common.ItinConfirmationActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/TripsTheme"
+            android:label="Itin Confirmation Activity"
+            android:name="com.expedia.bookings.itin.confirmation.common.ItinConfirmationRouterActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/TripsTheme"
+            android:name="com.expedia.bookings.sdui.TripsModalActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/V2.Theme.LX"
+            android:label="Activities"
+            android:name="com.expedia.p125lx.main.LXActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/V2.Theme.LX"
+            android:label="Activities"
+            android:name="com.expedia.p125lx.searchresults.LXResultsActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/V2.Theme.LX"
+            android:label="Activities"
+            android:name="com.expedia.p125lx.search.LXSearchActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/V2.Theme.LX"
+            android:label="Activities"
+            android:name="com.expedia.p125lx.infosite.view.LXInfositeActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/V2.Theme.LX"
+            android:label="Activities"
+            android:name="com.expedia.p125lx.infosite.view.NewLXInfositeActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.experiences.searchentry.containers.searchform.p152ui.SearchFormsActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.activity.ProfileActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.profilebase.ProfileBasePageActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.settings.SettingsActivity"
+            android:screenOrientation="portrait"
+            android:configChanges="locale"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.account.SignInActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.activity.ProfileMainActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustPan"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.rewards.RewardsBasePageActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.communicationpref.CommunicationPrefBaseActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.helpfeedback.HelpFeedbackBaseActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.legal.LegalActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.affiliates.AffiliatesAccountDashboardActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.avatar.AvatarActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UPFullScreenDialog"
+            android:name="com.expedia.profile.connections.ConnectionsActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.communications.activity.CommunicationCenterMessageDetailsActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.communications.activity.ConversationActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.creditcard.application.presentation.CreditCardApplicationActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/Base.Insurtech.Default"
+            android:label="Insurtech"
+            android:name="com.expedia.insurtech.presentation.InsurtechPostPurchaseActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.shoppingnavigation.ShoppingNavigationActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.flights.searchresults.presentation.TestActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/EGDSTheme"
+            android:name="com.expedia.bookings.engagement.activity.TravelTriviaActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <receiver
+            android:name="com.expedia.bookings.engagement.activity.receiver.ShareTravelTriviaBroadcastReceiver"
+            android:exported="false"/>
+        <receiver
+            android:name="com.expedia.bookings.engagement.google.GoogleEngageBroadcastReceiver"
+            android:permission="com.google.android.engage.REQUEST_ENGAGE_DATA"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.engage.action.PUBLISH_FEATURED"/>
+                <action android:name="com.google.android.engage.action.PUBLISH_RECOMMENDATION"/>
+            </intent-filter>
+        </receiver>
+        <meta-data
+            android:name="com.google.android.engage.service.ENV"
+            android:value="PRODUCTION"/>
+        <activity
+            android:theme="@style/AppTheme.Base"
+            android:name="com.expedia.destination.DestinationActivity"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/TWFullScreenDialog"
+            android:label="Traveller-Wallet"
+            android:name="com.expedia.travellerwallet.activity.TravellerWalletBaseActivity"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:configChanges="screenSize|orientation"
+            android:windowSoftInputMode="adjustResize"
+            android:resizeableActivity="false"/>
+        <activity
+            android:theme="@style/UDSFullScreenDialog"
+            android:name="com.expedia.bookings.androidcommon.cleanlinessPractices.CleanlinessAndSafetyActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/UDSFullScreenDialog"
+            android:name="com.expedia.bookings.androidcommon.banner.notificationsPopup.NotificationsPopupActivity"
+            android:screenOrientation="portrait"/>
+        <receiver
+            android:name="com.p063eg.shareduicomponents.share.sheet.p067ui.TrackSelectionBroadcastReceiver"
+            android:exported="true"/>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <activity
+            android:name="com.facebook.CustomTabActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="fbconnect"
+                    android:host="cct.com.travelocity.android"/>
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="com.datadog.android.rum.DdRumContentProvider"
+            android:exported="false"
+            android:authorities="com.travelocity.android.provider.datadog.rum"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent"
+            android:label="@string/mcsdk_notification_activity_label"
+            android:name="com.salesforce.marketingcloud.notifications.NotificationOpenActivity"
+            android:taskAffinity="com.travelocity.android.NotificationOpenActivity"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:theme="@style/McSdk.Modal"
+            android:label="@string/mcsdk_iam_activity_label"
+            android:name="com.salesforce.marketingcloud.messages.iam.IamModalActivity"/>
+        <activity
+            android:theme="@style/McSdk.Banner"
+            android:label="@string/mcsdk_iam_activity_label"
+            android:name="com.salesforce.marketingcloud.messages.iam.IamBannerActivity"/>
+        <activity
+            android:theme="@style/McSdk.Fullscreen"
+            android:label="@string/mcsdk_iam_activity_label"
+            android:name="com.salesforce.marketingcloud.messages.iam.IamFullscreenActivity"
+            android:configChanges="screenSize|orientation"/>
+        <activity
+            android:theme="@style/McSdk.Fullscreen"
+            android:label="@string/mcsdk_iam_activity_label"
+            android:name="com.salesforce.marketingcloud.messages.iam.IamFullImageFillActivity"
+            android:configChanges="screenSize|orientation"/>
+        <receiver
+            android:name="com.salesforce.marketingcloud.location.LocationReceiver"
+            android:exported="false"/>
+        <service
+            android:name="com.salesforce.marketingcloud.MCService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <service
+            android:name="com.salesforce.marketingcloud.NotificationOpenedService"
+            android:exported="false"/>
+        <receiver
+            android:name="com.salesforce.marketingcloud.MCReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.ACTION_SHUTDOWN"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+                <action android:name="com.travelocity.android.com.salesforce.marketingcloud.WAKE_FOR_ALARM"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.salesforce.marketingcloud.messages.push.MCFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter android:priority="-1">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <provider
+            android:name="com.salesforce.marketingcloud.MCInitContentProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.travelocity.android.com.salesforce.marketingcloud.initprovider"/>
+        <service
+            android:name="org.altbeacon.beacon.service.BeaconService"
+            android:foregroundServiceType="location"/>
+        <activity
+            android:theme="@style/Theme.App.NoActionBar"
+            android:label="ShowkaseBrowserActivity"
+            android:name="com.airbnb.android.showkase.p062ui.ShowkaseBrowserActivity"
+            android:exported="true"
+            android:configChanges="fontScale|colorMode|layoutDirection|density|smallestScreenSize|screenSize|uiMode|screenLayout|orientation|navigation|keyboardHidden|keyboard|touchscreen|locale|mnc|mcc"/>
+        <activity
+            android:name="androidx.compose.p019ui.tooling.PreviewActivity"
+            android:exported="true"/>
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:name="com.arkoselabs.sdk.activities.ShowEnforcementActivity"
+            android:exported="false"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden"/>
+        <receiver
+            android:name="com.qualtrics.digital.QualtricsNotificationManager"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@style/Qualtrics.Theme.Transparent"
+            android:name="com.qualtrics.digital.QualtricsEmbeddedFeedbackActivity"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:theme="@style/AffirmDefaultTheme"
+            android:name="com.affirm.android.CheckoutActivity"
+            android:launchMode="singleTop"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/AffirmDefaultTheme"
+            android:name="com.affirm.android.VcnCheckoutActivity"
+            android:launchMode="singleTop"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/AffirmDefaultTheme"
+            android:name="com.affirm.android.ModalActivity"
+            android:launchMode="singleTop"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/AffirmDefaultTheme"
+            android:name="com.affirm.android.PrequalActivity"
+            android:launchMode="singleTop"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/AffirmDefaultTheme"
+            android:name="com.affirm.android.LoanAmountActivity"
+            android:launchMode="singleTop"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity
+            android:theme="@style/AffirmDefaultTheme"
+            android:name="com.affirm.android.VcnDisplayActivity"
+            android:launchMode="singleTop"
+            android:configChanges="screenSize|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false"
+            android:directBootAware="true">
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity
+            android:theme="@style/PlacesAutocompleteOverlay"
+            android:label="@string/places_autocomplete_label"
+            android:name="com.google.android.libraries.places.widget.AutocompleteActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+        <service
+            android:name="androidx.camera.core.impl.MetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <service
+            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+            android:enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <service
+            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="@bool/enable_system_job_service_default"
+            android:exported="true"
+            android:directBootAware="false"/>
+        <service
+            android:name="androidx.work.impl.foreground.SystemForegroundService"
+            android:enabled="@bool/enable_system_foreground_service_default"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.utils.ForceStopRunnable.BroadcastReceiver"
+            android:enabled="true"
+            android:exported="false"
+            android:directBootAware="false"/>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.BatteryChargingProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.BatteryNotLowProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.StorageNotLowProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy.NetworkStateProxy"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+            android:enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.facebook.internal.FacebookInitProvider"
+            android:exported="false"
+            android:authorities="com.travelocity.android.FacebookInitProvider"/>
+        <receiver
+            android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.facebook.AuthenticationTokenManager.CurrentAuthenticationTokenChangedBroadcastReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementService"
+            android:enabled="true"
+            android:exported="false"/>
+        <service
+            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="true"
+            android:exported="false"/>
+        <receiver
+            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+            android:permission="com.google.android.c2dm.permission.SEND"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data
+                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+                android:value="true"/>
+        </receiver>
+        <service
+            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+            android:exported="false"
+            android:directBootAware="true">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+            android:enabled="true"
+            android:exported="false">
+            <meta-data
+                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity
+            android:theme="@style/Theme.Hidden"
+            android:name="androidx.credentials.playservices.HiddenActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden"
+            android:fitsSystemWindows="true"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"/>
+        <service
+            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+            android:exported="true"
+            android:visibleToInstantApps="true"/>
+        <provider
+            android:name="com.salesforce.marketingcloud.sfmcsdk.SFMCSdkInitContentProvider"
+            android:enabled="true"
+            android:exported="false"
+            android:authorities="com.travelocity.android.com.salesforce.marketingcloud.sfmcsdk.initprovider"/>
+        <receiver
+            android:name="com.salesforce.marketingcloud.sfmcsdk.SFMCSdkReceiver"
+            android:enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.salesforce.marketingcloud.sfmcsdk.SFMCSdkJobIntentService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false"/>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"/>
+        <uses-library
+            android:name="android.ext.adservices"
+            android:required="false"/>
+        <service
+            android:name="com.google.firebase.sessions.SessionLifecycleService"
+            android:enabled="true"
+            android:exported="false"/>
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:exported="false"
+            android:authorities="com.travelocity.android.firebaseinitprovider"
+            android:initOrder="100"
+            android:directBootAware="true"/>
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true"/>
+        <activity
+            android:theme="@style/WhiteBackgroundTheme"
+            android:name="androidx.test.core.app.InstrumentationActivityInvoker.BootstrapActivity"
+            android:exported="true">
+            <intent-filter android:priority="-100">
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/WhiteBackgroundTheme"
+            android:name="androidx.test.core.app.InstrumentationActivityInvoker.EmptyActivity"
+            android:exported="true">
+            <intent-filter android:priority="-100">
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/WhiteBackgroundDialogTheme"
+            android:name="androidx.test.core.app.InstrumentationActivityInvoker.EmptyFloatingActivity"
+            android:exported="true">
+            <intent-filter android:priority="-100">
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false"/>
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false"/>
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false">
+            <meta-data
+                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                android:value="cct"/>
+        </service>
+        <service
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <receiver
+            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false"/>
+        <activity
+            android:theme="@style/Theme.PlayCore.Transparent"
+            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+            android:exported="false"
+            android:stateNotNeeded="true"/>
+    </application>
+</manifest>

@@ -1,0 +1,26 @@
+package com.google.android.libraries.places.internal;
+
+/* compiled from: com.google.android.libraries.places:places@@4.1.0 */
+/* loaded from: classes10.dex */
+final class zzca implements zzapt {
+    static final zzapt zza = new zzca();
+
+    private zzca() {
+    }
+
+    @Override // com.google.android.libraries.places.internal.zzapt
+    public final boolean zza(int i14) {
+        switch (i14) {
+            case 0:
+            case 1:
+            case 2:
+            case 3:
+            case 4:
+            case 5:
+            case 6:
+                return true;
+            default:
+                return false;
+        }
+    }
+}

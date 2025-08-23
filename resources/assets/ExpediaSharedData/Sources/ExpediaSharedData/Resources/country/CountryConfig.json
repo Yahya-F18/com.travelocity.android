@@ -1,0 +1,761 @@
+{
+  "billingCountryConfigs": {
+    "1": {
+      "postalCodeRequired": true,
+      "stateRequired": "NOT_REQUIRED"
+    },
+    "2": {
+      "postalCodeRequired": true,
+      "stateRequired": "OPTIONAL"
+    },
+    "3": {
+      "postalCodeRequired": false,
+      "stateRequired": "NOT_REQUIRED"
+    },
+    "4": {
+      "postalCodeRequired": false,
+      "stateRequired": "OPTIONAL"
+    },
+    "5": {
+      "postalCodeRequired": true,
+      "stateRequired": "REQUIRED"
+    }
+  },
+  "countries": {
+    "AL": {
+      "configID": "1"
+    },
+    "DZ": {
+      "configID": "1"
+    },
+    "AS": {
+      "configID": "1"
+    },
+    "AD": {
+      "configID": "1"
+    },
+    "AQ": {
+      "configID": "1"
+    },
+    "AR": {
+      "configID": "1"
+    },
+    "AT": {
+      "configID": "1"
+    },
+    "AZ": {
+      "configID": "1"
+    },
+    "BH": {
+      "configID": "1"
+    },
+    "BY": {
+      "configID": "1"
+    },
+    "BE": {
+      "configID": "1"
+    },
+    "BA": {
+      "configID": "1"
+    },
+    "BV": {
+      "configID": "1"
+    },
+    "BR": {
+      "configID": "1"
+    },
+    "IO": {
+      "configID": "1"
+    },
+    "VG": {
+      "configID": "1"
+    },
+    "BG": {
+      "configID": "1"
+    },
+    "TD": {
+      "configID": "1"
+    },
+    "CL": {
+      "configID": "1"
+    },
+    "CX": {
+      "configID": "1"
+    },
+    "CC": {
+      "configID": "1"
+    },
+    "CR": {
+      "configID": "1"
+    },
+    "HR": {
+      "configID": "1"
+    },
+    "CY": {
+      "configID": "1"
+    },
+    "CZ": {
+      "configID": "1"
+    },
+    "DK": {
+      "configID": "1"
+    },
+    "EC": {
+      "configID": "1"
+    },
+    "ET": {
+      "configID": "1"
+    },
+    "FK": {
+      "configID": "1"
+    },
+    "FO": {
+      "configID": "1"
+    },
+    "FM": {
+      "configID": "1"
+    },
+    "FI": {
+      "configID": "1"
+    },
+    "FR": {
+      "configID": "1"
+    },
+    "GF": {
+      "configID": "1"
+    },
+    "PF": {
+      "configID": "1"
+    },
+    "GA": {
+      "configID": "1"
+    },
+    "DE": {
+      "configID": "1"
+    },
+    "GI": {
+      "configID": "1"
+    },
+    "GR": {
+      "configID": "1"
+    },
+    "GL": {
+      "configID": "1"
+    },
+    "GP": {
+      "configID": "1"
+    },
+    "GU": {
+      "configID": "1"
+    },
+    "GW": {
+      "configID": "1"
+    },
+    "HT": {
+      "configID": "1"
+    },
+    "HM": {
+      "configID": "1"
+    },
+    "HN": {
+      "configID": "1"
+    },
+    "HU": {
+      "configID": "1"
+    },
+    "IS": {
+      "configID": "1"
+    },
+    "IN": {
+      "configID": "1"
+    },
+    "ID": {
+      "configID": "1"
+    },
+    "IQ": {
+      "configID": "1"
+    },
+    "IE": {
+      "configID": "1"
+    },
+    "IL": {
+      "configID": "1"
+    },
+    "JO": {
+      "configID": "1"
+    },
+    "KZ": {
+      "configID": "1"
+    },
+    "KE": {
+      "configID": "1"
+    },
+    "KW": {
+      "configID": "1"
+    },
+    "KG": {
+      "configID": "1"
+    },
+    "LA": {
+      "configID": "1"
+    },
+    "LV": {
+      "configID": "1"
+    },
+    "LB": {
+      "configID": "1"
+    },
+    "LS": {
+      "configID": "1"
+    },
+    "LI": {
+      "configID": "1"
+    },
+    "LT": {
+      "configID": "1"
+    },
+    "LU": {
+      "configID": "1"
+    },
+    "MK": {
+      "configID": "1"
+    },
+    "MG": {
+      "configID": "1"
+    },
+    "MV": {
+      "configID": "1"
+    },
+    "MT": {
+      "configID": "1"
+    },
+    "MQ": {
+      "configID": "1"
+    },
+    "YT": {
+      "configID": "1"
+    },
+    "MD": {
+      "configID": "1"
+    },
+    "MC": {
+      "configID": "1"
+    },
+    "MN": {
+      "configID": "1"
+    },
+    "ME": {
+      "configID": "1"
+    },
+    "MA": {
+      "configID": "1"
+    },
+    "MZ": {
+      "configID": "1"
+    },
+    "NP": {
+      "configID": "1"
+    },
+    "NL": {
+      "configID": "1"
+    },
+    "AN": {
+      "configID": "1"
+    },
+    "NC": {
+      "configID": "1"
+    },
+    "NZ": {
+      "configID": "1"
+    },
+    "NI": {
+      "configID": "1"
+    },
+    "NE": {
+      "configID": "1"
+    },
+    "NO": {
+      "configID": "1"
+    },
+    "OM": {
+      "configID": "1"
+    },
+    "PK": {
+      "configID": "1"
+    },
+    "PY": {
+      "configID": "1"
+    },
+    "PN": {
+      "configID": "1"
+    },
+    "PL": {
+      "configID": "1"
+    },
+    "PT": {
+      "configID": "1"
+    },
+    "RE": {
+      "configID": "1"
+    },
+    "RO": {
+      "configID": "1"
+    },
+    "RU": {
+      "configID": "1"
+    },
+    "SM": {
+      "configID": "1"
+    },
+    "SG": {
+      "configID": "1"
+    },
+    "SK": {
+      "configID": "1"
+    },
+    "SI": {
+      "configID": "1"
+    },
+    "ZA": {
+      "configID": "1"
+    },
+    "GS": {
+      "configID": "1"
+    },
+    "ES": {
+      "configID": "1"
+    },
+    "LK": {
+      "configID": "1"
+    },
+    "BL": {
+      "configID": "1"
+    },
+    "SH": {
+      "configID": "1"
+    },
+    "MF": {
+      "configID": "1"
+    },
+    "PM": {
+      "configID": "1"
+    },
+    "VC": {
+      "configID": "1"
+    },
+    "SD": {
+      "configID": "1"
+    },
+    "SJ": {
+      "configID": "1"
+    },
+    "SZ": {
+      "configID": "1"
+    },
+    "SE": {
+      "configID": "1"
+    },
+    "CH": {
+      "configID": "1"
+    },
+    "TW": {
+      "configID": "1"
+    },
+    "TJ": {
+      "configID": "1"
+    },
+    "TL": {
+      "configID": "1"
+    },
+    "TN": {
+      "configID": "1"
+    },
+    "TM": {
+      "configID": "1"
+    },
+    "TC": {
+      "configID": "1"
+    },
+    "UA": {
+      "configID": "1"
+    },
+    "GB": {
+      "configID": "1"
+    },
+    "UY": {
+      "configID": "1"
+    },
+    "UM": {
+      "configID": "1"
+    },
+    "UZ": {
+      "configID": "1"
+    },
+    "VA": {
+      "configID": "1"
+    },
+    "WF": {
+      "configID": "1"
+    },
+    "EH": {
+      "configID": "1"
+    },
+    "ZM": {
+      "configID": "1"
+    },
+    "AI": {
+      "configID": "2"
+    },
+    "AM": {
+      "configID": "2"
+    },
+    "AU": {
+      "configID": "2"
+    },
+    "BD": {
+      "configID": "2"
+    },
+    "BB": {
+      "configID": "2"
+    },
+    "BM": {
+      "configID": "2"
+    },
+    "BO": {
+      "configID": "2"
+    },
+    "BN": {
+      "configID": "2"
+    },
+    "KH": {
+      "configID": "2"
+    },
+    "CV": {
+      "configID": "2"
+    },
+    "KY": {
+      "configID": "2"
+    },
+    "CN": {
+      "configID": "2"
+    },
+    "CO": {
+      "configID": "2"
+    },
+    "CG": {
+      "configID": "2"
+    },
+    "CD": {
+      "configID": "2"
+    },
+    "DO": {
+      "configID": "2"
+    },
+    "EG": {
+      "configID": "2"
+    },
+    "SV": {
+      "configID": "2"
+    },
+    "EE": {
+      "configID": "2"
+    },
+    "GE": {
+      "configID": "2"
+    },
+    "GH": {
+      "configID": "2"
+    },
+    "GT": {
+      "configID": "2"
+    },
+    "IT": {
+      "configID": "2"
+    },
+    "JP": {
+      "configID": "2"
+    },
+    "KR": {
+      "configID": "2"
+    },
+    "KP": {
+      "configID": "2"
+    },
+    "LY": {
+      "configID": "2"
+    },
+    "MY": {
+      "configID": "2"
+    },
+    "MH": {
+      "configID": "2"
+    },
+    "MX": {
+      "configID": "2"
+    },
+    "NEia": {
+      "configID": "2"
+    },
+    "NF": {
+      "configID": "2"
+    },
+    "MP": {
+      "configID": "2"
+    },
+    "PW": {
+      "configID": "2"
+    },
+    "PG": {
+      "configID": "2"
+    },
+    "PE": {
+      "configID": "2"
+    },
+    "PH": {
+      "configID": "2"
+    },
+    "PR": {
+      "configID": "2"
+    },
+    "WS": {
+      "configID": "2"
+    },
+    "SA": {
+      "configID": "2"
+    },
+    "SN": {
+      "configID": "2"
+    },
+    "TH": {
+      "configID": "2"
+    },
+    "TG": {
+      "configID": "2"
+    },
+    "TR": {
+      "configID": "2"
+    },
+    "VI": {
+      "configID": "2"
+    },
+    "VE": {
+      "configID": "2"
+    },
+    "VN": {
+      "configID": "2"
+    },
+    "AF": {
+      "configID": "3"
+    },
+    "AO": {
+      "configID": "3"
+    },
+    "AW": {
+      "configID": "3"
+    },
+    "BS": {
+      "configID": "3"
+    },
+    "BZ": {
+      "configID": "3"
+    },
+    "BT": {
+      "configID": "3"
+    },
+    "BW": {
+      "configID": "3"
+    },
+    "BF": {
+      "configID": "3"
+    },
+    "BI": {
+      "configID": "3"
+    },
+    "CM": {
+      "configID": "3"
+    },
+    "CF": {
+      "configID": "3"
+    },
+    "KM": {
+      "configID": "3"
+    },
+    "CK": {
+      "configID": "3"
+    },
+    "DJ": {
+      "configID": "3"
+    },
+    "DM": {
+      "configID": "3"
+    },
+    "GQ": {
+      "configID": "3"
+    },
+    "ER": {
+      "configID": "3"
+    },
+    "FJ": {
+      "configID": "3"
+    },
+    "TF": {
+      "configID": "3"
+    },
+    "GM": {
+      "configID": "3"
+    },
+    "GD": {
+      "configID": "3"
+    },
+    "GN": {
+      "configID": "3"
+    },
+    "GY": {
+      "configID": "3"
+    },
+    "JM": {
+      "configID": "3"
+    },
+    "KI": {
+      "configID": "3"
+    },
+    "MO": {
+      "configID": "3"
+    },
+    "MW": {
+      "configID": "3"
+    },
+    "ML": {
+      "configID": "3"
+    },
+    "MR": {
+      "configID": "3"
+    },
+    "MU": {
+      "configID": "3"
+    },
+    "MS": {
+      "configID": "3"
+    },
+    "NA": {
+      "configID": "3"
+    },
+    "NR": {
+      "configID": "3"
+    },
+    "NU": {
+      "configID": "3"
+    },
+    "QA": {
+      "configID": "3"
+    },
+    "RW": {
+      "configID": "3"
+    },
+    "ST": {
+      "configID": "3"
+    },
+    "SC": {
+      "configID": "3"
+    },
+    "SL": {
+      "configID": "3"
+    },
+    "SB": {
+      "configID": "3"
+    },
+    "SO": {
+      "configID": "3"
+    },
+    "KN": {
+      "configID": "3"
+    },
+    "LC": {
+      "configID": "3"
+    },
+    "SR": {
+      "configID": "3"
+    },
+    "SY": {
+      "configID": "3"
+    },
+    "TZ": {
+      "configID": "3"
+    },
+    "TK": {
+      "configID": "3"
+    },
+    "TO": {
+      "configID": "3"
+    },
+    "TT": {
+      "configID": "3"
+    },
+    "TV": {
+      "configID": "3"
+    },
+    "UG": {
+      "configID": "3"
+    },
+    "AE": {
+      "configID": "3"
+    },
+    "VU": {
+      "configID": "3"
+    },
+    "YE": {
+      "configID": "3"
+    },
+    "ZW": {
+      "configID": "3"
+    },
+    "AG": {
+      "configID": "4"
+    },
+    "BJ": {
+      "configID": "4"
+    },
+    "CI": {
+      "configID": "4"
+    },
+    "HK": {
+      "configID": "4"
+    },
+    "PA": {
+      "configID": "4"
+    },
+    "US": {
+      "configID": "5"
+    },
+    "CA": {
+      "configID": "5"
+    },
+    "AX": {
+      "configID": "5"
+    },
+    "GG": {
+      "configID": "5"
+    },
+    "IR": {
+      "configID": "5"
+    },
+    "IM": {
+      "configID": "5"
+    },
+    "JE": {
+      "configID": "5"
+    },
+    "LR": {
+      "configID": "5"
+    },
+    "MM": {
+      "configID": "5"
+    },
+    "PS": {
+      "configID": "5"
+    },
+    "RS": {
+      "configID": "5"
+    }
+  }
+}

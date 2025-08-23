@@ -1,0 +1,89 @@
+package com.google.android.gms.internal.auth;
+
+import java.io.Serializable;
+import java.nio.charset.Charset;
+import java.util.Comparator;
+import java.util.Iterator;
+import java.util.Locale;
+
+/* compiled from: com.google.android.gms:play-services-auth-base@@18.0.10 */
+/* loaded from: classes10.dex */
+public abstract class zzef implements Iterable, Serializable {
+    private static final Comparator zza;
+    public static final zzef zzb = new zzec(zzfa.zzd);
+    private static final zzee zzd;
+    private int zzc = 0;
+
+    static {
+        int i14 = zzds.zza;
+        zzd = new zzee(null);
+        zza = new zzdx();
+    }
+
+    public static int zzi(int i14, int i15, int i16) {
+        int i17 = i15 - i14;
+        if ((i14 | i15 | i17 | (i16 - i15)) >= 0) {
+            return i17;
+        }
+        if (i14 < 0) {
+            throw new IndexOutOfBoundsException("Beginning index: " + i14 + " < 0");
+        }
+        if (i15 < i14) {
+            throw new IndexOutOfBoundsException("Beginning index larger than ending index: " + i14 + ", " + i15);
+        }
+        throw new IndexOutOfBoundsException("End index: " + i15 + " >= " + i16);
+    }
+
+    public static zzef zzk(byte[] bArr, int i14, int i15) {
+        zzi(i14, i14 + i15, bArr.length);
+        byte[] bArr2 = new byte[i15];
+        System.arraycopy(bArr, i14, bArr2, 0, i15);
+        return new zzec(bArr2);
+    }
+
+    public abstract boolean equals(Object obj);
+
+    public final int hashCode() {
+        int iZze = this.zzc;
+        if (iZze == 0) {
+            int iZzd = zzd();
+            iZze = zze(iZzd, 0, iZzd);
+            if (iZze == 0) {
+                iZze = 1;
+            }
+            this.zzc = iZze;
+        }
+        return iZze;
+    }
+
+    @Override // java.lang.Iterable
+    public final /* synthetic */ Iterator iterator() {
+        return new zzdw(this);
+    }
+
+    public final String toString() {
+        return String.format(Locale.ROOT, "<ByteString@%s size=%d contents=\"%s\">", Integer.toHexString(System.identityHashCode(this)), Integer.valueOf(zzd()), zzd() <= 50 ? zzgx.zza(this) : zzgx.zza(zzf(0, 47)).concat("..."));
+    }
+
+    public abstract byte zza(int i14);
+
+    public abstract byte zzb(int i14);
+
+    public abstract int zzd();
+
+    public abstract int zze(int i14, int i15, int i16);
+
+    public abstract zzef zzf(int i14, int i15);
+
+    public abstract String zzg(Charset charset);
+
+    public abstract boolean zzh();
+
+    public final int zzj() {
+        return this.zzc;
+    }
+
+    public final String zzl(Charset charset) {
+        return zzd() == 0 ? "" : zzg(charset);
+    }
+}

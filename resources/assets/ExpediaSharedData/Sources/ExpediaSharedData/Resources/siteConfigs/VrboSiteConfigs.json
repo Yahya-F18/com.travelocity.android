@@ -1,0 +1,153 @@
+{
+  "data": {
+    "siteConfigurations": [
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9001001,
+        "eapid": 1,
+        "tpid": 9001,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9025005,
+        "eapid": 5,
+        "tpid": 9025,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9002003,
+        "eapid": 3,
+        "tpid": 9002,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9002004,
+        "eapid": 4,
+        "tpid": 9002,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9003009,
+        "eapid": 9,
+        "tpid": 9003,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9003011,
+        "eapid": 11,
+        "tpid": 9003,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9003015,
+        "eapid": 15,
+        "tpid": 9003,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9003016,
+        "eapid": 16,
+        "tpid": 9003,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9003017,
+        "eapid": 17,
+        "tpid": 9003,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9003008,
+        "eapid": 8,
+        "tpid": 9003,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9004006,
+        "eapid": 6,
+        "tpid": 9004,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9005024,
+        "eapid": 24,
+        "tpid": 9005,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9006029,
+        "eapid": 29,
+        "tpid": 9006,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9007028,
+        "eapid": 28,
+        "tpid": 9007,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9008031,
+        "eapid": 31,
+        "tpid": 9008,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9009032,
+        "eapid": 32,
+        "tpid": 9009,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9021025,
+        "eapid": 25,
+        "tpid": 9021,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9022026,
+        "eapid": 26,
+        "tpid": 9022,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9023027,
+        "eapid": 27,
+        "tpid": 9023,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9003008,
+        "eapid": 8,
+        "tpid": 9003,
+        "domain": "www.vrbo.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 9003019,
+        "eapid": 19,
+        "tpid": 9003,
+        "domain": "www.vrbo.com"
+      }
+    ]
+  }
+}

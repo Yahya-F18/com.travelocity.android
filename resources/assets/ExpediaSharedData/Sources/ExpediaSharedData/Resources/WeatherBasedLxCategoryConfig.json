@@ -1,0 +1,90 @@
+[
+    {
+        "weatherConditionIdRange": {
+            "start": 1,
+            "end": 5
+        },
+        "severityToTags": [
+            {
+                "severityRange": {
+                    "start": 0,
+                    "end": 3
+                },
+                "lxTags": "indoor|outdoor"
+            },
+            {
+                "severityRange": {
+                    "start": 4,
+                    "end": 7
+                },
+                "lxTags": "outdoor"
+            }
+        ]
+    },
+    {
+        "weatherConditionIdRange": {
+            "start": 6,
+            "end": 23
+        },
+        "severityToTags": [
+            {
+                "severityRange": {
+                    "start": 0,
+                    "end": 3
+                },
+                "lxTags": "indoor"
+            },
+            {
+                "severityRange": {
+                    "start": 4,
+                    "end": 7
+                },
+                "lxTags": "indoor|outdoor"
+            }
+        ]
+    },
+    {
+        "weatherConditionIdRange": {
+            "start": 24,
+            "end": 27
+        },
+        "severityToTags": [
+            {
+                "severityRange": {
+                    "start": 0,
+                    "end": 3
+                },
+                "lxTags": "indoor"
+            },
+            {
+                "severityRange": {
+                    "start": 4,
+                    "end": 7
+                },
+                "lxTags": "indoor"
+            }
+        ]
+    },
+    {
+        "weatherConditionIdRange": {
+            "start": 28,
+            "end": 30
+        },
+        "severityToTags": [
+            {
+                "severityRange": {
+                    "start": 0,
+                    "end": 3
+                },
+                "lxTags": "indoor"
+            },
+            {
+                "severityRange": {
+                    "start": 4,
+                    "end": 7
+                },
+                "lxTags": "indoor|outdoor"
+            }
+        ]
+    }
+]

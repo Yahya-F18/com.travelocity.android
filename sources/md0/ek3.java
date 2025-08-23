@@ -1,0 +1,115 @@
+package md0;
+
+import com.expedia.hotels.constants.PackageUnrealDealsConstantsKt;
+import java.util.Iterator;
+import kotlin.Metadata;
+import kotlin.collections.C41062e;
+import kotlin.enums.EnumEntries;
+import kotlin.enums.EnumEntriesKt;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.SourceDebugExtension;
+import ma.C46474g0;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: SocialInteractionPostType.kt */
+@Metadata(m122959d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\u0010\u000e\n\u0002\b\f\b\u0086\u0081\u0002\u0018\u0000 \n2\b\u0012\u0004\u0012\u00020\u00000\u0001:\u0001\u000bB\u0011\b\u0002\u0012\u0006\u0010\u0003\u001a\u00020\u0002¢\u0006\u0004\b\u0004\u0010\u0005R\u0017\u0010\u0003\u001a\u00020\u00028\u0006¢\u0006\f\n\u0004\b\u0006\u0010\u0007\u001a\u0004\b\b\u0010\tj\u0002\b\fj\u0002\b\r¨\u0006\u000e"}, m122960d2 = {"Lmd0/ek3;", "", "", "rawValue", "<init>", "(Ljava/lang/String;ILjava/lang/String;)V", "d", "Ljava/lang/String;", "i", "()Ljava/lang/String;", "e", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "g", "h", "bex-api-schema_productionRelease"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* loaded from: classes17.dex */
+public final class ek3 {
+
+    /* renamed from: e, reason: from kotlin metadata */
+    @NotNull
+    public static final Companion INSTANCE;
+
+    /* renamed from: f */
+    @NotNull
+    public static final C46474g0 f190472f;
+
+    /* renamed from: g */
+    public static final ek3 f190473g = new ek3("VIDEO", 0, "VIDEO");
+
+    /* renamed from: h */
+    public static final ek3 f190474h = new ek3("UNKNOWN__", 1, "UNKNOWN__");
+
+    /* renamed from: i */
+    public static final /* synthetic */ ek3[] f190475i;
+
+    /* renamed from: j */
+    public static final /* synthetic */ EnumEntries f190476j;
+
+    /* renamed from: d, reason: from kotlin metadata */
+    @NotNull
+    public final String rawValue;
+
+    /* compiled from: SocialInteractionPostType.kt */
+    @Metadata(m122959d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0015\u0010\u0007\u001a\u00020\u00062\u0006\u0010\u0005\u001a\u00020\u0004¢\u0006\u0004\b\u0007\u0010\b¨\u0006\t"}, m122960d2 = {"Lmd0/ek3$a;", "", "<init>", "()V", "", "rawValue", "Lmd0/ek3;", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "(Ljava/lang/String;)Lmd0/ek3;", "bex-api-schema_productionRelease"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+    @SourceDebugExtension
+    /* renamed from: md0.ek3$a, reason: from kotlin metadata */
+    public static final class Companion {
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        @NotNull
+        /* renamed from: a */
+        public final ek3 m149461a(@NotNull String rawValue) {
+            ek3 next;
+            Intrinsics.checkNotNullParameter(rawValue, "rawValue");
+            Iterator<ek3> it = ek3.m149459b().iterator();
+            while (true) {
+                if (!it.hasNext()) {
+                    next = null;
+                    break;
+                }
+                next = it.next();
+                if (Intrinsics.m123810e(next.getRawValue(), rawValue)) {
+                    break;
+                }
+            }
+            ek3 ek3Var = next;
+            return ek3Var == null ? ek3.f190474h : ek3Var;
+        }
+
+        public Companion() {
+        }
+    }
+
+    static {
+        ek3[] ek3VarArrM149458a = m149458a();
+        f190475i = ek3VarArrM149458a;
+        f190476j = EnumEntriesKt.m123683a(ek3VarArrM149458a);
+        INSTANCE = new Companion(null);
+        f190472f = new C46474g0("SocialInteractionPostType", C41062e.m123518e("VIDEO"));
+    }
+
+    public ek3(String str, int i14, String str2) {
+        this.rawValue = str2;
+    }
+
+    /* renamed from: a */
+    public static final /* synthetic */ ek3[] m149458a() {
+        return new ek3[]{f190473g, f190474h};
+    }
+
+    @NotNull
+    /* renamed from: b */
+    public static EnumEntries<ek3> m149459b() {
+        return f190476j;
+    }
+
+    public static ek3 valueOf(String str) {
+        return (ek3) Enum.valueOf(ek3.class, str);
+    }
+
+    public static ek3[] values() {
+        return (ek3[]) f190475i.clone();
+    }
+
+    @NotNull
+    /* renamed from: i, reason: from getter */
+    public final String getRawValue() {
+        return this.rawValue;
+    }
+}

@@ -1,0 +1,335 @@
+{
+  "data": {
+    "siteConfigurations": [
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000001,
+        "eapid": 1,
+        "tpid": 3001,
+        "domain": "www.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 301800003,
+        "eapid": 3,
+        "tpid": 3018,
+        "domain": "www.hoteis.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000033,
+        "eapid": 33,
+        "tpid": 3117,
+        "domain": "ae.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000035,
+        "eapid": 35,
+        "tpid": 3201,
+        "domain": "au.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000752,
+        "eapid": 752,
+        "tpid": 3102,
+        "domain": "de.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000013,
+        "eapid": 13,
+        "tpid": 3110,
+        "domain": "da.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000008,
+        "eapid": 8,
+        "tpid": 3104,
+        "domain": "es.hoteles.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000018,
+        "eapid": 18,
+        "tpid": 3180,
+        "domain": "fi.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000010,
+        "eapid": 10,
+        "tpid": 4780,
+        "domain": "fr.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000019,
+        "eapid": 19,
+        "tpid": 3180,
+        "domain": "ie.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000007,
+        "eapid": 7,
+        "tpid": 3103,
+        "domain": "it.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000009,
+        "eapid": 9,
+        "tpid": 3105,
+        "domain": "nl.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000044,
+        "eapid": 44,
+        "tpid": 3214,
+        "domain": "ph.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000011,
+        "eapid": 11,
+        "tpid": 3107,
+        "domain": "sv.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000040,
+        "eapid": 40,
+        "tpid": 3206,
+        "domain": "sg.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000005,
+        "eapid": 5,
+        "tpid": 3101,
+        "domain": "uk.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000025,
+        "eapid": 25,
+        "tpid": 3100,
+        "domain": "www.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000020,
+        "eapid": 20,
+        "tpid": 3180,
+        "domain": "at.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 301900003,
+        "eapid": 3,
+        "tpid": 3019,
+        "domain": "ar.hoteles.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300400003,
+        "eapid": 3,
+        "tpid": 3004,
+        "domain": "www.hoteles.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000002,
+        "eapid": 2,
+        "tpid": 3002,
+        "domain": "ca.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000014,
+        "eapid": 14,
+        "tpid": 3111,
+        "domain": "ch.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 312700003,
+        "eapid": 3,
+        "tpid": 3127,
+        "domain": "co.hoteles.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 321200046,
+        "eapid": 46,
+        "tpid": 3212,
+        "domain": "id.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000039,
+        "eapid": 39,
+        "tpid": 3205,
+        "domain": "zh.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000036,
+        "eapid": 36,
+        "tpid": 3202,
+        "domain": "in.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000037,
+        "eapid": 37,
+        "tpid": 3203,
+        "domain": "jp.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000038,
+        "eapid": 38,
+        "tpid": 3204,
+        "domain": "nz.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000017,
+        "eapid": 17,
+        "tpid": 4780,
+        "domain": "be.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000042,
+        "eapid": 42,
+        "tpid": 3208,
+        "domain": "www.hotels.cn"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 312900003,
+        "eapid": 3,
+        "tpid": 3129,
+        "domain": "www.hoteles.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000012,
+        "eapid": 12,
+        "tpid": 3109,
+        "domain": "no.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 312800003,
+        "eapid": 3,
+        "tpid": 3128,
+        "domain": "www.hoteles.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000043,
+        "eapid": 43,
+        "tpid": 3210,
+        "domain": "ms.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000041,
+        "eapid": 41,
+        "tpid": 3207,
+        "domain": "kr.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 3213,
+        "eapid": 0,
+        "tpid": 3213,
+        "domain": "vi.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000046,
+        "eapid": 46,
+        "tpid": 3209,
+        "domain": "th.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000045,
+        "eapid": 45,
+        "tpid": 3211,
+        "domain": "tw.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000027,
+        "eapid": 27,
+        "tpid": 3180,
+        "domain": "pt.hoteis.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000023,
+        "eapid": 23,
+        "tpid": 3131,
+        "domain": "hu.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000028,
+        "eapid": 28,
+        "tpid": 3115,
+        "domain": "tr.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000021,
+        "eapid": 21,
+        "tpid": 3180,
+        "domain": "el.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000024,
+        "eapid": 24,
+        "tpid": 3137,
+        "domain": "is.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000032,
+        "eapid": 32,
+        "tpid": 3114,
+        "domain": "za.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000003,
+        "eapid": 3,
+        "tpid": 3000,
+        "domain": "www.hoteles.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 310000033,
+        "eapid": 33,
+        "tpid": 3100,
+        "domain": "www.hotels.com"
+      },
+      {
+        "__typename": "SiteConfiguration",
+        "siteId": 300000034,
+        "eapid": 34,
+        "tpid": 3200,
+        "domain": "www.hotels.com"
+      }
+    ]
+  }
+}

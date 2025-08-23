@@ -1,0 +1,80 @@
+package i81;
+
+import com.expedia.bookings.launch.PhoneLaunchActivity;
+import kotlin.Metadata;
+import kotlin.enums.EnumEntries;
+import kotlin.enums.EnumEntriesKt;
+import np3.InterfaceC55851c;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: ProductLine.kt */
+@Metadata(m122959d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\f\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\f¨\u0006\r"}, m122960d2 = {"Li81/j;", "", "<init>", "(Ljava/lang/String;I)V", "d", "e", PhoneLaunchActivity.TAG, "g", "h", "i", "j", "k", "l", "discovery_productionRelease"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* renamed from: i81.j */
+/* loaded from: classes16.dex */
+public final class EnumC33841j {
+
+    /* renamed from: d */
+    @InterfaceC55851c("Lodging")
+    public static final EnumC33841j f128124d = new EnumC33841j("Lodging", 0);
+
+    /* renamed from: e */
+    @InterfaceC55851c("Flight")
+    public static final EnumC33841j f128125e = new EnumC33841j("Flight", 1);
+
+    /* renamed from: f */
+    @InterfaceC55851c("Car")
+    public static final EnumC33841j f128126f = new EnumC33841j("Car", 2);
+
+    /* renamed from: g */
+    @InterfaceC55851c("Cruise")
+    public static final EnumC33841j f128127g = new EnumC33841j("Cruise", 3);
+
+    /* renamed from: h */
+    @InterfaceC55851c("Activity")
+    public static final EnumC33841j f128128h = new EnumC33841j("Activity", 4);
+
+    /* renamed from: i */
+    @InterfaceC55851c("Ground Transportation")
+    public static final EnumC33841j f128129i = new EnumC33841j("GroundTransportation", 5);
+
+    /* renamed from: j */
+    @InterfaceC55851c("Package")
+    public static final EnumC33841j f128130j = new EnumC33841j("Package", 6);
+
+    /* renamed from: k */
+    @InterfaceC55851c("Insurance")
+    public static final EnumC33841j f128131k = new EnumC33841j("Insurance", 7);
+
+    /* renamed from: l */
+    @InterfaceC55851c("Rail")
+    public static final EnumC33841j f128132l = new EnumC33841j("Rail", 8);
+
+    /* renamed from: m */
+    public static final /* synthetic */ EnumC33841j[] f128133m;
+
+    /* renamed from: n */
+    public static final /* synthetic */ EnumEntries f128134n;
+
+    static {
+        EnumC33841j[] enumC33841jArrM100591a = m100591a();
+        f128133m = enumC33841jArrM100591a;
+        f128134n = EnumEntriesKt.m123683a(enumC33841jArrM100591a);
+    }
+
+    public EnumC33841j(String str, int i14) {
+    }
+
+    /* renamed from: a */
+    public static final /* synthetic */ EnumC33841j[] m100591a() {
+        return new EnumC33841j[]{f128124d, f128125e, f128126f, f128127g, f128128h, f128129i, f128130j, f128131k, f128132l};
+    }
+
+    public static EnumC33841j valueOf(String str) {
+        return (EnumC33841j) Enum.valueOf(EnumC33841j.class, str);
+    }
+
+    public static EnumC33841j[] values() {
+        return (EnumC33841j[]) f128133m.clone();
+    }
+}

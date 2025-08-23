@@ -1,0 +1,244 @@
+{
+    "data": {
+        "siteConfigurations": [
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com", 
+                "siteId": 1, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 1
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.co.uk", 
+                "siteId": 3, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 3
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.ca", 
+                "siteId": 4, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 4
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.de", 
+                "siteId": 6, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 6
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.it", 
+                "siteId": 8, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 8
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.es", 
+                "siteId": 9, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 9
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.nl", 
+                "siteId": 11, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 11
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.mx", 
+                "siteId": 12, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 12
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com.sg", 
+                "siteId": 14, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 14
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com.my", 
+                "siteId": 15, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 15
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.co.kr", 
+                "siteId": 16, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 16
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.co.th", 
+                "siteId": 17, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 17
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com.hk", 
+                "siteId": 18, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 18
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.fr", 
+                "siteId": 20, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 20
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com.au", 
+                "siteId": 25, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 25
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.co.in", 
+                "siteId": 27, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 27
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.co.jp", 
+                "siteId": 28, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 28
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.co.nz", 
+                "siteId": 29, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 29
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.co.id", 
+                "siteId": 61, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 61
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com.tw", 
+                "siteId": 62, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 62
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.ie", 
+                "siteId": 63, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 63
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.be", 
+                "siteId": 64, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 64
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.se", 
+                "siteId": 65, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 65
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.no", 
+                "siteId": 66, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 66
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.dk", 
+                "siteId": 67, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 67
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com.ph", 
+                "siteId": 68, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 68
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com.br", 
+                "siteId": 69, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 69
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com.ar", 
+                "siteId": 70, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 70
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.com.vn", 
+                "siteId": 71, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 71
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.ch", 
+                "siteId": 72, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 72
+            }, 
+            {
+                "eapid": 0, 
+                "domain": "www.expedia.fi", 
+                "siteId": 73, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 73
+            },
+            {
+                "eapid": 0,
+                "domain": "www.expedia.ae",
+                "siteId": 76,
+                "__typename": "SiteConfiguration",
+                "tpid": 76
+            },
+            {
+                "eapid": 0,
+                "domain": "www.expedia.sa",
+                "siteId": 77,
+                "__typename": "SiteConfiguration",
+                "tpid": 77
+            }, 
+            {
+                "eapid": 10122, 
+                "domain": "www.expedia.at", 
+                "siteId": 10122006, 
+                "__typename": "SiteConfiguration", 
+                "tpid": 6
+            }
+        ]
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "data": {
+      "siteConfigurations": [
+        {
+          "__typename": "SiteConfiguration",
+          "siteId": 9006043,
+          "eapid": 43,
+          "tpid": 9006,
+          "domain": "www.bookabach.co.nz"
+        },
+        {
+          "__typename": "SiteConfiguration",
+          "siteId": 9005044,
+          "eapid": 44,
+          "tpid": 9005,
+          "domain": "www.stayz.com.au"
+        },
+        {
+          "__typename": "SiteConfiguration",
+          "siteId": 9003020,
+          "eapid": 20,
+          "tpid": 9003,
+          "domain": "www.fewo-direkt.de"
+        },
+        {
+          "__typename": "SiteConfiguration",
+          "siteId": 9003013,
+          "eapid": 13,
+          "tpid": 9003,
+          "domain": "www.abritel.fr"
+        },
+        {
+          "__typename": "SiteConfiguration",
+          "siteId": 9001001,
+          "eapid": 1,
+          "tpid": 9001,
+          "domain": "www.vrbo.com"
+        }
+      ]
+    }
+  }
+  

@@ -1,0 +1,23 @@
+package xv3;
+
+import cw3.C20908y;
+import kotlin.Metadata;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.CoroutineContext;
+import org.jetbrains.annotations.NotNull;
+
+/* compiled from: Supervisor.kt */
+@Metadata(m122959d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0003\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0003\b\u0002\u0018\u0000*\u0006\b\u0000\u0010\u0001 \u00002\b\u0012\u0004\u0012\u00028\u00000\u0002B\u001d\u0012\u0006\u0010\u0004\u001a\u00020\u0003\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00028\u00000\u0005¢\u0006\u0004\b\u0007\u0010\bJ\u0017\u0010\f\u001a\u00020\u000b2\u0006\u0010\n\u001a\u00020\tH\u0016¢\u0006\u0004\b\f\u0010\r¨\u0006\u000e"}, m122960d2 = {"Lxv3/u2;", "T", "Lcw3/y;", "Lkotlin/coroutines/CoroutineContext;", "context", "Lkotlin/coroutines/Continuation;", "uCont", "<init>", "(Lkotlin/coroutines/CoroutineContext;Lkotlin/coroutines/Continuation;)V", "", "cause", "", "S", "(Ljava/lang/Throwable;)Z", "kotlinx-coroutines-core"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* renamed from: xv3.u2 */
+/* loaded from: classes11.dex */
+public final class C84129u2<T> extends C20908y<T> {
+    public C84129u2(@NotNull CoroutineContext coroutineContext, @NotNull Continuation<? super T> continuation) {
+        super(coroutineContext, continuation);
+    }
+
+    @Override // xv3.C84071g2
+    /* renamed from: S */
+    public boolean mo30398S(@NotNull Throwable cause) {
+        return false;
+    }
+}

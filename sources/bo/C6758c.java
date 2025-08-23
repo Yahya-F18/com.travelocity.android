@@ -1,0 +1,94 @@
+package bo;
+
+import bo.DirectFeedbackPageFragment;
+import com.expedia.bookings.launch.profilecompleteness.ProfileCompletenessDataTransformerKt;
+import com.expedia.hotels.constants.PackageUnrealDealsConstantsKt;
+import java.io.IOException;
+import java.util.List;
+import ke.C40136b4;
+import ke.C40172h4;
+import ke.UiPrimaryButton;
+import ke.UiSecondaryButton;
+import kotlin.Metadata;
+import kotlin.collections.C41063f;
+import kotlin.jvm.internal.Intrinsics;
+import ma.C46463b;
+import ma.C46466c0;
+import ma.C46487n;
+import ma.InterfaceC46460a;
+import org.jetbrains.annotations.NotNull;
+import qa.InterfaceC62144f;
+import qa.InterfaceC62145g;
+
+/* compiled from: DirectFeedbackPageFragmentImpl_ResponseAdapter.kt */
+@Metadata(m122959d1 = {"\u0000:\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010 \n\u0002\u0010\u000e\n\u0002\b\u0005\bÇ\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0003\u0010\u0004J\u001f\u0010\t\u001a\u00020\u00022\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\b\u001a\u00020\u0007H\u0016¢\u0006\u0004\b\t\u0010\nJ'\u0010\u000f\u001a\u00020\u000e2\u0006\u0010\f\u001a\u00020\u000b2\u0006\u0010\b\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\u0002H\u0016¢\u0006\u0004\b\u000f\u0010\u0010R\u001d\u0010\u0016\u001a\b\u0012\u0004\u0012\u00020\u00120\u00118\u0006¢\u0006\f\n\u0004\b\u000f\u0010\u0013\u001a\u0004\b\u0014\u0010\u0015¨\u0006\u0017"}, m122960d2 = {"Lbo/c;", "Lma/a;", "Lbo/a$b;", "<init>", "()V", "Lqa/f;", "reader", "Lma/c0;", "customScalarAdapters", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "(Lqa/f;Lma/c0;)Lbo/a$b;", "Lqa/g;", "writer", "value", "", "b", "(Lqa/g;Lma/c0;Lbo/a$b;)V", "", "", "Ljava/util/List;", "getRESPONSE_NAMES", "()Ljava/util/List;", "RESPONSE_NAMES", "direct-feedback_productionRelease"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* renamed from: bo.c */
+/* loaded from: classes14.dex */
+public final class C6758c implements InterfaceC46460a<DirectFeedbackPageFragment.Command> {
+
+    /* renamed from: a */
+    @NotNull
+    public static final C6758c f35389a = new C6758c();
+
+    /* renamed from: b, reason: from kotlin metadata */
+    @NotNull
+    public static final List<String> RESPONSE_NAMES = C41063f.m123530q("__typename", "action");
+
+    /* renamed from: c */
+    public static final int f35391c = 8;
+
+    @Override // ma.InterfaceC46460a
+    @NotNull
+    /* renamed from: a, reason: merged with bridge method [inline-methods] */
+    public DirectFeedbackPageFragment.Command fromJson(@NotNull InterfaceC62144f reader, @NotNull C46466c0 customScalarAdapters) throws IOException {
+        UiPrimaryButton uiPrimaryButtonFromJson;
+        Intrinsics.checkNotNullParameter(reader, "reader");
+        Intrinsics.checkNotNullParameter(customScalarAdapters, "customScalarAdapters");
+        UiSecondaryButton uiSecondaryButtonFromJson = null;
+        String strFromJson = null;
+        DirectFeedbackPageFragment.Action action = null;
+        while (true) {
+            int iSelectName = reader.selectName(RESPONSE_NAMES);
+            if (iSelectName == 0) {
+                strFromJson = C46463b.f186407a.fromJson(reader, customScalarAdapters);
+            } else {
+                if (iSelectName != 1) {
+                    break;
+                }
+                action = (DirectFeedbackPageFragment.Action) C46463b.m146338b(C46463b.m146339c(C6757b.f35386a, true)).fromJson(reader, customScalarAdapters);
+            }
+        }
+        if (strFromJson == null) {
+            throw new IllegalStateException("__typename was not found");
+        }
+        if (C46487n.m146445c(C46487n.m146453k(ProfileCompletenessDataTransformerKt.PRIMARY_BUTTON_TYPE), customScalarAdapters.falseVariables, strFromJson, customScalarAdapters.deferredFragmentIdentifiers, null)) {
+            reader.rewind();
+            uiPrimaryButtonFromJson = C40136b4.f156192a.fromJson(reader, customScalarAdapters);
+        } else {
+            uiPrimaryButtonFromJson = null;
+        }
+        if (C46487n.m146445c(C46487n.m146453k("UISecondaryButton"), customScalarAdapters.falseVariables, strFromJson, customScalarAdapters.deferredFragmentIdentifiers, null)) {
+            reader.rewind();
+            uiSecondaryButtonFromJson = C40172h4.f156341a.fromJson(reader, customScalarAdapters);
+        }
+        return new DirectFeedbackPageFragment.Command(strFromJson, action, uiPrimaryButtonFromJson, uiSecondaryButtonFromJson);
+    }
+
+    @Override // ma.InterfaceC46460a
+    /* renamed from: b, reason: merged with bridge method [inline-methods] */
+    public void toJson(@NotNull InterfaceC62145g writer, @NotNull C46466c0 customScalarAdapters, @NotNull DirectFeedbackPageFragment.Command value) throws IOException {
+        Intrinsics.checkNotNullParameter(writer, "writer");
+        Intrinsics.checkNotNullParameter(customScalarAdapters, "customScalarAdapters");
+        Intrinsics.checkNotNullParameter(value, "value");
+        writer.mo193593r0("__typename");
+        C46463b.f186407a.toJson(writer, customScalarAdapters, value.get__typename());
+        writer.mo193593r0("action");
+        C46463b.m146338b(C46463b.m146339c(C6757b.f35386a, true)).toJson(writer, customScalarAdapters, value.getAction());
+        if (value.getUiPrimaryButton() != null) {
+            C40136b4.f156192a.toJson(writer, customScalarAdapters, value.getUiPrimaryButton());
+        }
+        if (value.getUiSecondaryButton() != null) {
+            C40172h4.f156341a.toJson(writer, customScalarAdapters, value.getUiSecondaryButton());
+        }
+    }
+}

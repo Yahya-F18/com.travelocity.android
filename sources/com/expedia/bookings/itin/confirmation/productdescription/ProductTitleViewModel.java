@@ -1,0 +1,20 @@
+package com.expedia.bookings.itin.confirmation.productdescription;
+
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import org.jetbrains.annotations.NotNull;
+
+/* compiled from: ProductTitleViewModel.kt */
+@Metadata(m122959d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0005\n\u0002\u0010\b\n\u0002\b\u0003\bf\u0018\u00002\u00020\u0001J\b\u0010\u0002\u001a\u00020\u0003H&R$\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\u00030\u0005X¦\u000e¢\u0006\f\u001a\u0004\b\u0007\u0010\b\"\u0004\b\t\u0010\nR\u0012\u0010\u000b\u001a\u00020\fX¦\u0004¢\u0006\u0006\u001a\u0004\b\r\u0010\u000e¨\u0006\u000f"}, m122960d2 = {"Lcom/expedia/bookings/itin/confirmation/productdescription/ProductTitleViewModel;", "", "bindView", "", "setTitle", "Lkotlin/Function1;", "", "getSetTitle", "()Lkotlin/jvm/functions/Function1;", "setSetTitle", "(Lkotlin/jvm/functions/Function1;)V", "titleTextSize", "", "getTitleTextSize", "()I", "trips_release"}, m122961k = 1, m122962mv = {2, 0, 0}, m122964xi = 48)
+/* loaded from: classes4.dex */
+public interface ProductTitleViewModel {
+    void bindView();
+
+    @NotNull
+    Function1<String, Unit> getSetTitle();
+
+    int getTitleTextSize();
+
+    void setSetTitle(@NotNull Function1<? super String, Unit> function1);
+}

@@ -1,0 +1,866 @@
+package com.expedia.android.design;
+
+/* renamed from: com.expedia.android.design.R */
+/* loaded from: classes3.dex */
+public final class C9671R {
+
+    /* renamed from: com.expedia.android.design.R$anim */
+    public static final class anim {
+        public static int slide_down = 2130772056;
+        public static int slide_up = 2130772065;
+        public static int stay_in_place = 2130772070;
+
+        private anim() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$attr */
+    public static final class attr {
+        public static int active = 2130968636;
+        public static int aspectRatio = 2130968685;
+        public static int autoLink = 2130968692;
+        public static int backgroundResId = 2130968708;
+        public static int badgeStyle = 2130968720;
+        public static int badgeText = 2130968721;
+        public static int barLabel = 2130968731;
+        public static int barPercentage = 2130968733;
+        public static int barValue = 2130968734;
+        public static int body = 2130968753;
+        public static int bodyText = 2130968754;
+        public static int bottomLink = 2130968764;
+        public static int bottomLinkSecondary = 2130968765;
+        public static int buttonLayoutType = 2130968795;
+        public static int buttonText = 2130968800;
+        public static int checked = 2130968859;
+        public static int chevronRightVisible = 2130968871;
+        public static int collapsedHeight = 2130968919;
+        public static int collapsedText = 2130968921;
+        public static int contentViewResourceId = 2130969037;
+        public static int cornerRadius = 2130969048;
+        public static int cornerType = 2130969054;
+        public static int defaultStepValue = 2130969091;
+        public static int descLabel = 2130969099;
+        public static int disclaimerVisible = 2130969112;
+        public static int displayLabel = 2130969113;
+        public static int drawable = 2130969134;
+        public static int drawableTintColor = 2130969143;
+        public static int enabled = 2130969166;
+        public static int errorLabel = 2130969191;
+        public static int error_body = 2130969197;
+        public static int error_heading = 2130969198;
+        public static int expandedText = 2130969203;
+        public static int featuredHeaderText = 2130969237;
+        public static int fieldIsEditable = 2130969238;
+        public static int fieldLabel = 2130969239;
+        public static int fieldLabelSingleLine = 2130969240;
+        public static int fieldPlaceholder = 2130969241;
+        public static int fieldText = 2130969242;
+        public static int fontFamily = 2130969285;
+        public static int fontVariationSettings = 2130969294;
+        public static int heading = 2130969315;
+        public static int headingText = 2130969317;
+        public static int hideContentPadding = 2130969324;
+        public static int icon = 2130969345;
+        public static int iconLeftSrc = 2130969348;
+        public static int iconMargin = 2130969349;
+        public static int iconSize = 2130969353;
+        public static int iconTintColor = 2130969358;
+        public static int imageLeftSrc = 2130969368;
+        public static int imageResId = 2130969371;
+        public static int label = 2130969531;
+        public static int labelCaption = 2130969533;
+        public static int leftDrawable = 2130969636;
+        public static int leftIcon = 2130969637;
+        public static int lightWindow = 2130969641;
+        public static int lineHeight = 2130969643;
+        public static int linkIsInline = 2130969647;
+        public static int maxStepValue = 2130969764;
+        public static int messagingBody = 2130969773;
+        public static int messagingBorder = 2130969774;
+        public static int messagingBottomLink = 2130969775;
+        public static int messagingBottomLinkSecondary = 2130969776;
+        public static int messagingHeading = 2130969777;
+        public static int messagingLeftIcon = 2130969778;
+        public static int messagingLeftIconWithBackground = 2130969779;
+        public static int messagingLeftMark = 2130969780;
+        public static int minStepValue = 2130969790;
+        public static int navigationContentDescription = 2130969850;
+        public static int navigationIcon = 2130969851;
+        public static int nonLinkTextColor = 2130969861;
+        public static int passwordVisibilityToggleEnabled = 2130969898;
+        public static int price = 2130969947;
+        public static int priceAlignment = 2130969948;
+        public static int priceLabel = 2130969949;
+        public static int primarySubtext = 2130969951;
+        public static int primarySubtextWeight = 2130969952;
+        public static int rightActionText = 2130969984;
+        public static int rightDrawable = 2130969986;
+        public static int rightIcon = 2130969987;
+        public static int rowIcon = 2130969997;
+        public static int rowLabel = 2130969998;
+        public static int secondSubtitle = 2130970030;
+        public static int secondarySubtext = 2130970033;
+        public static int selected = 2130970040;
+        public static int stackedIcon = 2130970140;
+        public static int stackedLabel = 2130970141;
+        public static int stackedSubLabel = 2130970142;
+        public static int star_color = 2130970144;
+        public static int star_drawable = 2130970146;
+        public static int star_spacing = 2130970148;
+        public static int stepValue = 2130970170;
+        public static int strikePrice = 2130970172;
+        public static int strike_through_price_position = 2130970174;
+        public static int strikethrough = 2130970175;
+        public static int subText = 2130970181;
+        public static int subtitle = 2130970187;
+        public static int text = 2130970249;
+        public static int textAllCaps = 2130970250;
+        public static int textColor = 2130970293;
+        public static int textLocale = 2130970309;
+        public static int textWeight = 2130970317;
+        public static int title = 2130970349;
+        public static int useDisplayTitleStyle = 2130970422;
+        public static int wrapText = 2130970459;
+
+        private attr() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$color */
+    public static final class color {
+        public static int app_primary = 2131099904;
+        public static int button__primary__text_color = 2131100268;
+        public static int button__secondary__text_color = 2131100303;
+        public static int button__tertiary__text_color = 2131100334;
+        public static int button__tertiary_reverse__text_color = 2131100335;
+        public static int date_picker_day_number_disabled = 2131100731;
+        public static int loader_full_circle_background = 2131101915;
+        public static int radio_button_tint_color = 2131103411;
+        public static int statusBarBackground = 2131103568;
+        public static int transparent = 2131103771;
+        public static int uds_step_input_icon_tint_color = 2131103817;
+
+        private color() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$dimen */
+    public static final class dimen {
+        public static int uds_toolbar_gradient_height = 2131168230;
+
+        private dimen() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$drawable */
+    public static final class drawable {
+        public static int button__floating__background = 2131231048;
+        public static int button__floating_action__background = 2131231049;
+        public static int button__primary__background = 2131231050;
+        public static int button__secondary__background = 2131231051;
+        public static int button__secondary_floating__background = 2131231052;
+        public static int button__tertiary__background = 2131231053;
+        public static int button__tertiary_reverse__background = 2131231054;
+        public static int card_view_border = 2131231065;
+        public static int card_view_border_highlighted_background = 2131231066;
+        public static int card_view_border_white_background = 2131231067;
+        public static int card_view_primary_background = 2131231068;
+        public static int card_view_secondary_background = 2131231069;
+        public static int circle = 2131231072;
+        public static int circle_details = 2131231073;
+        public static int date_picker_same_date_background = 2131231128;
+        public static int detail_star = 2131231136;
+        public static int ellipse_1 = 2131231206;
+        public static int expando_card_view_background = 2131231291;
+        public static int expando_content_view_background = 2131231292;
+        public static int ic_close_white_24dp = 2131231385;
+        public static int ic_favorite_active = 2131231404;
+        public static int ic_favorite_inactive = 2131231405;
+        public static int illustration__baggage__large = 2131232031;
+        public static int illustration__unlock__large = 2131232032;
+        public static int map_marker = 2131232103;
+        public static int map_pin_background_fill_default = 2131232106;
+        public static int map_pin_background_fill_selected = 2131232107;
+        public static int map_pin_background_shadow_default = 2131232108;
+        public static int map_pin_background_shadow_selected = 2131232109;
+        public static int map_pin_background_sold_out_default = 2131232110;
+        public static int map_pin_background_sold_out_selected = 2131232111;
+        public static int map_pin_background_stroke_default = 2131232112;
+        public static int map_pin_background_stroke_selected = 2131232113;
+        public static int packages_search_arrival = 2131232516;
+        public static int packages_search_departure = 2131232517;
+        public static int search_form_icon_calendar = 2131232548;
+        public static int uds_badge_add_on_background = 2131232636;
+        public static int uds_badge_deal_bundled_background = 2131232637;
+        public static int uds_badge_deal_generic_background = 2131232638;
+        public static int uds_badge_deal_member_background = 2131232639;
+        public static int uds_badge_family_friendly_background = 2131232640;
+        public static int uds_badge_lob_background = 2131232641;
+        public static int uds_badge_loyalty_hightier_background = 2131232642;
+        public static int uds_badge_loyalty_lowtier_background = 2131232643;
+        public static int uds_badge_loyalty_middletier_background = 2131232644;
+        public static int uds_badge_notification1_background = 2131232645;
+        public static int uds_badge_notification2_background = 2131232646;
+        public static int uds_badge_notification_background = 2131232647;
+        public static int uds_badge_saved_background = 2131232648;
+        public static int uds_badge_sponsored_background = 2131232649;
+        public static int uds_badge_status_negative_background = 2131232650;
+        public static int uds_badge_status_positive_background = 2131232651;
+        public static int uds_badge_supplier_promo_background = 2131232652;
+        public static int uds_badge_urgency_background = 2131232653;
+        public static int uds_badge_viewed_background = 2131232654;
+        public static int uds_badge_vip_background = 2131232655;
+        public static int uds_banner_background_full_width = 2131232656;
+        public static int uds_banner_background_with_corner_radius = 2131232657;
+        public static int uds_button_toggle_background = 2131232658;
+        public static int uds_checkbox_background = 2131232659;
+        public static int uds_checkbox_button = 2131232660;
+        public static int uds_date_range_card_selectable_background = 2131232661;
+        public static int uds_error_summary_background = 2131232662;
+        public static int uds_expando_expand = 2131232663;
+        public static int uds_icon_background = 2131232667;
+        public static int uds_large_dark_loader = 2131232668;
+        public static int uds_large_dark_loader_background = 2131232669;
+        public static int uds_large_light_loader = 2131232670;
+        public static int uds_large_light_loader_background = 2131232671;
+        public static int uds_loading_bar_background_default = 2131232672;
+        public static int uds_loading_bar_progress = 2131232673;
+        public static int uds_map_pin_background_default = 2131232674;
+        public static int uds_map_pin_background_selected = 2131232675;
+        public static int uds_map_pin_poi_default_background = 2131232676;
+        public static int uds_map_pin_poi_selected_background = 2131232677;
+        public static int uds_messaging_card_selector = 2131232678;
+        public static int uds_pill_active_background = 2131232679;
+        public static int uds_pill_default_background = 2131232680;
+        public static int uds_pill_positive_background = 2131232681;
+        public static int uds_pill_selected_background = 2131232682;
+        public static int uds_progress_bar_background_default = 2131232683;
+        public static int uds_progress_bar_fill = 2131232684;
+        public static int uds_small_dark_loader = 2131232686;
+        public static int uds_small_dark_loader_background = 2131232687;
+        public static int uds_small_light_loader = 2131232688;
+        public static int uds_small_light_loader_background = 2131232689;
+        public static int uds_step_input_add_button = 2131232690;
+        public static int uds_step_input_icon_background = 2131232691;
+        public static int uds_step_input_icon_background_default = 2131232692;
+        public static int uds_step_input_remove_button = 2131232693;
+        public static int uds_tabs_background = 2131232694;
+        public static int uds_tabs_selected_tab_indicator = 2131232695;
+        public static int uds_toolbar_gradient = 2131232696;
+
+        private drawable() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$id */
+    public static final class id {
+        public static int arrowIcon = 2131427645;
+        public static int banner_body = 2131427678;
+        public static int banner_bottom_link = 2131427679;
+        public static int banner_bottom_link_secondary = 2131427680;
+        public static int banner_heading = 2131427684;
+        public static int banner_left_icon = 2131427688;
+        public static int bold = 2131427716;
+        public static int bottomMessageTextView = 2131427723;
+        public static int buttonScrim = 2131427786;
+        public static int button_stub = 2131427794;
+        public static int card_chevron_right = 2131427840;
+        public static int card_content_area = 2131427841;
+        public static int card_content_area_parent = 2131427842;
+        public static int card_featured_header = 2131427843;
+        public static int card_icon_left = 2131427844;
+        public static int card_image_left = 2131427845;
+        public static int checkbox = 2131427890;
+        public static int checkbox_Label = 2131427901;
+        public static int clustered_state_container = 2131427949;
+        public static int confirmButton = 2131427977;
+        public static int container = 2131428000;
+        public static int date_picker_end_date_title = 2131428063;
+        public static int date_picker_start_date_title = 2131428064;
+        public static int date_range_content_container = 2131428066;
+        public static int date_range_loading_skeleton = 2131428067;
+        public static int date_range_result_date = 2131428068;
+        public static int date_range_result_price = 2131428069;
+        public static int date_selection_header = 2131428071;
+        public static int days_of_week = 2131428073;
+        public static int decrement_icon = 2131428085;
+        public static int default_state_container = 2131428087;
+        public static int description_label = 2131428097;
+        public static int dialog_content_container = 2131428125;
+        public static int dialog_image = 2131428128;
+        public static int disclaimer_icon = 2131428137;
+        public static int empty_state_body = 2131428280;
+        public static int empty_state_button = 2131428281;
+        public static int empty_state_heading = 2131428282;
+        public static int empty_state_icon = 2131428283;
+        public static int endDateSelectionIndicator = 2131428285;
+        public static int error_label = 2131428310;
+        public static int error_summary_body = 2131428316;
+        public static int error_summary_heading = 2131428317;
+        public static int expando_content_container_view = 2131428395;
+        public static int expando_header_view = 2131428396;
+        public static int expando_rotation_icon = 2131428397;
+        public static int expando_text_switcher = 2131428398;
+        public static int flex_pill_list = 2131428469;
+        public static int fourToOne = 2131428533;
+        public static int fourToThree = 2131428534;
+        public static int full_bleed_image = 2131428554;
+        public static int icon_image_view_default = 2131428761;
+        public static int icon_image_view_selected = 2131428762;
+        public static int image_view = 2131428782;
+        public static int increment_icon = 2131428798;
+        public static int label = 2131428906;
+        public static int label_caption = 2131428909;
+        public static int left = 2131428928;
+        public static int light = 2131428947;
+        public static int loader_background_frame = 2131428974;
+        public static int main_container = 2131429052;
+        public static int medium = 2131429121;
+        public static int messaging_card_body = 2131429141;
+        public static int messaging_card_header = 2131429143;
+        public static int messaging_card_icon = 2131429144;
+        public static int messaging_card_icon_with_background = 2131429145;
+        public static int messaging_card_layout = 2131429146;
+        public static int messaging_card_mark = 2131429147;
+        public static int messaging_card_primary_button = 2131429148;
+        public static int messaging_card_secondary_button = 2131429149;
+        public static int month_grid = 2131429162;
+        public static int month_title = 2131429167;
+        public static int monthsRecyclerView = 2131429168;
+        public static int mtrl_calendar_frame = 2131429173;
+        public static int normal = 2131429256;
+        public static int oneToOne = 2131429280;
+        public static int picker_toolbar = 2131429460;
+        public static int pill_container = 2131429461;
+        public static int positiveButtonContainer = 2131429502;
+        public static int price = 2131429511;
+        public static int price_Label = 2131429519;
+        public static int price_subtext_primary = 2131429558;
+        public static int price_subtext_secondary = 2131429559;
+        public static int primarySmall = 2131429568;
+        public static int progress_bar_fill = 2131429587;
+        public static int progress_bar_label = 2131429588;
+        public static int progress_bar_value = 2131429589;
+        public static int right = 2131429702;
+        public static int rowIcon = 2131429747;
+        public static int rowLabel = 2131429748;
+        public static int saved_selected_state_container = 2131429772;
+        public static int saved_state_container = 2131429773;
+        public static int scrim_second_subtitle = 2131429780;
+        public static int scrim_subtitle = 2131429781;
+        public static int scrim_title = 2131429782;
+        public static int selected_state_container = 2131429900;
+        public static int sixteenToNine = 2131429946;
+        public static int stacked_icon = 2131430032;
+        public static int stacked_label = 2131430033;
+        public static int stacked_sublabel = 2131430034;
+        public static int startDateSelectionIndicator = 2131430041;
+        public static int step_value = 2131430066;
+        public static int strike_price = 2131430072;
+        public static int strike_price_first = 2131430073;
+        public static int subtexts_layout = 2131430087;
+        public static int tertiary = 2131430139;
+        public static int threeToFour = 2131430164;
+        public static int threeToTwo = 2131430165;
+        public static int toolbar = 2131430182;
+        public static int twentyOneToNine = 2131430375;
+        public static int uds_button_icon = 2131430401;
+        public static int uds_button_label = 2131430402;
+        public static int uds_button_label_badge_text = 2131430403;
+        public static int uds_button_label_subtext = 2131430404;
+        public static int uds_carousel_recycler_view = 2131430405;
+        public static int uds_date_range_left_scrim = 2131430406;
+        public static int uds_date_range_recycler_view = 2131430407;
+        public static int uds_date_range_right_scrim = 2131430408;
+        public static int uds_link_left_icon = 2131430409;
+        public static int uds_link_right_icon = 2131430410;
+        public static int uds_link_text = 2131430411;
+        public static int uds_loader = 2131430412;
+        public static int uds_map_pin_clustered_text = 2131430413;
+        public static int uds_map_pin_default_text = 2131430414;
+        public static int uds_map_pin_saved_selected_text = 2131430415;
+        public static int uds_map_pin_saved_text = 2131430416;
+        public static int uds_map_pin_selected_text = 2131430417;
+        public static int uds_more_info_icon = 2131430418;
+        public static int uds_more_info_text = 2131430419;
+        public static int uds_pill_left_icon = 2131430420;
+        public static int uds_pill_list = 2131430421;
+        public static int uds_pill_list_left_scrim = 2131430422;
+        public static int uds_pill_list_right_scrim = 2131430423;
+        public static int uds_pill_right_icon = 2131430424;
+        public static int uds_pill_text = 2131430425;
+        public static int uds_sheet_bottom_container = 2131430426;
+        public static int uds_status_bar = 2131430428;
+        public static int uds_status_bar_gradient = 2131430429;
+        public static int uds_toolbar = 2131430431;
+        public static int uds_toolbar_center_container = 2131430432;
+        public static int uds_toolbar_gradient = 2131430433;
+        public static int uds_toolbar_navigation_icon = 2131430434;
+        public static int uds_toolbar_navigation_icon_touch_target = 2131430435;
+        public static int uds_toolbar_right_action = 2131430436;
+        public static int uds_toolbar_right_menu_action = 2131430437;
+        public static int uds_toolbar_star_rating_bar = 2131430438;
+        public static int uds_toolbar_subtitle = 2131430439;
+        public static int uds_toolbar_title = 2131430440;
+        public static int view_inflater_provider_test_child_view = 2131430531;
+
+        private id() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$layout */
+    public static final class layout {
+        public static int layout_saved_icon = 2131624330;
+        public static int uds_banner = 2131624726;
+        public static int uds_bottom_sheet = 2131624727;
+        public static int uds_button = 2131624728;
+        public static int uds_button_primary_small = 2131624729;
+        public static int uds_button_tertiary = 2131624730;
+        public static int uds_button_toggle = 2131624731;
+        public static int uds_button_toggle_row_with_icon = 2131624732;
+        public static int uds_button_toggle_row_without_icon = 2131624733;
+        public static int uds_button_toggle_stacked_with_subtitle = 2131624734;
+        public static int uds_button_toggle_stacked_without_subtitle = 2131624735;
+        public static int uds_calendar_day = 2131624736;
+        public static int uds_calendar_day_of_week = 2131624737;
+        public static int uds_calendar_month = 2131624738;
+        public static int uds_calendar_month_labeled = 2131624739;
+        public static int uds_calendar_vertical = 2131624740;
+        public static int uds_cardview = 2131624741;
+        public static int uds_cardview_test_icon_left = 2131624742;
+        public static int uds_carousel = 2131624743;
+        public static int uds_checkbox = 2131624744;
+        public static int uds_date_range = 2131624745;
+        public static int uds_date_range_result = 2131624746;
+        public static int uds_date_selection_layout = 2131624747;
+        public static int uds_dialog = 2131624748;
+        public static int uds_dialog_primary_button = 2131624749;
+        public static int uds_dialog_tertiary_button = 2131624750;
+        public static int uds_empty_state = 2131624751;
+        public static int uds_error_summary = 2131624752;
+        public static int uds_expando_card = 2131624753;
+        public static int uds_expando_list = 2131624754;
+        public static int uds_expando_peek = 2131624755;
+        public static int uds_flex_pill_list = 2131624756;
+        public static int uds_floating_loader = 2131624757;
+        public static int uds_full_bleed_image_card = 2131624759;
+        public static int uds_full_screen_dialog_dark = 2131624760;
+        public static int uds_full_screen_dialog_dark_inlined_toolbar = 2131624761;
+        public static int uds_full_screen_dialog_empty = 2131624762;
+        public static int uds_full_screen_dialog_light = 2131624763;
+        public static int uds_image = 2131624764;
+        public static int uds_link = 2131624765;
+        public static int uds_map_pin_poi = 2131624766;
+        public static int uds_map_pin_property = 2131624767;
+        public static int uds_map_pin_sold_out = 2131624768;
+        public static int uds_map_pin_text = 2131624769;
+        public static int uds_messaging_card = 2131624770;
+        public static int uds_messaging_card_blank_test = 2131624771;
+        public static int uds_messaging_card_complete_icon_with_background_test = 2131624772;
+        public static int uds_messaging_card_complete_mark_test = 2131624773;
+        public static int uds_messaging_card_complete_test = 2131624774;
+        public static int uds_messaging_card_with_both_icons_test = 2131624775;
+        public static int uds_more_info_trigger = 2131624776;
+        public static int uds_picker_fullscreen = 2131624777;
+        public static int uds_picker_header_fullscreen = 2131624778;
+        public static int uds_pill = 2131624779;
+        public static int uds_pill_list = 2131624780;
+        public static int uds_pill_view_holder = 2131624781;
+        public static int uds_price_lockup_left = 2131624782;
+        public static int uds_price_lockup_right = 2131624783;
+        public static int uds_progress_bar = 2131624784;
+        public static int uds_scrim_title_subtitle = 2131624785;
+        public static int uds_sheet_bottom = 2131624790;
+        public static int uds_step_input = 2131624791;
+        public static int uds_toolbar = 2131624794;
+        public static int uds_toolbar_with_status_bar = 2131624795;
+        public static int view_inflater_provider_test = 2131624805;
+
+        private layout() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$raw */
+    public static final class raw {
+        public static int map_style = 2132017658;
+
+        private raw() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$string */
+    public static final class string {
+        public static int accessibility_cont_desc_date_not_selected_TEMPLATE = 2132082780;
+        public static int accessibility_cont_desc_date_selected_TEMPLATE = 2132082781;
+        public static int accessibility_cont_desc_filter_checked_TEMPLATE = 2132082786;
+        public static int accessibility_cont_desc_filter_checked_disabled_TEMPLATE = 2132082787;
+        public static int accessibility_cont_desc_filter_not_checked_TEMPLATE = 2132082788;
+        public static int accessibility_cont_desc_filter_not_checked_disabled_TEMPLATE = 2132082789;
+        public static int accessibility_cont_desc_pill_not_selected_TEMPLATE = 2132082795;
+        public static int accessibility_cont_desc_pill_selected_TEMPLATE = 2132082796;
+        public static int accessibility_cont_desc_price_TEMPLATE = 2132082798;
+        public static int accessibility_cont_desc_role_button = 2132082800;
+        public static int accessibility_cont_desc_role_button_TEMPLATE = 2132082801;
+        public static int accessibility_cont_desc_role_expando_TEMPLATE = 2132082806;
+        public static int accessibility_cont_desc_role_heading_TEMPLATE = 2132082807;
+        public static int accessibility_cont_desc_role_link_TEMPLATE = 2132082808;
+        public static int accessibility_cont_desc_strike_price_TEMPLATE = 2132082814;
+        public static int button_text_ok = 2132083127;
+        public static int collapsed = 2132083298;
+        public static int date_picker_floating_button_text = 2132083702;
+        public static int date_picker_header_cont_desc_TEMPLATE = 2132083703;
+        public static int disclaimer_icon_content_description = 2132083767;
+        public static int expanded = 2132084008;
+        public static int hotel_results_list_button = 2132084364;
+        public static int hotel_results_map_button = 2132084365;
+        public static int step_input_cont_desc_TEMPLATE = 2132085622;
+        public static int step_input_minus_cont_desc_TEMPLATE = 2132085624;
+        public static int step_input_plus_cont_desc_TEMPLATE = 2132085625;
+        public static int toolbar_nav_icon_close_cont_desc = 2132085702;
+        public static int toolbar_nav_icon_close_cont_desc_TEMPLATE = 2132085703;
+        public static int toolbar_nav_icon_cont_desc = 2132085705;
+        public static int uds_typography_numbered_list_position_TEMPLATE = 2132085794;
+        public static int unicode_bullet = 2132085807;
+        public static int unicode_space = 2132085808;
+
+        private string() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$style */
+    public static final class style {
+        public static int ShapeAppearance_UDS_Card = 2132148985;
+        public static int UDSAlertDialog = 2132149644;
+        public static int UDSBadge = 2132149645;
+        public static int UDSBadge_Bundled = 2132149646;
+        public static int UDSBadge_Deal = 2132149647;
+        public static int UDSBadge_Deal_AddOn = 2132149648;
+        public static int UDSBadge_Deal_Branded = 2132149649;
+        public static int UDSBadge_Deal_Generic = 2132149650;
+        public static int UDSBadge_Deal_Member = 2132149651;
+        public static int UDSBadge_FamilyFriendly = 2132149653;
+        public static int UDSBadge_LOB = 2132149654;
+        public static int UDSBadge_LOB_ACTIVITIES = 2132149655;
+        public static int UDSBadge_LOB_CARS = 2132149656;
+        public static int UDSBadge_LOB_CRUISES = 2132149657;
+        public static int UDSBadge_LOB_FLIGHTS = 2132149658;
+        public static int UDSBadge_LOB_HOTELS = 2132149659;
+        public static int UDSBadge_Loyalty = 2132149660;
+        public static int UDSBadge_Loyalty_HighTier = 2132149661;
+        public static int UDSBadge_Loyalty_LowTier = 2132149662;
+        public static int UDSBadge_Loyalty_MiddleTier = 2132149663;
+        public static int UDSBadge_Notification = 2132149664;
+        public static int UDSBadge_Notification1 = 2132149665;
+        public static int UDSBadge_Notification2 = 2132149666;
+        public static int UDSBadge_Saved = 2132149667;
+        public static int UDSBadge_Sponsored = 2132149668;
+        public static int UDSBadge_Status = 2132149669;
+        public static int UDSBadge_Status_Negative = 2132149670;
+        public static int UDSBadge_Status_Positive = 2132149671;
+        public static int UDSBadge_SupplierPromo = 2132149672;
+        public static int UDSBadge_Urgency_Generic = 2132149674;
+        public static int UDSBadge_Viewed = 2132149675;
+        public static int UDSBadge_Vip = 2132149676;
+        public static int UDSBanner = 2132149677;
+        public static int UDSBanner_FullWidth = 2132149678;
+        public static int UDSButton = 2132149679;
+        public static int UDSButton_Floating = 2132149680;
+        public static int UDSButton_FloatingAction = 2132149681;
+        public static int UDSButton_Primary = 2132149682;
+        public static int UDSButton_Primary_Floating = 2132149683;
+        public static int UDSButton_Primary_FullWidth = 2132149684;
+        public static int UDSButton_Primary_Large = 2132149685;
+        public static int UDSButton_Primary_Small = 2132149686;
+        public static int UDSButton_Secondary = 2132149687;
+        public static int UDSButton_Secondary_Floating = 2132149688;
+        public static int UDSButton_Tertiary = 2132149689;
+        public static int UDSButton_Tertiary_Reverse = 2132149691;
+        public static int UDSCardView = 2132149692;
+        public static int UDSCardView_Bordered = 2132149693;
+        public static int UDSCardView_ImageLeft = 2132149694;
+        public static int UDSDatePickerStyle = 2132149695;
+        public static int UDSDatePickerStyleOverlay = 2132149696;
+        public static int UDSDayStyle = 2132149697;
+        public static int UDSDayStyle_Invalid = 2132149698;
+        public static int UDSDayStyle_Selected = 2132149699;
+        public static int UDSExpando = 2132149700;
+        public static int UDSExpando_CardTextAppearance = 2132149701;
+        public static int UDSExpando_ListTextAppearance = 2132149702;
+        public static int UDSExpando_PeekTextAppearance = 2132149703;
+        public static int UDSFormFieldStyle = 2132149704;
+        public static int UDSFormFieldStyle_Editable = 2132149705;
+        public static int UDSFullBleedImageCard = 2132149706;
+        public static int UDSFullBleedImageCard_16to9 = 2132149707;
+        public static int UDSFullBleedImageCard_1to1 = 2132149708;
+        public static int UDSFullBleedImageCard_21to9 = 2132149709;
+        public static int UDSFullBleedImageCard_3to2 = 2132149710;
+        public static int UDSFullBleedImageCard_3to4 = 2132149711;
+        public static int UDSFullBleedImageCard_4to1 = 2132149712;
+        public static int UDSFullBleedImageCard_4to3 = 2132149713;
+        public static int UDSFullScreenDialog = 2132149714;
+        public static int UDSFullScreenDialog_Animation = 2132149715;
+        public static int UDSFullScreenDialog_Dark = 2132149716;
+        public static int UDSFullScreenDialog_Normal = 2132149717;
+        public static int UDSImage = 2132149718;
+        public static int UDSImage_16to9 = 2132149719;
+        public static int UDSImage_1to1 = 2132149720;
+        public static int UDSImage_21to9 = 2132149721;
+        public static int UDSImage_3to2 = 2132149722;
+        public static int UDSImage_3to4 = 2132149723;
+        public static int UDSImage_4to1 = 2132149724;
+        public static int UDSImage_4to3 = 2132149725;
+        public static int UDSLoader = 2132149734;
+        public static int UDSLoader_LargeDark = 2132149735;
+        public static int UDSLoader_LargeLight = 2132149736;
+        public static int UDSLoader_LoadingBar = 2132149737;
+        public static int UDSLoader_SmallDark = 2132149738;
+        public static int UDSLoader_SmallLight = 2132149739;
+        public static int UDSMoreInfoTrigger200 = 2132149740;
+        public static int UDSMoreInfoTrigger200_Accent2 = 2132149741;
+        public static int UDSMoreInfoTrigger200_Accent4 = 2132149742;
+        public static int UDSMoreInfoTrigger200_Accent5 = 2132149743;
+        public static int UDSMoreInfoTrigger200_Primary = 2132149744;
+        public static int UDSMoreInfoTrigger200_Secondary = 2132149745;
+        public static int UDSMoreInfoTrigger300 = 2132149746;
+        public static int UDSMoreInfoTrigger300_Accent2 = 2132149747;
+        public static int UDSMoreInfoTrigger300_Accent4 = 2132149748;
+        public static int UDSMoreInfoTrigger300_Accent5 = 2132149749;
+        public static int UDSMoreInfoTrigger300_Primary = 2132149750;
+        public static int UDSMoreInfoTrigger300_Secondary = 2132149751;
+        public static int UDSPill = 2132149752;
+        public static int UDSPill_Default = 2132149753;
+        public static int UDSPill_Default_RightIconChevron = 2132149754;
+        public static int UDSPill_Default_RightIconClose = 2132149755;
+        public static int UDSPill_Selected = 2132149756;
+        public static int UDSPill_Selected_RightIconChevron = 2132149757;
+        public static int UDSPill_Selected_RightIconClose = 2132149758;
+        public static int UDSPriceLockupPriceAppearance = 2132149759;
+        public static int UDSPriceLockupStrikePriceAppearance = 2132149760;
+        public static int UDSPriceLockupSubtextAppearance = 2132149761;
+        public static int UDSProgressBar = 2132149762;
+        public static int UDSProgressBar_Default = 2132149763;
+        public static int UDSScrim = 2132149764;
+        public static int UDSScrim_DisplayTitle = 2132149765;
+        public static int UDSScrim_Fill = 2132149766;
+        public static int UDSTabs = 2132149769;
+        public static int UDSTabsFixedWidth = 2132149770;
+        public static int UDSTabsFixedWidthNoDivider = 2132149771;
+        public static int UDSTabsNaturalWidth = 2132149772;
+        public static int UDSTabsNaturalWidthNoDivider = 2132149773;
+        public static int UDSTabsTextAppearance = 2132149774;
+        public static int UDSToolbarAppearance = 2132149775;
+        public static int UdsToolbarMenuActionItem = 2132149777;
+
+        private style() {
+        }
+    }
+
+    /* renamed from: com.expedia.android.design.R$styleable */
+    public static final class styleable {
+        public static int PriceSummaryView_strike_through_price_position = 0;
+        public static int SkeletonView_cornerType = 0;
+        public static int Spinner_android_dropDownWidth = 4;
+        public static int Spinner_android_entries = 1;
+        public static int Spinner_android_popupBackground = 2;
+        public static int Spinner_android_prompt = 3;
+        public static int Spinner_android_textColor = 0;
+        public static int Spinner_popupTheme = 5;
+        public static int StarRatingBar_star_color = 0;
+        public static int StarRatingBar_star_drawable = 1;
+        public static int StarRatingBar_star_spacing = 2;
+        public static int TextAppearance_android_fontFamily = 10;
+        public static int TextAppearance_android_shadowColor = 6;
+        public static int TextAppearance_android_shadowDx = 7;
+        public static int TextAppearance_android_shadowDy = 8;
+        public static int TextAppearance_android_shadowRadius = 9;
+        public static int TextAppearance_android_textColor = 3;
+        public static int TextAppearance_android_textColorHint = 4;
+        public static int TextAppearance_android_textColorLink = 5;
+        public static int TextAppearance_android_textFontWeight = 11;
+        public static int TextAppearance_android_textSize = 0;
+        public static int TextAppearance_android_textStyle = 2;
+        public static int TextAppearance_android_typeface = 1;
+        public static int TextAppearance_fontFamily = 12;
+        public static int TextAppearance_fontVariationSettings = 13;
+        public static int TextAppearance_textAllCaps = 14;
+        public static int TextAppearance_textLocale = 15;
+        public static int TextAppearance_textWeight = 16;
+        public static int TextView_android_lineHeight = 3;
+        public static int TextView_android_textAppearance = 0;
+        public static int TextView_android_textColor = 2;
+        public static int TextView_android_textFontWeight = 4;
+        public static int TextView_android_textSize = 1;
+        public static int TextView_cornerRadius = 5;
+        public static int TextView_drawableTintColor = 6;
+        public static int TextView_strikethrough = 7;
+        public static int TextView_textWeight = 8;
+        public static int TextView_wrapText = 9;
+        public static int UDSBanner_autoLink = 0;
+        public static int UDSBanner_body = 1;
+        public static int UDSBanner_bottomLink = 2;
+        public static int UDSBanner_bottomLinkSecondary = 3;
+        public static int UDSBanner_heading = 4;
+        public static int UDSBanner_icon = 5;
+        public static int UDSBanner_iconMarginEnd = 6;
+        public static int UDSBanner_iconMarginStart = 7;
+        public static int UDSBanner_inlineLinks = 8;
+        public static int UDSBanner_leftIcon = 9;
+        public static int UDSBanner_lineHeight = 10;
+        public static int UDSBanner_linkText = 11;
+        public static int UDSBanner_linkTextSecondary = 12;
+        public static int UDSButtonToggle_drawable = 0;
+        public static int UDSButtonToggle_rowIcon = 1;
+        public static int UDSButtonToggle_rowLabel = 2;
+        public static int UDSButtonToggle_stackedIcon = 3;
+        public static int UDSButtonToggle_stackedLabel = 4;
+        public static int UDSButtonToggle_stackedSubLabel = 5;
+        public static int UDSButton_badgeStyle = 0;
+        public static int UDSButton_badgeText = 1;
+        public static int UDSButton_customContentDescription = 2;
+        public static int UDSButton_drawable = 3;
+        public static int UDSButton_enabled = 4;
+        public static int UDSButton_iconMargin = 5;
+        public static int UDSButton_iconSize = 6;
+        public static int UDSButton_subText = 7;
+        public static int UDSButton_text = 8;
+        public static int UDSButton_textColor = 9;
+        public static int UDSCardView_chevronRightVisible = 0;
+        public static int UDSCardView_featuredHeaderText = 1;
+        public static int UDSCardView_hideContentPadding = 2;
+        public static int UDSCardView_iconLeftSrc = 3;
+        public static int UDSCardView_imageLeftSrc = 4;
+        public static int UDSCheckboxView_checked = 0;
+        public static int UDSCheckboxView_descLabel = 1;
+        public static int UDSCheckboxView_displayLabel = 2;
+        public static int UDSCheckboxView_enabled = 3;
+        public static int UDSCheckboxView_errorLabel = 4;
+        public static int UDSCheckboxView_priceLabel = 5;
+        public static int UDSEmptyState_bodyText = 0;
+        public static int UDSEmptyState_buttonLayoutType = 1;
+        public static int UDSEmptyState_buttonText = 2;
+        public static int UDSEmptyState_headingText = 3;
+        public static int UDSEmptyState_icon = 4;
+        public static int UDSEmptyState_iconTintColor = 5;
+        public static int UDSErrorSummary_error_body = 0;
+        public static int UDSErrorSummary_error_heading = 1;
+        public static int UDSExpandoBase_collapsedText = 0;
+        public static int UDSExpandoBase_contentViewResourceId = 1;
+        public static int UDSExpandoBase_expandedText = 2;
+        public static int UDSExpandoPeek_collapsedHeight = 0;
+        public static int UDSFormField_android_enabled = 0;
+        public static int UDSFormField_android_imeOptions = 3;
+        public static int UDSFormField_android_inputType = 2;
+        public static int UDSFormField_android_maxLength = 1;
+        public static int UDSFormField_fieldIsEditable = 4;
+        public static int UDSFormField_fieldLabel = 5;
+        public static int UDSFormField_fieldLabelSingleLine = 6;
+        public static int UDSFormField_fieldPlaceholder = 7;
+        public static int UDSFormField_fieldText = 8;
+        public static int UDSFormField_leftDrawable = 9;
+        public static int UDSFormField_passwordVisibilityToggleEnabled = 10;
+        public static int UDSFormField_rightDrawable = 11;
+        public static int UDSFullBleedImageCard_aspectRatio = 0;
+        public static int UDSFullBleedImageCard_backgroundResId = 1;
+        public static int UDSImage_aspectRatio = 0;
+        public static int UDSImage_imageResId = 1;
+        public static int UDSLink_android_autoLink = 2;
+        public static int UDSLink_android_gravity = 1;
+        public static int UDSLink_android_textSize = 0;
+        public static int UDSLink_endIcon = 3;
+        public static int UDSLink_iconSize = 4;
+        public static int UDSLink_leftIcon = 5;
+        public static int UDSLink_linkIsInline = 6;
+        public static int UDSLink_linkTextColor = 7;
+        public static int UDSLink_nonLinkTextColor = 8;
+        public static int UDSLink_rightIcon = 9;
+        public static int UDSLink_startIcon = 10;
+        public static int UDSLink_text = 11;
+        public static int UDSLink_underlineLink = 12;
+        public static int UDSMessagingCard_body = 0;
+        public static int UDSMessagingCard_border = 1;
+        public static int UDSMessagingCard_heading = 2;
+        public static int UDSMessagingCard_icon = 3;
+        public static int UDSMessagingCard_iconWithBackground = 4;
+        public static int UDSMessagingCard_linkText = 5;
+        public static int UDSMessagingCard_linkTextSecondary = 6;
+        public static int UDSMessagingCard_messagingBody = 7;
+        public static int UDSMessagingCard_messagingBorder = 8;
+        public static int UDSMessagingCard_messagingBottomLink = 9;
+        public static int UDSMessagingCard_messagingBottomLinkSecondary = 10;
+        public static int UDSMessagingCard_messagingHeading = 11;
+        public static int UDSMessagingCard_messagingLeftIcon = 12;
+        public static int UDSMessagingCard_messagingLeftIconWithBackground = 13;
+        public static int UDSMessagingCard_messagingLeftMark = 14;
+        public static int UDSMoreInfoTrigger_android_gravity = 2;
+        public static int UDSMoreInfoTrigger_android_textColor = 1;
+        public static int UDSMoreInfoTrigger_android_textSize = 0;
+        public static int UDSMoreInfoTrigger_iconSize = 3;
+        public static int UDSMoreInfoTrigger_text = 4;
+        public static int UDSPill_active = 0;
+        public static int UDSPill_drawable = 1;
+        public static int UDSPill_iconSize = 2;
+        public static int UDSPill_rightDrawable = 3;
+        public static int UDSPill_selected = 4;
+        public static int UDSPill_text = 5;
+        public static int UDSPill_textColor = 6;
+        public static int UDSPriceLockup_disclaimerVisible = 0;
+        public static int UDSPriceLockup_price = 1;
+        public static int UDSPriceLockup_priceAlignment = 2;
+        public static int UDSPriceLockup_primarySubtext = 3;
+        public static int UDSPriceLockup_primarySubtextWeight = 4;
+        public static int UDSPriceLockup_secondarySubtext = 5;
+        public static int UDSPriceLockup_strikePrice = 6;
+        public static int UDSProgressBar_barLabel = 0;
+        public static int UDSProgressBar_barPercentage = 1;
+        public static int UDSProgressBar_barValue = 2;
+        public static int UDSScrimTitleSubtitle_secondSubtitle = 0;
+        public static int UDSScrimTitleSubtitle_subtitle = 1;
+        public static int UDSScrimTitleSubtitle_title = 2;
+        public static int UDSScrimTitleSubtitle_useDisplayTitleStyle = 3;
+        public static int UDSStepInput_defaultStepValue = 0;
+        public static int UDSStepInput_label = 1;
+        public static int UDSStepInput_labelCaption = 2;
+        public static int UDSStepInput_maxStepValue = 3;
+        public static int UDSStepInput_minStepValue = 4;
+        public static int UDSStepInput_stepValue = 5;
+        public static int UDSToolbar_lightWindow = 0;
+        public static int UDSToolbar_navigationContentDescription = 1;
+        public static int UDSToolbar_navigationIcon = 2;
+        public static int UDSToolbar_rightActionText = 3;
+        public static int UDSToolbar_subtitle = 4;
+        public static int UDSToolbar_title = 5;
+        public static int[] PriceSummaryView = {com.travelocity.android.R.attr.strike_through_price_position};
+        public static int[] SkeletonView = {com.travelocity.android.R.attr.cornerType};
+        public static int[] Spinner = {android.R.attr.textColor, android.R.attr.entries, android.R.attr.popupBackground, android.R.attr.prompt, android.R.attr.dropDownWidth, com.travelocity.android.R.attr.popupTheme};
+        public static int[] StarRatingBar = {com.travelocity.android.R.attr.star_color, com.travelocity.android.R.attr.star_drawable, com.travelocity.android.R.attr.star_spacing};
+        public static int[] TextAppearance = {android.R.attr.textSize, android.R.attr.typeface, android.R.attr.textStyle, android.R.attr.textColor, android.R.attr.textColorHint, android.R.attr.textColorLink, android.R.attr.shadowColor, android.R.attr.shadowDx, android.R.attr.shadowDy, android.R.attr.shadowRadius, android.R.attr.fontFamily, android.R.attr.textFontWeight, com.travelocity.android.R.attr.fontFamily, com.travelocity.android.R.attr.fontVariationSettings, com.travelocity.android.R.attr.textAllCaps, com.travelocity.android.R.attr.textLocale, com.travelocity.android.R.attr.textWeight};
+        public static int[] TextView = {android.R.attr.textAppearance, android.R.attr.textSize, android.R.attr.textColor, android.R.attr.lineHeight, android.R.attr.textFontWeight, com.travelocity.android.R.attr.cornerRadius, com.travelocity.android.R.attr.drawableTintColor, com.travelocity.android.R.attr.strikethrough, com.travelocity.android.R.attr.textWeight, com.travelocity.android.R.attr.wrapText};
+        public static int[] UDSBanner = {com.travelocity.android.R.attr.autoLink, com.travelocity.android.R.attr.body, com.travelocity.android.R.attr.bottomLink, com.travelocity.android.R.attr.bottomLinkSecondary, com.travelocity.android.R.attr.heading, com.travelocity.android.R.attr.icon, com.travelocity.android.R.attr.iconMarginEnd, com.travelocity.android.R.attr.iconMarginStart, com.travelocity.android.R.attr.inlineLinks, com.travelocity.android.R.attr.leftIcon, com.travelocity.android.R.attr.lineHeight, com.travelocity.android.R.attr.linkText, com.travelocity.android.R.attr.linkTextSecondary};
+        public static int[] UDSButton = {com.travelocity.android.R.attr.badgeStyle, com.travelocity.android.R.attr.badgeText, com.travelocity.android.R.attr.customContentDescription, com.travelocity.android.R.attr.drawable, com.travelocity.android.R.attr.enabled, com.travelocity.android.R.attr.iconMargin, com.travelocity.android.R.attr.iconSize, com.travelocity.android.R.attr.subText, com.travelocity.android.R.attr.text, com.travelocity.android.R.attr.textColor};
+        public static int[] UDSButtonToggle = {com.travelocity.android.R.attr.drawable, com.travelocity.android.R.attr.rowIcon, com.travelocity.android.R.attr.rowLabel, com.travelocity.android.R.attr.stackedIcon, com.travelocity.android.R.attr.stackedLabel, com.travelocity.android.R.attr.stackedSubLabel};
+        public static int[] UDSCardView = {com.travelocity.android.R.attr.chevronRightVisible, com.travelocity.android.R.attr.featuredHeaderText, com.travelocity.android.R.attr.hideContentPadding, com.travelocity.android.R.attr.iconLeftSrc, com.travelocity.android.R.attr.imageLeftSrc};
+        public static int[] UDSCheckboxView = {com.travelocity.android.R.attr.checked, com.travelocity.android.R.attr.descLabel, com.travelocity.android.R.attr.displayLabel, com.travelocity.android.R.attr.enabled, com.travelocity.android.R.attr.errorLabel, com.travelocity.android.R.attr.priceLabel};
+        public static int[] UDSEmptyState = {com.travelocity.android.R.attr.bodyText, com.travelocity.android.R.attr.buttonLayoutType, com.travelocity.android.R.attr.buttonText, com.travelocity.android.R.attr.headingText, com.travelocity.android.R.attr.icon, com.travelocity.android.R.attr.iconTintColor};
+        public static int[] UDSErrorSummary = {com.travelocity.android.R.attr.error_body, com.travelocity.android.R.attr.error_heading};
+        public static int[] UDSExpandoBase = {com.travelocity.android.R.attr.collapsedText, com.travelocity.android.R.attr.contentViewResourceId, com.travelocity.android.R.attr.expandedText};
+        public static int[] UDSExpandoPeek = {com.travelocity.android.R.attr.collapsedHeight};
+        public static int[] UDSFormField = {android.R.attr.enabled, android.R.attr.maxLength, android.R.attr.inputType, android.R.attr.imeOptions, com.travelocity.android.R.attr.fieldIsEditable, com.travelocity.android.R.attr.fieldLabel, com.travelocity.android.R.attr.fieldLabelSingleLine, com.travelocity.android.R.attr.fieldPlaceholder, com.travelocity.android.R.attr.fieldText, com.travelocity.android.R.attr.leftDrawable, com.travelocity.android.R.attr.passwordVisibilityToggleEnabled, com.travelocity.android.R.attr.rightDrawable};
+        public static int[] UDSFullBleedImageCard = {com.travelocity.android.R.attr.aspectRatio, com.travelocity.android.R.attr.backgroundResId};
+        public static int[] UDSImage = {com.travelocity.android.R.attr.aspectRatio, com.travelocity.android.R.attr.imageResId};
+        public static int[] UDSLink = {android.R.attr.textSize, android.R.attr.gravity, android.R.attr.autoLink, com.travelocity.android.R.attr.endIcon, com.travelocity.android.R.attr.iconSize, com.travelocity.android.R.attr.leftIcon, com.travelocity.android.R.attr.linkIsInline, com.travelocity.android.R.attr.linkTextColor, com.travelocity.android.R.attr.nonLinkTextColor, com.travelocity.android.R.attr.rightIcon, com.travelocity.android.R.attr.startIcon, com.travelocity.android.R.attr.text, com.travelocity.android.R.attr.underlineLink};
+        public static int[] UDSMessagingCard = {com.travelocity.android.R.attr.body, com.travelocity.android.R.attr.border, com.travelocity.android.R.attr.heading, com.travelocity.android.R.attr.icon, com.travelocity.android.R.attr.iconWithBackground, com.travelocity.android.R.attr.linkText, com.travelocity.android.R.attr.linkTextSecondary, com.travelocity.android.R.attr.messagingBody, com.travelocity.android.R.attr.messagingBorder, com.travelocity.android.R.attr.messagingBottomLink, com.travelocity.android.R.attr.messagingBottomLinkSecondary, com.travelocity.android.R.attr.messagingHeading, com.travelocity.android.R.attr.messagingLeftIcon, com.travelocity.android.R.attr.messagingLeftIconWithBackground, com.travelocity.android.R.attr.messagingLeftMark};
+        public static int[] UDSMoreInfoTrigger = {android.R.attr.textSize, android.R.attr.textColor, android.R.attr.gravity, com.travelocity.android.R.attr.iconSize, com.travelocity.android.R.attr.text};
+        public static int[] UDSPill = {com.travelocity.android.R.attr.active, com.travelocity.android.R.attr.drawable, com.travelocity.android.R.attr.iconSize, com.travelocity.android.R.attr.rightDrawable, com.travelocity.android.R.attr.selected, com.travelocity.android.R.attr.text, com.travelocity.android.R.attr.textColor};
+        public static int[] UDSPriceLockup = {com.travelocity.android.R.attr.disclaimerVisible, com.travelocity.android.R.attr.price, com.travelocity.android.R.attr.priceAlignment, com.travelocity.android.R.attr.primarySubtext, com.travelocity.android.R.attr.primarySubtextWeight, com.travelocity.android.R.attr.secondarySubtext, com.travelocity.android.R.attr.strikePrice};
+        public static int[] UDSProgressBar = {com.travelocity.android.R.attr.barLabel, com.travelocity.android.R.attr.barPercentage, com.travelocity.android.R.attr.barValue};
+        public static int[] UDSScrimTitleSubtitle = {com.travelocity.android.R.attr.secondSubtitle, com.travelocity.android.R.attr.subtitle, com.travelocity.android.R.attr.title, com.travelocity.android.R.attr.useDisplayTitleStyle};
+        public static int[] UDSStepInput = {com.travelocity.android.R.attr.defaultStepValue, com.travelocity.android.R.attr.label, com.travelocity.android.R.attr.labelCaption, com.travelocity.android.R.attr.maxStepValue, com.travelocity.android.R.attr.minStepValue, com.travelocity.android.R.attr.stepValue};
+        public static int[] UDSToolbar = {com.travelocity.android.R.attr.lightWindow, com.travelocity.android.R.attr.navigationContentDescription, com.travelocity.android.R.attr.navigationIcon, com.travelocity.android.R.attr.rightActionText, com.travelocity.android.R.attr.subtitle, com.travelocity.android.R.attr.title};
+
+        private styleable() {
+        }
+    }
+
+    private C9671R() {
+    }
+}

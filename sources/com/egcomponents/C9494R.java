@@ -1,0 +1,283 @@
+package com.egcomponents;
+
+/* renamed from: com.egcomponents.R */
+/* loaded from: classes3.dex */
+public final class C9494R {
+
+    /* renamed from: com.egcomponents.R$dimen */
+    public static final class dimen {
+        public static int fitted_image_default_height = 2131166070;
+    }
+
+    /* renamed from: com.egcomponents.R$drawable */
+    public static final class drawable {
+        public static int bg_rounded_text = 2131231000;
+        public static int bg_timeline_dot = 2131231003;
+        public static int bg_timeline_dot_key = 2131231004;
+        public static int bg_timeline_line = 2131231005;
+        public static int bg_timeline_line_selected = 2131231006;
+        public static int flex_container_horizontal_decoration = 2131231302;
+        public static int flex_container_vertical_decoration = 2131231303;
+        public static int flexbox_divider = 2131231304;
+        public static int ic_key = 2131231474;
+        public static int result_list_item_gradient_bottom = 2131232540;
+    }
+
+    /* renamed from: com.egcomponents.R$id */
+    public static final class id {
+        public static int access_timer_icon = 2131427394;
+        public static int airline_logo = 2131427596;
+        public static int airline_name = 2131427598;
+        public static int badge_primary_icon = 2131427667;
+        public static int badge_primary_text = 2131427668;
+        public static int bargainFareDesc = 2131427697;
+        public static int bargainFareHeading = 2131427699;
+        public static int bargainFarePriceImportant = 2131427700;
+        public static int bargainFarePriceStandard = 2131427701;
+        public static int bottomBarrier = 2131427722;
+        public static int button = 2131427774;
+        public static int changeFlight = 2131427875;
+        public static int covidHygieneMessage = 2131428021;
+        public static int differential_day_arrival = 2131428129;
+        public static int duration_and_stops = 2131428191;
+        public static int eg_carousel_container = 2131428211;
+        public static int eg_carousel_header = 2131428212;
+        public static int eg_carousel_recycler_view = 2131428213;
+        public static int eg_carousel_sub_header = 2131428214;
+        public static int eg_carousel_sub_header_icon = 2131428215;
+        public static int eg_carousel_sub_header_root = 2131428216;
+        public static int eg_gallery_carousel_viewpager = 2131428217;
+        public static int eg_icon = 2131428218;
+        public static int eg_icon_spotlight = 2131428219;
+        public static int eg_image_full_bleed_card_top_badge_container = 2131428220;
+        public static int eg_image_full_bleed_card_top_invite_button = 2131428221;
+        public static int eg_image_slim_card_action_container = 2131428222;
+        public static int eg_image_slim_card_action_icon = 2131428223;
+        public static int eg_image_slim_card_action_text = 2131428224;
+        public static int eg_image_slim_card_badge_container = 2131428225;
+        public static int eg_image_slim_card_barrier_end = 2131428226;
+        public static int eg_image_slim_card_container = 2131428227;
+        public static int eg_image_slim_card_guideline_bottom = 2131428228;
+        public static int eg_image_slim_card_guideline_end = 2131428229;
+        public static int eg_image_slim_card_guideline_start = 2131428230;
+        public static int eg_image_slim_card_guideline_top = 2131428231;
+        public static int eg_image_slim_card_liveprice = 2131428232;
+        public static int eg_image_slim_card_notifications_icon = 2131428233;
+        public static int eg_image_slim_card_primary = 2131428234;
+        public static int eg_image_slim_card_root = 2131428235;
+        public static int eg_image_slim_card_secondaries = 2131428236;
+        public static int eg_image_slim_card_thumbnail = 2131428237;
+        public static int eg_image_slim_card_toggle_action_container = 2131428238;
+        public static int eg_map_view = 2131428239;
+        public static int eg_mark_imageview = 2131428240;
+        public static int eg_menu_list_item_check = 2131428241;
+        public static int eg_menu_list_item_icon = 2131428242;
+        public static int eg_menu_list_item_text = 2131428243;
+        public static int eg_slim_card_left_graphic = 2131428246;
+        public static int eg_slim_card_primary_text = 2131428247;
+        public static int eg_slim_card_root = 2131428248;
+        public static int eg_slim_card_secondary_text = 2131428249;
+        public static int eg_slim_card_sub_text = 2131428250;
+        public static int eg_slim_card_sub_text_container = 2131428251;
+        public static int eg_slim_card_sub_text_left_graphic = 2131428252;
+        public static int eg_timeline = 2131428253;
+        public static int eg_trips_text_graphic = 2131428254;
+        public static int eg_trips_text_message = 2131428255;
+        public static int endGuideLine = 2131428286;
+        public static int end_guideline = 2131428288;
+        public static int enrichedMessages = 2131428293;
+        public static int enrichedValueSecondaryMessagesRecyclerView = 2131428294;
+        public static int enrichedValueTextView = 2131428295;
+        public static int error_typography = 2131428323;
+        public static int etp_container = 2131428325;
+        public static int favoriteIcon = 2131428426;
+        public static int featuresMessages = 2131428429;
+        public static int flex_container = 2131428467;
+        public static int flightCell = 2131428471;
+        public static int flight_badge = 2131428477;
+        public static int flight_time = 2131428495;
+        public static int flights_price = 2131428511;
+        public static int flights_price_compose = 2131428512;
+        public static int full_bleed_badge_container = 2131428551;
+        public static int full_bleed_card = 2131428552;
+        public static int full_bleed_enriched_secondary_text = 2131428553;
+        public static int full_bleed_primary_text = 2131428555;
+        public static int full_bleed_scrim = 2131428556;
+        public static int full_bleed_secondary_text = 2131428557;
+        public static int full_bleed_timer_text = 2131428558;
+        public static int guestRating = 2131428609;
+        public static int guestRatingBarrier = 2131428610;
+        public static int guestRatingSupportingMessage = 2131428611;
+        public static int horizontal_recycler_view = 2131428658;
+        public static int imageContentBottomPadding = 2131428771;
+        public static int image_top_card_image_holder = 2131428778;
+        public static int image_top_card_imageview = 2131428779;
+        public static int image_top_card_primary_textview = 2131428780;
+        public static int image_top_card_secondary_text_recyclerview = 2131428781;
+        public static int info_icon = 2131428811;
+        public static int klarna_compose_view = 2131428902;
+        public static int klarna_ll = 2131428903;
+        public static int layover_info = 2131428923;
+        public static int leading_graphic = 2131428925;
+        public static int legalDisclaimer = 2131428939;
+        public static int location = 2131428995;
+        public static int lockUpPriceLayout = 2131428996;
+        public static int lockup_price = 2131428997;
+        public static int lockup_price_strike_through = 2131428998;
+        public static int lockup_price_subtext = 2131428999;
+        public static int loyaltyIcon = 2131429006;
+        public static int loyaltyMessage = 2131429007;
+        public static int menu_item_icon = 2131429124;
+        public static int menu_item_title = 2131429125;
+        public static int nameSecondaryMessagesRecyclerView = 2131429216;
+        public static int nameTextView = 2131429217;
+        public static int name_container = 2131429218;
+        public static int next_button = 2131429241;
+        public static int previous_button = 2131429509;
+        public static int priceBarrier = 2131429512;
+        public static int priceItem = 2131429517;
+        public static int price_alert_heading = 2131429520;
+        public static int price_alert_icon = 2131429521;
+        public static int price_alert_message = 2131429522;
+        public static int price_alert_toggle = 2131429524;
+        public static int primaryBadge = 2131429567;
+        public static int primary_badge = 2131429569;
+        public static int product_description_container = 2131429573;
+        public static int propertyCard = 2131429596;
+        public static int propertyImage = 2131429597;
+        public static int propertyName = 2131429599;
+        public static int propertyNeighborhood = 2131429600;
+        public static int propertyPrice = 2131429601;
+        public static int propertyStarRating = 2131429602;
+        public static int rvFlightsStepsRecyclerView = 2131429761;
+        public static int saving_badge = 2131429774;
+        public static int scrimPadding = 2131429779;
+        public static int secondaryBadge = 2131429864;
+        public static int secondary_text_barrier = 2131429867;
+        public static int soldOutLabel = 2131429989;
+        public static int starRatingAndNeighborhoodBarrier = 2131430038;
+        public static int startGuideLine = 2131430042;
+        public static int start_guideline = 2131430046;
+        public static int stepHeading = 2131430054;
+        public static int stepHeadingDestination = 2131430055;
+        public static int stepHeadingDivider = 2131430056;
+        public static int stepHeadingOrigin = 2131430057;
+        public static int stepHeadingOriginDestinationDivider = 2131430058;
+        public static int stepHeadingTitle = 2131430059;
+        public static int stepIndicatorChevronRight = 2131430060;
+        public static int stepIndicatorWidgetWithPrice = 2131430061;
+        public static int strike_through_container = 2131430074;
+        public static int strike_through_icon = 2131430075;
+        public static int top_view_nav_primary_text = 2131430199;
+        public static int top_view_nav_secondary_text = 2131430200;
+        public static int top_view_nav_toolbar = 2131430201;
+        public static int travelDates = 2131430223;
+        public static int typography_column_left_recyclerView = 2131430379;
+        public static int typography_column_right_recyclerView = 2131430380;
+        public static int udsScrimOnFlightsStepsEnd = 2131430392;
+        public static int udsScrimOnFlightsStepsStart = 2131430393;
+        public static int urgency_messaging = 2131430448;
+        public static int urgentMessages = 2131430449;
+    }
+
+    /* renamed from: com.egcomponents.R$layout */
+    public static final class layout {
+        public static int avatar_group = 2131624016;
+        public static int badge = 2131624017;
+        public static int check_box_group = 2131624042;
+        public static int compose_view_container = 2131624053;
+        public static int divider = 2131624090;
+        public static int eg_bottom_sheet_row_item = 2131624095;
+        public static int eg_carousel = 2131624096;
+        public static int eg_customer_notification = 2131624097;
+        public static int eg_error_summary = 2131624099;
+        public static int eg_flex = 2131624101;
+        public static int eg_flex_container = 2131624102;
+        public static int eg_flight_mapview_lite = 2131624103;
+        public static int eg_flight_price_alerts = 2131624104;
+        public static int eg_form_field = 2131624105;
+        public static int eg_gallery_carousel = 2131624106;
+        public static int eg_horizontal_view = 2131624107;
+        public static int eg_image_slim_card = 2131624108;
+        public static int eg_imageview = 2131624109;
+        public static int eg_mapview_lite = 2131624111;
+        public static int eg_mark = 2131624112;
+        public static int eg_menu_item_view = 2131624113;
+        public static int eg_menu_list_item = 2131624114;
+        public static int eg_menu_list_title = 2131624115;
+        public static int eg_menu_title = 2131624116;
+        public static int eg_messaging_card = 2131624117;
+        public static int eg_more_info_trigger = 2131624118;
+        public static int eg_search_playback = 2131624119;
+        public static int eg_slim_card = 2131624123;
+        public static int eg_step_indicator = 2131624124;
+        public static int eg_switch = 2131624125;
+        public static int eg_text_area = 2131624126;
+        public static int eg_timeline = 2131624127;
+        public static int eg_trips_text = 2131624128;
+        public static int egds_badge = 2131624129;
+        public static int egds_radio_group_view = 2131624150;
+        public static int flex_pill_list = 2131624192;
+        public static int flight_bargain_fare_card = 2131624194;
+        public static int flights_card = 2131624204;
+        public static int full_bleed_image_card = 2131624235;
+        public static int full_bleed_image_card_badge = 2131624236;
+        public static int hotel_cell_messages_item = 2131624253;
+        public static int hotel_cell_urgent_messages_item = 2131624256;
+        public static int icon_title_badge = 2131624286;
+        public static int illustration_card = 2131624287;
+        public static int image_slim_card_secondary_text = 2131624289;
+        public static int image_top_card = 2131624290;
+        public static int klarna_banner = 2131624320;
+        public static int loading_state_cell = 2131624343;
+        public static int lodging_card = 2131624345;
+        public static int overlay_button = 2131624541;
+        public static int pill = 2131624556;
+        public static int pill_list = 2131624557;
+        public static int price_table = 2131624595;
+        public static int price_table_footer = 2131624596;
+        public static int price_table_header = 2131624597;
+        public static int price_table_line_item_row = 2131624598;
+        public static int price_table_secondary_enriched_value = 2131624599;
+        public static int price_table_secondary_line_item = 2131624600;
+        public static int price_table_section_header_row = 2131624601;
+        public static int price_table_subsection_header_row = 2131624602;
+        public static int primary_button = 2131624604;
+        public static int secondary_button = 2131624635;
+        public static int spacing = 2131624658;
+        public static int spacing_subsection = 2131624659;
+        public static int step_indicator = 2131624660;
+        public static int step_indicator_item = 2131624661;
+        public static int step_indicator_price_content = 2131624662;
+        public static int step_indicator_widget_with_price = 2131624663;
+        public static int tertiary_button = 2131624675;
+        public static int toolbar_menu_item = 2131624692;
+        public static int top_card_secondary_text_view = 2131624693;
+        public static int top_view_navigation = 2131624694;
+        public static int typography_column = 2131624724;
+        public static int uds_select_input = 2131624787;
+    }
+
+    /* renamed from: com.egcomponents.R$string */
+    public static final class string {
+        public static int egmaps_key = 2132083834;
+        public static int step_indicator_origin_dest_divider = 2132085621;
+        public static int track_price_icon = 2132085719;
+        public static int track_prices = 2132085722;
+    }
+
+    /* renamed from: com.egcomponents.R$style */
+    public static final class style {
+        public static int DateLabelStyle = 2132148593;
+        public static int DateStyle = 2132148595;
+        public static int DateStylePast = 2132148596;
+        public static int ImageSlimCardThumbnail = 2132148762;
+        public static int Switch = 2132149008;
+        public static int TimelineWindowLabelStyle = 2132149631;
+        public static int TimelineWindowLabelStyleFuture = 2132149632;
+        public static int TimelineWindowLabelStylePast = 2132149633;
+    }
+
+    private C9494R() {
+    }
+}

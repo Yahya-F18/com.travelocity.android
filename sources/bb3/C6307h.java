@@ -1,0 +1,122 @@
+package bb3;
+
+import androidx.compose.foundation.layout.C2043r1;
+import androidx.compose.foundation.layout.C2066z0;
+import androidx.compose.p019ui.C3093f;
+import androidx.compose.p019ui.InterfaceC3070c;
+import androidx.compose.p019ui.Modifier;
+import androidx.compose.p019ui.platform.C3513p1;
+import androidx.compose.p019ui.platform.C3523r1;
+import androidx.compose.runtime.C3049b;
+import androidx.compose.runtime.InterfaceC3048a;
+import com.expedia.bookings.utils.Constants;
+import com.expedia.hotels.constants.PackageUnrealDealsConstantsKt;
+import kotlin.C76886c;
+import kotlin.C76914j;
+import kotlin.C76927m0;
+import kotlin.InterfaceC53426d3;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.functions.Function3;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.Lambda;
+import kotlin.jvm.internal.SourceDebugExtension;
+import org.jetbrains.annotations.NotNull;
+import p396l2.C42759h;
+
+/* compiled from: CustomTabRow.kt */
+@Metadata(m122959d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\bÇ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0019\u0010\u0007\u001a\u00020\u0004*\u00020\u00042\u0006\u0010\u0006\u001a\u00020\u0005¢\u0006\u0004\b\u0007\u0010\b¨\u0006\f²\u0006\f\u0010\n\u001a\u00020\t8\nX\u008a\u0084\u0002²\u0006\f\u0010\u000b\u001a\u00020\t8\nX\u008a\u0084\u0002"}, m122960d2 = {"Lbb3/h;", "", "<init>", "()V", "Landroidx/compose/ui/Modifier;", "Lbb3/c;", "currentTabPosition", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "(Landroidx/compose/ui/Modifier;Lbb3/c;)Landroidx/compose/ui/Modifier;", "Ll2/h;", "currentTabWidth", "indicatorOffset", "core_travelocityRelease"}, m122961k = 1, m122962mv = {1, 9, 0}, m122964xi = 48)
+@SourceDebugExtension
+/* renamed from: bb3.h */
+/* loaded from: classes7.dex */
+public final class C6307h {
+
+    /* renamed from: a */
+    @NotNull
+    public static final C6307h f32866a = new C6307h();
+
+    /* compiled from: InspectableValue.kt */
+    @Metadata(m122959d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0003\u0010\u0004\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, m122960d2 = {"Landroidx/compose/ui/platform/r1;", "", "invoke", "(Landroidx/compose/ui/platform/r1;)V", "<anonymous>"}, m122961k = 3, m122962mv = {1, 9, 0})
+    @SourceDebugExtension
+    /* renamed from: bb3.h$a */
+    public static final class a extends Lambda implements Function1<C3523r1, Unit> {
+
+        /* renamed from: d */
+        public final /* synthetic */ CustomTabPosition f32867d;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public a(CustomTabPosition customTabPosition) {
+            super(1);
+            this.f32867d = customTabPosition;
+        }
+
+        @Override // kotlin.jvm.functions.Function1
+        public /* bridge */ /* synthetic */ Unit invoke(C3523r1 c3523r1) {
+            invoke2(c3523r1);
+            return Unit.f159932a;
+        }
+
+        /* renamed from: invoke, reason: avoid collision after fix types in other method */
+        public final void invoke2(@NotNull C3523r1 c3523r1) {
+            c3523r1.m15214d("tabIndicatorOffset");
+            c3523r1.m15215e(this.f32867d);
+        }
+    }
+
+    /* compiled from: CustomTabRow.kt */
+    @Metadata(m122959d1 = {"\u0000\b\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0001\u001a\u00020\u0000*\u00020\u0000H\u000b¢\u0006\u0004\b\u0001\u0010\u0002"}, m122960d2 = {"Landroidx/compose/ui/Modifier;", PackageUnrealDealsConstantsKt.CARD_LINK_ADULT_PREFIX, "(Landroidx/compose/ui/Modifier;Landroidx/compose/runtime/a;I)Landroidx/compose/ui/Modifier;"}, m122961k = 3, m122962mv = {1, 9, 0})
+    @SourceDebugExtension
+    /* renamed from: bb3.h$b */
+    public static final class b extends Lambda implements Function3<Modifier, InterfaceC3048a, Integer, Modifier> {
+
+        /* renamed from: d */
+        public final /* synthetic */ CustomTabPosition f32868d;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public b(CustomTabPosition customTabPosition) {
+            super(3);
+            this.f32868d = customTabPosition;
+        }
+
+        /* renamed from: g */
+        private static final float m27667g(InterfaceC53426d3<C42759h> interfaceC53426d3) {
+            return interfaceC53426d3.getValue().m134769v();
+        }
+
+        /* renamed from: h */
+        private static final float m27668h(InterfaceC53426d3<C42759h> interfaceC53426d3) {
+            return interfaceC53426d3.getValue().m134769v();
+        }
+
+        @NotNull
+        /* renamed from: a */
+        public final Modifier m27669a(@NotNull Modifier composed, InterfaceC3048a interfaceC3048a, int i14) {
+            Intrinsics.checkNotNullParameter(composed, "$this$composed");
+            interfaceC3048a.mo12271u(788545674);
+            if (C3049b.m12463J()) {
+                C3049b.m12472S(788545674, i14, -1, "com.expediagroup.egds.components.core.composables.tabs.TabRowDefaults.customTabIndicatorOffset.<anonymous> (CustomTabRow.kt:209)");
+            }
+            InterfaceC53426d3<C42759h> interfaceC53426d3M240889c = C76886c.m240889c(this.f32868d.getWidth(), C76914j.m240974n(Constants.SWIPE_THRESHOLD_VELOCITY, 0, C76927m0.m241042d(), 2, null), null, null, interfaceC3048a, 0, 12);
+            Modifier modifierM7557A = C2043r1.m7557A(C2066z0.m7644e(C2043r1.m7563G(C2043r1.m7573h(composed, 0.0f, 1, null), InterfaceC3070c.INSTANCE.m12801d(), false, 2, null), m27668h(C76886c.m240889c(this.f32868d.getLeft(), C76914j.m240974n(Constants.SWIPE_THRESHOLD_VELOCITY, 0, C76927m0.m241042d(), 2, null), null, null, interfaceC3048a, 0, 12)), 0.0f, 2, null), m27667g(interfaceC53426d3M240889c));
+            if (C3049b.m12463J()) {
+                C3049b.m12471R();
+            }
+            interfaceC3048a.mo12262r();
+            return modifierM7557A;
+        }
+
+        @Override // kotlin.jvm.functions.Function3
+        public /* bridge */ /* synthetic */ Modifier invoke(Modifier modifier, InterfaceC3048a interfaceC3048a, Integer num) {
+            return m27669a(modifier, interfaceC3048a, num.intValue());
+        }
+    }
+
+    @NotNull
+    /* renamed from: a */
+    public final Modifier m27666a(@NotNull Modifier modifier, @NotNull CustomTabPosition currentTabPosition) {
+        Intrinsics.checkNotNullParameter(modifier, "<this>");
+        Intrinsics.checkNotNullParameter(currentTabPosition, "currentTabPosition");
+        return C3093f.m12879b(modifier, C3513p1.m15203b() ? new a(currentTabPosition) : C3513p1.m15202a(), new b(currentTabPosition));
+    }
+}

@@ -1,0 +1,100 @@
+{
+  "data": {
+    "productHighlights": {
+      "__typename": "ProductHighlightsSection",
+      "highlightsType": "HIGHLIGHTS_LIST",
+      "adaptExCampaignEvents": {
+        "__typename": "ShoppingAdaptExCampaignEvents",
+        "campaignId": "highlights-adaptex-campaign-id",
+        "adaptExAttemptEvents": [
+          {
+            "__typename": "ShoppingAdaptExEvent",
+            "banditDisplayed": true,
+            "eventTarget": "property_amenities",
+            "eventType": "view",
+            "payloadId": "highlights-adaptex-unique-payload-id"
+          }
+        ],
+        "adaptExSuccessEvents": [
+          {
+            "__typename": "ShoppingAdaptExEvent",
+            "banditDisplayed": true,
+            "eventTarget": "booking_form",
+            "eventType": "progression",
+            "payloadId": "highlights-adaptex-unique-payload-id"
+          }
+        ]
+      },
+      "content": {
+        "header": {
+          "__typename": "ShoppingProductHeader",
+          "text": "Highlights"
+        },
+        "items": [
+          {
+            "__typename": "ShoppingProductContentGraphicsItem",
+            "leadingIcon": {
+              "__typename": "Icon",
+              "id": "cleanliness",
+              "token": "cleanliness",
+              "size": "MEDIUM",
+              "title": null,
+              "description": "",
+              "spotLight": null,
+              "theme": "positive"
+            },
+            "text": "Take a dip in the top rated pool.",
+            "impressionAnalytics": {
+              "event": "impression",
+              "referrerId": "HOT.HIS.Dated.Highlights.TopRated.3",
+              "linkName": "Property highlights module impression",
+              "__typename": "ClientSideImpressionEventAnalytics"
+            }
+          },
+          {
+            "__typename": "ShoppingProductContentGraphicsItem",
+            "leadingIcon": {
+              "__typename": "Icon",
+              "id": "timeline",
+              "token": "timeline",
+              "size": "MEDIUM",
+              "title": null,
+              "description": "",
+              "spotLight": null,
+              "theme": "positive"
+            },
+            "text": "Free parking - a rare find in San Francisco!",
+            "impressionAnalytics": {
+              "event": "impression",
+              "referrerId": "HOT.HIS.Dated.Highlights.Rare.3",
+              "linkName": "Property highlights module impression",
+              "__typename": "ClientSideImpressionEventAnalytics"
+            }
+          },
+          {
+            "__typename": "ShoppingProductContentGraphicsItem",
+            "leadingIcon": {
+              "__typename": "Icon",
+              "id": "phone",
+              "token": "phone",
+              "size": "MEDIUM",
+              "title": null,
+              "description": "",
+              "spotLight": null,
+              "theme": "positive"
+            },
+            "text": "5 min walk to Pier 39.",
+            "impressionAnalytics": {
+              "event": "impression",
+              "referrerId": "HOT.HIS.Dated.Highlights.LocationDistance.3",
+              "linkName": "Property highlights module impression",
+              "__typename": "ClientSideImpressionEventAnalytics"
+            }
+          }
+        ],
+        "maxColumns": 1,
+        "__typename": "ShoppingProductContent"
+      }
+    }
+  }
+}

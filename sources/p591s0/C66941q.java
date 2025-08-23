@@ -1,0 +1,19 @@
+package p591s0;
+
+import kotlin.Metadata;
+import org.jetbrains.annotations.NotNull;
+
+/* compiled from: PersistentHashMapContentIterators.kt */
+@Metadata(m122959d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\b\u0000\u0018\u0000*\u0004\b\u0000\u0010\u0001*\u0004\b\u0001\u0010\u00022\u0014\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u0001\u0012\u0004\u0012\u00028\u00000\u0003B\u001b\u0012\u0012\u0010\u0005\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010\u0004¢\u0006\u0004\b\u0006\u0010\u0007¨\u0006\b"}, m122960d2 = {"Ls0/q;", "K", "V", "Ls0/e;", "Ls0/t;", "node", "<init>", "(Ls0/t;)V", "runtime_release"}, m122961k = 1, m122962mv = {1, 8, 0}, m122964xi = 48)
+/* renamed from: s0.q */
+/* loaded from: classes.dex */
+public final class C66941q<K, V> extends AbstractC66929e<K, V, K> {
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C66941q(@NotNull C66944t<K, V> c66944t) {
+        AbstractC66945u[] abstractC66945uArr = new AbstractC66945u[8];
+        for (int i14 = 0; i14 < 8; i14++) {
+            abstractC66945uArr[i14] = new C66947w();
+        }
+        super(c66944t, abstractC66945uArr);
+    }
+}

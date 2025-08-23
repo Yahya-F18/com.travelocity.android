@@ -1,0 +1,61 @@
+{
+  "hotels": [
+    {
+      "amenities": [
+        {
+          "formattedNamed": "Bottle of red wine",
+          "serviceId": 20880,
+          "plurality": "SINGLE"
+        },
+        {
+          "formattedNamed": "Bottle of white wine",
+          "serviceId": 20867,
+          "plurality": "SINGLE"
+        },
+        {
+          "formattedNamed": "Fruit plate",
+          "serviceId": 20866,
+          "plurality": "SINGLE"
+        }
+      ],
+      "expediaId": "16007579",
+      "aliceId": "408",
+      "facilityId": 6312
+    },
+    {
+      "amenities": [
+        {
+          "formattedNamed": "Free premium wi-fi",
+          "serviceId": 21026,
+          "plurality": "PLURAL"
+        },
+        {
+          "formattedNamed": "$25 off valet parking",
+          "serviceId": 21027,
+          "plurality": "PLURAL"
+        },
+        {
+          "formattedNamed": "Daily $30 credit for breakfast",
+          "serviceId": 21034,
+          "plurality": "PLURAL"
+        }
+      ],
+      "expediaId": "18614145",
+      "aliceId": "416",
+      "facilityId": 6369
+    },
+    {
+      "amenities": [
+        {
+          "formattedNamed": "15% off F\u0026B",
+          "serviceId": 21031,
+          "plurality": "PLURAL"
+        }
+      ],
+      "expediaId": "9119528",
+      "aliceId": "417",
+      "facilityId": 6373
+    }
+  ],
+  "environment": "INT"
+}

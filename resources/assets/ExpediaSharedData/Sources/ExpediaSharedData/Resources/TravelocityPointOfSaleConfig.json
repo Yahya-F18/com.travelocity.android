@@ -1,0 +1,182 @@
+{
+    "US": {
+        "siteId": 80001,
+        "supportPhoneNumber": {
+            "iPhone": "1-855-214-8324",
+            "iPad": "1-855-214-3083",
+            "Android": "1-855-220-4911",
+            "AndroidTablet": "1-855-220-4911"
+        },
+        "TPID": 80001,
+        "flightsEnabled": true,
+        "carsEnabled": true,
+        "lxEnabled": true,
+        "packagesEnabled": true,
+        "doNotSellMyPersonalInformationEnabled": true,
+        "carsWebViewEnabled": true,
+        "carsWebViewPageUrl": "Cars?",
+        "url": "travelocity.com",
+        "memberDealCardImageUrl": "https://images.trvl-media.com/mobiata/mobile/apps/ExpediaBooking/TabletDestinations/images/las.jpg",
+        "lastMinuteDealsCardImageUrl": "https://images.trvl-media.com/mobiata/mobile/apps/ExpediaBooking/TabletDestinations/images/mauritius.jpg",
+        "countryCode": "USA",
+        "cruiseSupportedLocales": {
+            "en_US": true,
+            "es_MX": false
+        },
+        "supportedLocales": [
+            {
+                "appLanguage": {
+                    "ios": "en"
+                },
+                "localeIdentifier": "en_US",
+                "appInfoURL": "https://www.travelocity.com/app",
+                "languageIdentifier": 1033,
+                "appSupportURLs": {
+                    "ios": "https://mobiata.zendesk.com/hc/en-us/categories/201854766-Travelocity-iOS",
+                    "android": "https://mobiata.zendesk.com/hc/en-us/categories/201854606-Travelocity-Android"
+                },
+                "bookingSupportURL": "https://www.travelocity.com/service/",
+                "forgotPasswordURL": "https://www.travelocity.com/user/forgotpassword",
+                "websiteURL": "https://www.travelocity.com/?rfrr=app.iphone",
+                "accountURL": "https://www.travelocity.com/user/account",
+                "couponURL": "https://www.travelocity.com/user/account/coupons",
+                "termsAndConditionsURL": "https://www.travelocity.com/p/info-other/legal.htm",
+                "privacyPolicyURL": "https://www.travelocity.com/p/info-other/privacy-policy.htm",
+                "doNotSellMyPersonalInformationURL": "https://www.travelocity.com/dnsmpi",
+                "createAccountMarketingText": "Please send me Travelocity emails with travel deals, special offers and other information.",
+                "carsTabWebViewURL": "https://www.travelocity.com/Cars?mcicid=App.Cars.WebView",
+                "coronavirusInfoUrl": "https://www.travelocity.com/service/?langid=1033#/articles/423/61"
+            },
+            {
+                "appLanguage": {
+                    "ios": "es-419"
+                },
+                "localeIdentifier": "es_MX",
+                "languageCode": "es",
+                "appInfoURL": "https://www.travelocity.com/app?langid=2058",
+                "languageIdentifier": 2058,
+                "appSupportURLs": {
+                    "ios": "https://mobiata.zendesk.com/hc/en-us/categories/201854766-Travelocity-iOS",
+                    "android": "https://mobiata.zendesk.com/hc/en-us/categories/201854606-Travelocity-Android"
+                },
+                "bookingSupportURL": "https://www.travelocity.com/service/?langid=2058",
+                "forgotPasswordURL": "https://www.travelocity.com/user/forgotpassword?langid=2058",
+                "websiteURL": "https://www.travelocity.com/es/?langid=2058",
+                "accountURL": "https://www.travelocity.com/user/account?langid=2058",
+                "couponURL": "https://www.travelocity.com/user/account/coupons?langid=2058",
+                "termsAndConditionsURL": "https://www.travelocity.com/lp/lg-terms?&langid=2058",
+                "privacyPolicyURL": "https://www.travelocity.com/lp/lg-privacy?&langid=2058",
+                "doNotSellMyPersonalInformationURL": "https://www.travelocity.com/dnsmpi",
+                "createAccountMarketingText": "Deseo que me envíen correos electrónicos de Travelocity con promociones, ofertas especiales e información.",
+                "carsTabWebViewURL": "https://www.travelocity.com/es/autos?mcicid=App.Cars.WebView&langid=2058&tpid=80001&eapid=0",
+                "coronavirusInfoUrl": "https://www.travelocity.com/service/?langid=2058&mobileContact=false#/articles/1174/61/25666"
+            }
+        ],
+        "branding": "Travelocity",
+        "deepLinkDateFormat": "MM/dd/yyyy",
+        "timeFormat": "h:mm aa",
+        "pointOfSaleId": 80001,
+        "automaticallyMappedLocales": [
+            "en_US",
+            "es_US"
+        ],
+        "shouldDisplayAveragePrices": true,
+        "supportsVipAccess": false,
+        "marketingOptIn": "DO_NOT_SHOW_AUTO_ENROLL",
+        "showPackageFreeUnrealDeal": true,
+        "shouldShowCustomerFirstGuarantee": true,
+        "businessRegion": "NA",
+        "hotMIPSavingsPercentage": "42",
+        "supportsTravelocityPremium": true,
+        "tripOverviewHotelXSellAmount": 378,
+        "tripOverviewHotelXSellCurrencyCode": "USD",
+        "partnerAccountId": "e0735d4b-83f2-4f9f-ae3a-1ce0f1075faa"
+    },
+    "CA": {
+        "siteId": 80004,
+        "supportPhoneNumber": {
+            "iPhone": "855-854-1997",
+            "iPad": "855-887-0426",
+            "Android": "855-825-3438",
+            "AndroidTablet": "855-284-3341"
+        },
+        "TPID": 80004,
+        "flightsEnabled": true,
+        "carsEnabled": true,
+        "lxEnabled": true,
+        "packagesEnabled": true,
+        "carsWebViewEnabled": true,
+        "carsWebViewPageUrl": "Cars?",
+        "url": "travelocity.ca",
+        "memberDealCardImageUrl": "https://images.trvl-media.com/mobiata/mobile/apps/ExpediaBooking/TabletDestinations/images/las.jpg",
+        "lastMinuteDealsCardImageUrl": "https://images.trvl-media.com/mobiata/mobile/apps/ExpediaBooking/TabletDestinations/images/mauritius.jpg",
+        "countryCode": "CAN",
+        "supportedLocales": [
+            {
+                "appLanguage": {
+                    "ios": "en"
+                },
+                "localeIdentifier": "en_CA",
+                "appInfoURL": "https://www.travelocity.ca/app?langid=4105",
+                "languageCode": "en",
+                "languageIdentifier": 4105,
+                "appSupportURLs": {
+                    "ios": "https://mobiata.zendesk.com/hc/en-us/categories/201854766-Travelocity-iOS",
+                    "android": "https://mobiata.zendesk.com/hc/en-us/categories/201854606-Travelocity-Android"
+                },
+                "bookingSupportURL": "https://www.travelocity.ca/service/?langid=4105",
+                "forgotPasswordURL": "https://www.travelocity.ca/user/forgotpassword?langid=4105",
+                "websiteURL": "https://www.travelocity.ca/?rfrr=app.iphone&langid=4105",
+                "accountURL": "https://www.travelocity.ca/user/account?langid=4105",
+                "couponURL": "https://www.travelocity.ca/user/account/coupons?langid=4105",
+                "insuranceURL": "https://www.travelocity.ca/travel-insurance?langid=4105",
+                "termsAndConditionsURL": "https://www.travelocity.ca/p/info-other/legal.htm?langid=4105",
+                "privacyPolicyURL": "https://www.travelocity.ca/p/info-other/privacy-policy.htm?langid=4105",
+                "createAccountMarketingText": "Please send me Travelocity emails with travel deals, special offers and other information.",
+                "carsTabWebViewURL": "https://www.travelocity.ca/car-rental?mcicid=App.Cars.WebView",
+                "coronavirusInfoUrl": "https://www.travelocity.ca/service/?langid=4105#/articles/520/61"
+            },
+            {
+                "appLanguage": {
+                    "ios": "fr-CA"
+                },
+                "localeIdentifier": "fr_CA",
+                "appInfoURL": "https://www.travelocity.ca/app?langid=3084",
+                "languageCode": "fr",
+                "languageIdentifier": 3084,
+                "appSupportURLs": {
+                    "ios": "https://mobiata.zendesk.com/hc/en-us/categories/201854766-Travelocity-iOS",
+                    "android": "https://mobiata.zendesk.com/hc/en-us/categories/201854606-Travelocity-Android"
+                },
+                "bookingSupportURL": "https://www.travelocity.ca/service/?langid=3084",
+                "forgotPasswordURL": "https://www.travelocity.ca/user/forgotpassword?langid=3084",
+                "websiteURL": "https://www.travelocity.ca/?&langid=3084&rfrr=app.iphone",
+                "accountURL": "https://www.travelocity.ca/user/account?langid=3084",
+                "couponURL": "https://www.travelocity.ca/user/account/coupons?langid=3084",
+                "insuranceURL": "https://www.travelocity.ca/travel-insurance?langid=3084",
+                "termsAndConditionsURL": "https://www.travelocity.ca/p/info-other/legal.htm?langid=3084",
+                "privacyPolicyURL": "https://www.travelocity.ca/p/info-other/privacy-policy.htm?langid=3084",
+                "createAccountMarketingText": "Je veux recevoir des courriels de la part d’Travelocity contenant des aubaines sur des voyages, des offres spéciales et d’autres renseignements.",
+                "carsTabWebViewURL": "https://www.travelocity.ca/location-de-voiture?mcicid=App.Cars.WebView",
+                "coronavirusInfoUrl": "https://www.travelocity.ca/service/?langid=3084#/articles/546/61"
+            }
+        ],
+        "branding": "Travelocity.ca",
+        "deepLinkDateFormat": "dd/MM/yyyy",
+        "timeFormat": "HH:mm",
+        "pointOfSaleId": 80004,
+        "automaticallyMappedLocales": [
+            "en_CA",
+            "fr_CA"
+        ],
+        "shouldDisplayAveragePrices": true,
+        "supportsVipAccess": false,
+        "marketingOptIn": "SHOW_UNCHECKED",
+        "businessRegion": "NA",
+        "hotMIPSavingsPercentage": "53",
+        "supportsTravelocityPremium": false,
+        "tripOverviewHotelXSellAmount": 551,
+        "tripOverviewHotelXSellCurrencyCode": "CAD",
+        "partnerAccountId": "991b6135-0098-4261-a549-694ba9142a6f"
+    }
+}
